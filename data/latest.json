@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "30 Nov 2026, 03:32 PM IST",
+  "generated_at_ist": "30 Nov 2026, 05:26 PM IST",
   "as_of": "2026-11-30",
   "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
@@ -43,9 +43,9 @@
         "high": 13900.0,
         "low": 13653.0,
         "intraday_range_pct": 1.79,
-        "volume": 735286,
+        "volume": 564094,
         "avg_volume_20d": 717441,
-        "volume_vs_avg": 1.02,
+        "volume_vs_avg": 0.79,
         "volatility_20d_annualised_pct": 38.0,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
@@ -83,9 +83,9 @@
         "high": 154.4,
         "low": 150.35,
         "intraday_range_pct": 2.67,
-        "volume": 43509186,
+        "volume": 39636780,
         "avg_volume_20d": 25200172,
-        "volume_vs_avg": 1.73,
+        "volume_vs_avg": 1.57,
         "volatility_20d_annualised_pct": 49.24,
         "high_52w": 211.92,
         "low_52w": 138.58,
@@ -96,6 +96,12 @@
         "pnl_pct": 3.05
       },
       "news": [
+        {
+          "title": "Broader indices outperform but APL Apollo Tubes, Ashok Leyland, Havells India tumble up to 29%",
+          "source": "Moneycontrol.com",
+          "published": "29 Nov 2026, 12:02 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQi1DbU40bEJDTDRScTRCQXZxdjNtRDNSMFZ2Z3BjTWxmeWRQNUd0ZzdBOTBKdGFpbzdWUTY4YXVzQmxIMENwbWdaZmdFRENza1ItUmhabktaWkVXaUZ5VFVPQ1p4VmgxMTZKYkExZDZnTHlBeUJVWUxXQUhBNGRlekRXMGxCcnZmd2RSa1R4N3doeXFQZEw4czBacHBCWmtaSTVwQW96eUZOVVlSbXlfVlZIVGhDTE1MYmhHNHVwekVud3VkOGMxMUpHUkUwbEtyOUQxVDlFa21VM0RWcXVDakswajY2MDNMd0t0NQ?oc=5"
+        },
         {
           "title": "Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics",
           "source": "Ashok Leyland (official newsroom)",
@@ -123,9 +129,9 @@
         "high": 8130.0,
         "low": 7975.0,
         "intraday_range_pct": 1.94,
-        "volume": 2196123,
+        "volume": 1412815,
         "avg_volume_20d": 628698,
-        "volume_vs_avg": 3.49,
+        "volume_vs_avg": 2.25,
         "volatility_20d_annualised_pct": 30.46,
         "high_52w": 8336.0,
         "low_52w": 6586.0,
@@ -135,7 +141,38 @@
         "pnl_inr": 804000.0,
         "pnl_pct": 11.07
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Royal Enfield enters middleweight ADV battle with Himalayan 750",
+          "source": "The Financial Express",
+          "published": "30 Nov 2026, 10:40 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFp6U3ltUWRUVU44VEx6b0tLaDNNWTZLT3hNOGNCOHhwTVFSM0dOXzJYa1k3aUhqVW93NW5yNzBBck1GQU9GRXFrZFZLbU5pN25qOE1XSGxLem1ub1o2YUpfZHZNRWJoeEVrRjBIZDNFOEQzYk03d1p0dW83Y2pKV29zRkZDbG9tT2VRekh4S05PSmZZYVJ6TlByY2xLOEl6SWh4bmh6dFdERVlYb3FVelgxSUt6SjZKRUplZdIBwwFBVV95cUxNdW5FZVJYYlBWTW90XzdNLWlzSllJUkZlSFF4d1E4YUdITjB6SG0tbGpUS1E1YXFBVGhpdkczZDhJdjNjM0V2QVZiU0xxMWpSX1BOT2hHSnFaMzZvQ2E2MnIwZTRpcFphYk1JRWVhSVlabS11QVVNQXpkWVI0dGRjb2tpVmpBYWlxSmloS0RkZkVlRXFSQVl3Nm5EczBidUQxOVJqNEdjSmNuTjZ6akoxaHBEY1REOVZpbDhCZUZwUkctN0U?oc=5"
+        },
+        {
+          "title": "Stocks To Watch: Tech Mahindra, HDFC Bank, Eicher Motors, Airtel",
+          "source": "NDTV Profit",
+          "published": "29 Nov 2026, 03:18 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXh5RHo2bHc2SWdjSmgzbEJhSVJNTEpHYU1jN1kwZ1ZZV1k3VUtvS2dtdDNvTi1FVGc1VV9yTDB5M0lqYjV0M0YzR01lVkVYOFFtZ0w0OTc5Y3VNSDQ4Y1F5MUJPTndxMEF6REo3bERYaFZ4cTJkbVVBTGw5NnIzRVpRWDFJZTdpemYyWGJRT3BsS0E3SUJOaDBLb0RBMUZZMjUydEJVSWJVSENTcmt6cjZZMA?oc=5"
+        },
+        {
+          "title": "He sold seeds from a Royal Enfield and built a Rs 3,550 crore seed empire",
+          "source": "The Financial Express",
+          "published": "29 Nov 2026, 09:00 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1JVT1lnajQ4Tmp5TWs5TnZVZXQzaTNLd0R6OUUzcGtfQ0hZYUJ6Y2w5Z2lDaGN4SnFRTEl5bDd6TDU1aTVzaV9UcHNoeEdweEk0SFMwQXV6dGpHTVpGekZWT25WSTR1czdSQXNZa1VTcFRNamZMQ2VjUWttTnlTLXVmVUZnUnA2M2tZLWlDOEl1VU9yRjBzVHlGY0xZUm5PN1NKeVp3WGlqanY3Y05GVWczbnMyX1BxYlJ4cjg0MU_SAccBQVVfeXFMTVp2eVlGclJiN3RQcFFYMHVSdG1LRmtwblRaWTFnX2ltS3E5OWQwZDhaMjRtRExUWjN5ODU0ZHJqYTlTclBnWDNnejhyZjY5VXV5WHFheXlIdEk4VmdHTURxZ1ZPakNuWU1jamcwaU82WkZ6UVFxTXppd0IwWmQwRnBqQ2p4WlVKQ09nSWVlYnhhbE1Ob1ZMaXl6NlU0WnJJY3JzSk84cnhHWFZNbGM0c3E5aEVFZHVvOXJ6U1U5R2pfNjFramtpdw?oc=5"
+        },
+        {
+          "title": "How Royal Enfield still outsells six western rivals combined",
+          "source": "The Financial Express",
+          "published": "29 Nov 2026, 01:21 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmNNRUUwUzY2LVJaWV9yeFlqbkZ0NEJOUXRDMmZ1LUwyZXYtbXpIeTNra2dncTN0TXhhS1Q1ZTQtUHNfODJKVGYwZ2wxMnNiTUNMMlo1S1NMdUR1UTJzeFJnbW9oLU45TE1RWUtMZnRXUFJ4TEZmVUQwbEtzQlhCNWlIblh5b3NzNElDRlpVMjNKRkhjLVg5VV9GdWQxVkpadmlIeWNkMzBHc05oT3l1Vm1sVUtHLVlr0gG_AUFVX3lxTFBkbndBWHRDQW1vc2dpZnZrOGl0aTFEWEthbjF5emR5dE5UcUkyV1Q0cV84OENYckk2X2xRWUZhajdEZ3VvZFhRVTA3c09yeUI5THRLNWdTM3FCTnp0alcyODB4OXA0bmZHSGJiU3hReGRTMDVsYUJ0WEFxM1p0QjJvQl9WWUdDT1FZdGhWYVk1eURDUktyOThuYk5TQjhsRU1aTm9iZXEtM3V6ZG03ZElmckZJSWxiOTVzb0d3Mml3?oc=5"
+        },
+        {
+          "title": "Royal Enfield Himalayan 750 launched: Price, features, booking date and more",
+          "source": "NDTV Profit",
+          "published": "28 Nov 2026, 04:11 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFh6Yk5DTVJSYnNJcmxpeUdycXVycGNSTTRsZkpwQW5fUjNsOVltOUpUSkQwVF93R0ZhQ2xGa0lIbHdPNWMxZGRaZ0FOZXBxVlhKbktleGI1QUdkTkZLR25HQk0tYjJnbl9QRmdxV0RjUy1kY2JINUY0Nk04czhUNy1nOUY0UXB3SXlJUGVuNUg3aTZhcEkweU9rak1hTXlrb3VuVU93RFNDUTFCUnFDUGdibnVzRzRXMnfSAcIBQVVfeXFMUEdlS0xpOC03Sjg2Tnc5M3JHaUVjdVIxZ3E0Y3E3Z3dBdUNUQTlhMFFWQWptYXMxM0RkTGExbDFrUl9TMmhpX2drSHBaQnRndEVMYmFfRkQ4Znd3UkFtR1ZycTAxVDVwbzNUUVBVUlJVLXBRalpxMm1qMUUxcTBoMFptSkVrOE9VN2tFaVFJZnY1UjV1MXM0djBJcTltaUVSR0dvdWxHb2ZSLVlEcUdvenJVSWxqYzF2bzFtN29tSWFuOHc?oc=5"
+        }
+      ],
       "announcements": [],
       "weight_pct": 30.5
     },
@@ -156,7 +193,7 @@
         "high": 6983.0,
         "low": 6772.0,
         "intraday_range_pct": 3.02,
-        "volume": 23164,
+        "volume": 23156,
         "avg_volume_20d": 59049,
         "volume_vs_avg": 0.39,
         "volatility_20d_annualised_pct": 52.51,
@@ -189,7 +226,7 @@
         "high": 88.71,
         "low": 84.65,
         "intraday_range_pct": 4.78,
-        "volume": 12046,
+        "volume": 12006,
         "avg_volume_20d": 15892,
         "volume_vs_avg": 0.76,
         "volatility_20d_annualised_pct": 43.57,
@@ -222,9 +259,9 @@
         "high": 2002.8,
         "low": 1895.0,
         "intraday_range_pct": 5.71,
-        "volume": 2352052,
+        "volume": 1978455,
         "avg_volume_20d": 2647111,
-        "volume_vs_avg": 0.89,
+        "volume_vs_avg": 0.75,
         "volatility_20d_annualised_pct": 41.97,
         "high_52w": 2002.8,
         "low_52w": 601.35,
@@ -262,9 +299,9 @@
         "high": 167.32,
         "low": 163.55,
         "intraday_range_pct": 2.32,
-        "volume": 11413762,
+        "volume": 10966643,
         "avg_volume_20d": 12497584,
-        "volume_vs_avg": 0.91,
+        "volume_vs_avg": 0.88,
         "volatility_20d_annualised_pct": 33.54,
         "high_52w": 177.2,
         "low_52w": 126.32,
@@ -274,7 +311,38 @@
         "pnl_inr": 32450.0,
         "pnl_pct": 24.71
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Bank of India targets ₹31 lakh crore business by 2031; eyes larger RAM, cards franchise",
+          "source": "BusinessLine",
+          "published": "30 Nov 2026, 03:50 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOG5oTWVxVVNIUnpGS1JvTTdxUGFmdU15NEpkNDl6VFplS2gxRHVNTHhJaDZTWWRKdEVaNno5dzZpVXVPTEtZZXJkRFcyaTVKdHdzLUxxZDMyRldNcHM1bjNKUnc0SHRPVVR0M0FXakRtUFQ3akt4OHJQcEpYT3N5Tm44RjZEVUxTa01qYUxWcjI5ZlRjM2lVb2FOa01LN1RreDY0WVlFS0s3Q2NvSDN0enBnVUxseE5MaWd4VmZhdWRoY0lwR2JXUjMtRTFGclFZWWlCSHpvcURUU1A4Yk9hOFdOTHNvVDZPSEU0MGRhdi3SAfcBQVVfeXFMTXFvTm9rQ2lSOTBDcC1UaGJQVG96TG1YcFZQeXRCOGRsdHliY3lkc2JLNkk5bkFiVXRLWjF3RW9CMDk4SXE2cWZVVGxkWUJMWlZXc2RQUWF2REc4elE4bTQ1eVNvc3dIa3hydFZ6UUNjdDlOdHlLZ1B0aFZkTUFaVmVlNUxWTGlnTll3bGttd2NQclVyaFVidE8ybzI1T3Q0akJ3UEd3dFQ5bEY5ZldfMGVoSjRZYTJ5Q2xYM3BwbzcxQms0OXE2MXZyZWk0blhKdEtDaFRYdDhBZEhqcDdXaWxyX0lmcm5rY0Z1NHZ5bGhsUXZfRnNhQQ?oc=5"
+        },
+        {
+          "title": "State Bank of India Share Price Live Updates: Change In Corporate Office Address Of The Bank'S Registrar And Share Transfer Agent (RTA)",
+          "source": "Economic Times",
+          "published": "30 Nov 2026, 10:05 AM IST",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-today-live-30-nov-2026/liveblog/136281925.cms"
+        },
+        {
+          "title": "Not if, but by how much: Reserve Bank of India's rate-hike dilemma",
+          "source": "Business Standard",
+          "published": "29 Nov 2026, 09:12 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeVhRRktlV1JnOURGTHlYUmVoSWdOVExDWW13R2tYQ2g1TzZhN0hWSjhIOVVxTGpDVlBVZ0JoLXJJbUExa0J6cGs3bjcwaUFDb3FtbWtBd1k3T19PelFZOUV6aWhlcExOUmh6cjBYMzZCbkJxcXVLZmxxTlBPVEFFYnJZSHBsQWRyeXpXX0M0Q1lPb3lfeW5xZEYwcFJVaXZyWUVWNnhqcDAxd3d4V29QLTZzNlVpaUxuazBvMi1zQXlUb3VBeFROVjBUYVFteXfSAdQBQVVfeXFMTThCcnpLSDhOaEFqaU5wVk1IVExZa3JqT04yblRJTHFSTlpXX3Zxejh1ZUYtWTJHYmprU2xRX3ZhcTB3SHdJNzJCQkNXRjRmVUtSSHlKSzktcF95Tm04aFlmeGs5QWNEZVlXYm8zTVZGYk5jbE5feWZPVTdHamZnSHhXSTFRYlpFRkxkd0JIZUMxUnNTblFXeFpKazBOWGxxcks1cHJjQU45VWZWcXVocGdnejlhbTYyajJGVG1SdVU3SmtyT0xXMGlwTGZxbG1UYktldHA?oc=5"
+        },
+        {
+          "title": "Bank of India raises two MCLR rates from December 1: Will your loan EMI increase? What borrowers should know",
+          "source": "Livemint",
+          "published": "29 Nov 2026, 08:11 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaUljVHNGcV9Sc09aT25xMTB6bjJSY0ZRaU4wRWw0VFBPd1FRMUUtckg5Tm1lWHdSOXdyUjdDUGVGRHFBRmxUaUpaRHl3cGZ4MUpjU2gweFZkWkRXX0l1eUxVcWdtRWZfQkpoTW5HX09QNGZ4T0kzekozaDZxZHRTOFNORXdGMUJ2ejlzZ0hnSFYzYWpsTmxneWVySGZrcFg1UDJpR3RQbU14U0RCQjQwcFRoWGdET3NSNzNtSHBPQjRzUXI4RmVDeHZ3a0YyQjlxQlJGbnFsZTFRTTZfdnJZVEdjSlZiQ0FWVlpycWxB0gHzAUFVX3lxTE1DenBMYU5qTlVzdy0xOTlkU2lsWlgtdkh2cUlJQkllQW80RVcxcHc5c3R6NWhranVDeUNrQW1mM2xXVHd3NkRfY1ZjVkI0NFBfY0h6aUg2bm14Q0FNbHlBRGI4UVZIdFNOTzJNeFkxWko5U3otdVFxNFNsbmdldTRYUm5UN3YwNHBaTmxScXkzWXhHbXFnT0liaVh2cnVSNFF5OUh6M2ktTWt1SDBBLWVfVXQzN1ZlOC1MR2hPWElLYjU3b1lYbDVqcHNJUDZSMzFWc2VMTDY0VDhMODM4WjZjY3NNdGF0emFZcVZMeDF1MVNhWQ?oc=5"
+        },
+        {
+          "title": "Reserve Bank of India: Experts poll: Majority feels RBI to tighten repo by 25 bps, some expect 50 bps hike",
+          "source": "The Economic Times",
+          "published": "29 Nov 2026, 04:39 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT0hVbEhTXzlUT0M5T0xyT2N0ejBlaU9FSmR6MTNPdVhwWE50dWlyMjZOdmhTVTFON04ycVNWdW9uSFRZbG1YeGIxLXJWMURxTnBEb2JwMk9sZHJhcDFJUjBQWWYzYnItbU0zdmpCVkVISUZYZzdpakUwWmNFdk5OUDhxMWNSNE44RXBSLUl2b2h3Vk85cVpBWVBkcXYwdUFMSC1SVnlGV2o0dUxhc1hXSVRTa2xiNFBVM1IwLTlENUVRZ01kNnpKSHpnOVVzX2paMXpNMnlEelEtaV90LWdtQXUwMHBfcXh4bjBfUGM1SFV5R2ZlLWc4?oc=5"
+        }
+      ],
       "announcements": [],
       "weight_pct": 0.62
     },
@@ -295,7 +363,7 @@
         "high": 1413.9,
         "low": 1373.0,
         "intraday_range_pct": 2.98,
-        "volume": 3677529,
+        "volume": 3677528,
         "avg_volume_20d": 10140784,
         "volume_vs_avg": 0.36,
         "volatility_20d_annualised_pct": 16.7,

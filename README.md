@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 30 Nov 2026, 03:32 PM IST  |  **Market data as of:** 2026-11-30  |  **Start date:** 2026-10-16
+**Last updated:** 30 Nov 2026, 05:26 PM IST  |  **Market data as of:** 2026-11-30  |  **Start date:** 2026-10-16
 
 **Snapshot type:** End-of-day final snapshot
 
@@ -57,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 30 Nov 2026, 03:32 PM IST)
+## Performance (as on 30 Nov 2026, 05:26 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -118,7 +118,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,880.00 | +0.84% | ₹13,653.00 - ₹13,900.00 | 735,286 | 717,441 | 1.02x | 38.00% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,880.00 | +0.84% | ₹13,653.00 - ₹13,900.00 | 564,094 | 717,441 | 0.79x | 38.00% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -147,7 +147,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹152.22 | +0.53% | ₹150.35 - ₹154.40 | 43,509,186 | 25,200,172 | 1.73x | 49.24% | ₹138.58 - ₹211.92 |
+| ₹152.22 | +0.53% | ₹150.35 - ₹154.40 | 39,636,780 | 25,200,172 | 1.57x | 49.24% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -162,6 +162,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Broader indices outperform but APL Apollo Tubes, Ashok Leyland, Havells India tumble up to 29%](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQi1DbU40bEJDTDRScTRCQXZxdjNtRDNSMFZ2Z3BjTWxmeWRQNUd0ZzdBOTBKdGFpbzdWUTY4YXVzQmxIMENwbWdaZmdFRENza1ItUmhabktaWkVXaUZ5VFVPQ1p4VmgxMTZKYkExZDZnTHlBeUJVWUxXQUhBNGRlekRXMGxCcnZmd2RSa1R4N3doeXFQZEw4czBacHBCWmtaSTVwQW96eUZOVVlSbXlfVlZIVGhDTE1MYmhHNHVwekVud3VkOGMxMUpHUkUwbEtyOUQxVDlFa21VM0RWcXVDakswajY2MDNMd0t0NQ?oc=5) - _Moneycontrol.com, 29 Nov 2026, 12:02 PM IST_
 - [Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics) - _Ashok Leyland (official newsroom), 17 Nov 2026_
 
 </details>
@@ -176,7 +177,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,070.00 | +0.83% | ₹7,975.00 - ₹8,130.00 | 2,196,123 | 628,698 | 3.49x | 30.46% | ₹6,586.00 - ₹8,336.00 |
+| ₹8,070.00 | +0.83% | ₹7,975.00 - ₹8,130.00 | 1,412,815 | 628,698 | 2.25x | 30.46% | ₹6,586.00 - ₹8,336.00 |
 
 **Research reports**
 
@@ -191,7 +192,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Royal Enfield enters middleweight ADV battle with Himalayan 750](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFp6U3ltUWRUVU44VEx6b0tLaDNNWTZLT3hNOGNCOHhwTVFSM0dOXzJYa1k3aUhqVW93NW5yNzBBck1GQU9GRXFrZFZLbU5pN25qOE1XSGxLem1ub1o2YUpfZHZNRWJoeEVrRjBIZDNFOEQzYk03d1p0dW83Y2pKV29zRkZDbG9tT2VRekh4S05PSmZZYVJ6TlByY2xLOEl6SWh4bmh6dFdERVlYb3FVelgxSUt6SjZKRUplZdIBwwFBVV95cUxNdW5FZVJYYlBWTW90XzdNLWlzSllJUkZlSFF4d1E4YUdITjB6SG0tbGpUS1E1YXFBVGhpdkczZDhJdjNjM0V2QVZiU0xxMWpSX1BOT2hHSnFaMzZvQ2E2MnIwZTRpcFphYk1JRWVhSVlabS11QVVNQXpkWVI0dGRjb2tpVmpBYWlxSmloS0RkZkVlRXFSQVl3Nm5EczBidUQxOVJqNEdjSmNuTjZ6akoxaHBEY1REOVZpbDhCZUZwUkctN0U?oc=5) - _The Financial Express, 30 Nov 2026, 10:40 AM IST_
+- [Stocks To Watch: Tech Mahindra, HDFC Bank, Eicher Motors, Airtel](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXh5RHo2bHc2SWdjSmgzbEJhSVJNTEpHYU1jN1kwZ1ZZV1k3VUtvS2dtdDNvTi1FVGc1VV9yTDB5M0lqYjV0M0YzR01lVkVYOFFtZ0w0OTc5Y3VNSDQ4Y1F5MUJPTndxMEF6REo3bERYaFZ4cTJkbVVBTGw5NnIzRVpRWDFJZTdpemYyWGJRT3BsS0E3SUJOaDBLb0RBMUZZMjUydEJVSWJVSENTcmt6cjZZMA?oc=5) - _NDTV Profit, 29 Nov 2026, 03:18 PM IST_
+- [He sold seeds from a Royal Enfield and built a Rs 3,550 crore seed empire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1JVT1lnajQ4Tmp5TWs5TnZVZXQzaTNLd0R6OUUzcGtfQ0hZYUJ6Y2w5Z2lDaGN4SnFRTEl5bDd6TDU1aTVzaV9UcHNoeEdweEk0SFMwQXV6dGpHTVpGekZWT25WSTR1czdSQXNZa1VTcFRNamZMQ2VjUWttTnlTLXVmVUZnUnA2M2tZLWlDOEl1VU9yRjBzVHlGY0xZUm5PN1NKeVp3WGlqanY3Y05GVWczbnMyX1BxYlJ4cjg0MU_SAccBQVVfeXFMTVp2eVlGclJiN3RQcFFYMHVSdG1LRmtwblRaWTFnX2ltS3E5OWQwZDhaMjRtRExUWjN5ODU0ZHJqYTlTclBnWDNnejhyZjY5VXV5WHFheXlIdEk4VmdHTURxZ1ZPakNuWU1jamcwaU82WkZ6UVFxTXppd0IwWmQwRnBqQ2p4WlVKQ09nSWVlYnhhbE1Ob1ZMaXl6NlU0WnJJY3JzSk84cnhHWFZNbGM0c3E5aEVFZHVvOXJ6U1U5R2pfNjFramtpdw?oc=5) - _The Financial Express, 29 Nov 2026, 09:00 AM IST_
+- [How Royal Enfield still outsells six western rivals combined](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmNNRUUwUzY2LVJaWV9yeFlqbkZ0NEJOUXRDMmZ1LUwyZXYtbXpIeTNra2dncTN0TXhhS1Q1ZTQtUHNfODJKVGYwZ2wxMnNiTUNMMlo1S1NMdUR1UTJzeFJnbW9oLU45TE1RWUtMZnRXUFJ4TEZmVUQwbEtzQlhCNWlIblh5b3NzNElDRlpVMjNKRkhjLVg5VV9GdWQxVkpadmlIeWNkMzBHc05oT3l1Vm1sVUtHLVlr0gG_AUFVX3lxTFBkbndBWHRDQW1vc2dpZnZrOGl0aTFEWEthbjF5emR5dE5UcUkyV1Q0cV84OENYckk2X2xRWUZhajdEZ3VvZFhRVTA3c09yeUI5THRLNWdTM3FCTnp0alcyODB4OXA0bmZHSGJiU3hReGRTMDVsYUJ0WEFxM1p0QjJvQl9WWUdDT1FZdGhWYVk1eURDUktyOThuYk5TQjhsRU1aTm9iZXEtM3V6ZG03ZElmckZJSWxiOTVzb0d3Mml3?oc=5) - _The Financial Express, 29 Nov 2026, 01:21 AM IST_
+- [Royal Enfield Himalayan 750 launched: Price, features, booking date and more](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFh6Yk5DTVJSYnNJcmxpeUdycXVycGNSTTRsZkpwQW5fUjNsOVltOUpUSkQwVF93R0ZhQ2xGa0lIbHdPNWMxZGRaZ0FOZXBxVlhKbktleGI1QUdkTkZLR25HQk0tYjJnbl9QRmdxV0RjUy1kY2JINUY0Nk04czhUNy1nOUY0UXB3SXlJUGVuNUg3aTZhcEkweU9rak1hTXlrb3VuVU93RFNDUTFCUnFDUGdibnVzRzRXMnfSAcIBQVVfeXFMUEdlS0xpOC03Sjg2Tnc5M3JHaUVjdVIxZ3E0Y3E3Z3dBdUNUQTlhMFFWQWptYXMxM0RkTGExbDFrUl9TMmhpX2drSHBaQnRndEVMYmFfRkQ4Znd3UkFtR1ZycTAxVDVwbzNUUVBVUlJVLXBRalpxMm1qMUUxcTBoMFptSkVrOE9VN2tFaVFJZnY1UjV1MXM0djBJcTltaUVSR0dvdWxHb2ZSLVlEcUdvenJVSWxqYzF2bzFtN29tSWFuOHc?oc=5) - _NDTV Profit, 28 Nov 2026, 04:11 PM IST_
 
 </details>
 
@@ -205,7 +210,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,811.50 | -2.46% | ₹6,772.00 - ₹6,983.00 | 23,164 | 59,049 | 0.39x | 52.51% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,811.50 | -2.46% | ₹6,772.00 - ₹6,983.00 | 23,156 | 59,049 | 0.39x | 52.51% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -233,7 +238,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹86.89 | +2.32% | ₹84.65 - ₹88.71 | 12,046 | 15,892 | 0.76x | 43.57% | ₹76.41 - ₹122.12 |
+| ₹86.89 | +2.32% | ₹84.65 - ₹88.71 | 12,006 | 15,892 | 0.76x | 43.57% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -261,7 +266,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,002.80 | +6.06% | ₹1,895.00 - ₹2,002.80 | 2,352,052 | 2,647,111 | 0.89x | 41.97% | ₹601.35 - ₹2,002.80 |
+| ₹2,002.80 | +6.06% | ₹1,895.00 - ₹2,002.80 | 1,978,455 | 2,647,111 | 0.75x | 41.97% | ₹601.35 - ₹2,002.80 |
 
 **Research reports**
 
@@ -289,7 +294,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹163.78 | +0.79% | ₹163.55 - ₹167.32 | 11,413,762 | 12,497,584 | 0.91x | 33.54% | ₹126.32 - ₹177.20 |
+| ₹163.78 | +0.79% | ₹163.55 - ₹167.32 | 10,966,643 | 12,497,584 | 0.88x | 33.54% | ₹126.32 - ₹177.20 |
 
 **Research reports**
 
@@ -303,7 +308,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Bank of India targets ₹31 lakh crore business by 2031; eyes larger RAM, cards franchise](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOG5oTWVxVVNIUnpGS1JvTTdxUGFmdU15NEpkNDl6VFplS2gxRHVNTHhJaDZTWWRKdEVaNno5dzZpVXVPTEtZZXJkRFcyaTVKdHdzLUxxZDMyRldNcHM1bjNKUnc0SHRPVVR0M0FXakRtUFQ3akt4OHJQcEpYT3N5Tm44RjZEVUxTa01qYUxWcjI5ZlRjM2lVb2FOa01LN1RreDY0WVlFS0s3Q2NvSDN0enBnVUxseE5MaWd4VmZhdWRoY0lwR2JXUjMtRTFGclFZWWlCSHpvcURUU1A4Yk9hOFdOTHNvVDZPSEU0MGRhdi3SAfcBQVVfeXFMTXFvTm9rQ2lSOTBDcC1UaGJQVG96TG1YcFZQeXRCOGRsdHliY3lkc2JLNkk5bkFiVXRLWjF3RW9CMDk4SXE2cWZVVGxkWUJMWlZXc2RQUWF2REc4elE4bTQ1eVNvc3dIa3hydFZ6UUNjdDlOdHlLZ1B0aFZkTUFaVmVlNUxWTGlnTll3bGttd2NQclVyaFVidE8ybzI1T3Q0akJ3UEd3dFQ5bEY5ZldfMGVoSjRZYTJ5Q2xYM3BwbzcxQms0OXE2MXZyZWk0blhKdEtDaFRYdDhBZEhqcDdXaWxyX0lmcm5rY0Z1NHZ5bGhsUXZfRnNhQQ?oc=5) - _BusinessLine, 30 Nov 2026, 03:50 PM IST_
+- [State Bank of India Share Price Live Updates: Change In Corporate Office Address Of The Bank'S Registrar And Share Transfer Agent (RTA)](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-today-live-30-nov-2026/liveblog/136281925.cms) - _Economic Times, 30 Nov 2026, 10:05 AM IST_
+- [Not if, but by how much: Reserve Bank of India's rate-hike dilemma](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeVhRRktlV1JnOURGTHlYUmVoSWdOVExDWW13R2tYQ2g1TzZhN0hWSjhIOVVxTGpDVlBVZ0JoLXJJbUExa0J6cGs3bjcwaUFDb3FtbWtBd1k3T19PelFZOUV6aWhlcExOUmh6cjBYMzZCbkJxcXVLZmxxTlBPVEFFYnJZSHBsQWRyeXpXX0M0Q1lPb3lfeW5xZEYwcFJVaXZyWUVWNnhqcDAxd3d4V29QLTZzNlVpaUxuazBvMi1zQXlUb3VBeFROVjBUYVFteXfSAdQBQVVfeXFMTThCcnpLSDhOaEFqaU5wVk1IVExZa3JqT04yblRJTHFSTlpXX3Zxejh1ZUYtWTJHYmprU2xRX3ZhcTB3SHdJNzJCQkNXRjRmVUtSSHlKSzktcF95Tm04aFlmeGs5QWNEZVlXYm8zTVZGYk5jbE5feWZPVTdHamZnSHhXSTFRYlpFRkxkd0JIZUMxUnNTblFXeFpKazBOWGxxcks1cHJjQU45VWZWcXVocGdnejlhbTYyajJGVG1SdVU3SmtyT0xXMGlwTGZxbG1UYktldHA?oc=5) - _Business Standard, 29 Nov 2026, 09:12 PM IST_
+- [Bank of India raises two MCLR rates from December 1: Will your loan EMI increase? What borrowers should know](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaUljVHNGcV9Sc09aT25xMTB6bjJSY0ZRaU4wRWw0VFBPd1FRMUUtckg5Tm1lWHdSOXdyUjdDUGVGRHFBRmxUaUpaRHl3cGZ4MUpjU2gweFZkWkRXX0l1eUxVcWdtRWZfQkpoTW5HX09QNGZ4T0kzekozaDZxZHRTOFNORXdGMUJ2ejlzZ0hnSFYzYWpsTmxneWVySGZrcFg1UDJpR3RQbU14U0RCQjQwcFRoWGdET3NSNzNtSHBPQjRzUXI4RmVDeHZ3a0YyQjlxQlJGbnFsZTFRTTZfdnJZVEdjSlZiQ0FWVlpycWxB0gHzAUFVX3lxTE1DenBMYU5qTlVzdy0xOTlkU2lsWlgtdkh2cUlJQkllQW80RVcxcHc5c3R6NWhranVDeUNrQW1mM2xXVHd3NkRfY1ZjVkI0NFBfY0h6aUg2bm14Q0FNbHlBRGI4UVZIdFNOTzJNeFkxWko5U3otdVFxNFNsbmdldTRYUm5UN3YwNHBaTmxScXkzWXhHbXFnT0liaVh2cnVSNFF5OUh6M2ktTWt1SDBBLWVfVXQzN1ZlOC1MR2hPWElLYjU3b1lYbDVqcHNJUDZSMzFWc2VMTDY0VDhMODM4WjZjY3NNdGF0emFZcVZMeDF1MVNhWQ?oc=5) - _Livemint, 29 Nov 2026, 08:11 PM IST_
+- [Reserve Bank of India: Experts poll: Majority feels RBI to tighten repo by 25 bps, some expect 50 bps hike](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT0hVbEhTXzlUT0M5T0xyT2N0ejBlaU9FSmR6MTNPdVhwWE50dWlyMjZOdmhTVTFON04ycVNWdW9uSFRZbG1YeGIxLXJWMURxTnBEb2JwMk9sZHJhcDFJUjBQWWYzYnItbU0zdmpCVkVISUZYZzdpakUwWmNFdk5OUDhxMWNSNE44RXBSLUl2b2h3Vk85cVpBWVBkcXYwdUFMSC1SVnlGV2o0dUxhc1hXSVRTa2xiNFBVM1IwLTlENUVRZ01kNnpKSHpnOVVzX2paMXpNMnlEelEtaV90LWdtQXUwMHBfcXh4bjBfUGM1SFV5R2ZlLWc4?oc=5) - _The Economic Times, 29 Nov 2026, 04:39 PM IST_
 
 </details>
 
@@ -317,7 +326,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,407.00 | +2.60% | ₹1,373.00 - ₹1,413.90 | 3,677,529 | 10,140,784 | 0.36x | 16.70% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,407.00 | +2.60% | ₹1,373.00 - ₹1,413.90 | 3,677,528 | 10,140,784 | 0.36x | 16.70% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
