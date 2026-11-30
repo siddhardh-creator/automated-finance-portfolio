@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "30 Nov 2026, 08:26 PM IST",
+  "generated_at_ist": "30 Nov 2026, 08:35 PM IST",
   "as_of": "2026-11-30",
-  "snapshot_type": "Live intraday snapshot",
+  "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -56,12 +56,6 @@
         "pnl_pct": 20.81
       },
       "news": [
-        {
-          "title": "Maruti inks pact with Gujarat govt to set up manufacturing labs at ITIs",
-          "source": "Business Standard",
-          "published": "30 Nov 2026, 01:25 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzZES3R5NjUycEFrZi1VZmc2cFNkeUJvUkZBTFQxVnlzWng0QlB0Tm11SjRrS2ZSUDdoN3B1TmV2WHNRbWY0WFRoRE92ZXRqcnlmbzdtZTNXTnB5SkQ1R29jTFpuNjVVZzh2bGlqb0dMQ01vc1JaRWNFUExiOFVGWmFfSTRIUUUzazBXOW90SGg2Rnl1NmVtMUIzU2dSUjBEQjdxZmhKNVdfcU5DdDNkLWl6ZWFiMkZybVVIM3g5WFJHSXFyX25ubzBqdi1aSkdpOW9sT2NDVdIB3AFBVV95cUxOMlVtRGdlTlh6UlVNcm1VZ1Vub1B4SlByamxyVVhZSkNNajRqRng5cDZNNzlXOUZwTTZMMS1QX05LelFfNk16Q2hoTXhsYlRHaEJxbkZVSXkxZkxybXc5Q1BINmVQeG9oeWF0R0VOemxQVXE5ekFHMHJsTVpsYS1NN0JQT3J2RU5HQUJjdlVWdk1WTXYxRFp0M2otV1NsWmFoTXgxLUdjQlAyZTJ3V09rMjBudHhudmZBaTVKdXlMREdSZy1CZUMtaTIwZlJMNWtGc1A4UVZwbHJzR0Na?oc=5"
-        },
         {
           "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
           "source": "Economic Times",
@@ -161,22 +155,22 @@
           "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-30-nov-2026/liveblog/136281927.cms"
         },
         {
-          "title": "Stocks To Watch: Tech Mahindra, HDFC Bank, Eicher Motors, Airtel",
-          "source": "NDTV Profit",
-          "published": "29 Nov 2026, 03:18 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXh5RHo2bHc2SWdjSmgzbEJhSVJNTEpHYU1jN1kwZ1ZZV1k3VUtvS2dtdDNvTi1FVGc1VV9yTDB5M0lqYjV0M0YzR01lVkVYOFFtZ0w0OTc5Y3VNSDQ4Y1F5MUJPTndxMEF6REo3bERYaFZ4cTJkbVVBTGw5NnIzRVpRWDFJZTdpemYyWGJRT3BsS0E3SUJOaDBLb0RBMUZZMjUydEJVSWJVSENTcmt6cjZZMA?oc=5"
-        },
-        {
           "title": "He sold seeds from a Royal Enfield and built a Rs 3,550 crore seed empire",
           "source": "The Financial Express",
           "published": "29 Nov 2026, 09:00 AM IST",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1JVT1lnajQ4Tmp5TWs5TnZVZXQzaTNLd0R6OUUzcGtfQ0hZYUJ6Y2w5Z2lDaGN4SnFRTEl5bDd6TDU1aTVzaV9UcHNoeEdweEk0SFMwQXV6dGpHTVpGekZWT25WSTR1czdSQXNZa1VTcFRNamZMQ2VjUWttTnlTLXVmVUZnUnA2M2tZLWlDOEl1VU9yRjBzVHlGY0xZUm5PN1NKeVp3WGlqanY3Y05GVWczbnMyX1BxYlJ4cjg0MU_SAccBQVVfeXFMTVp2eVlGclJiN3RQcFFYMHVSdG1LRmtwblRaWTFnX2ltS3E5OWQwZDhaMjRtRExUWjN5ODU0ZHJqYTlTclBnWDNnejhyZjY5VXV5WHFheXlIdEk4VmdHTURxZ1ZPakNuWU1jamcwaU82WkZ6UVFxTXppd0IwWmQwRnBqQ2p4WlVKQ09nSWVlYnhhbE1Ob1ZMaXl6NlU0WnJJY3JzSk84cnhHWFZNbGM0c3E5aEVFZHVvOXJ6U1U5R2pfNjFramtpdw?oc=5"
         },
         {
-          "title": "How Royal Enfield still outsells six western rivals combined",
-          "source": "The Financial Express",
-          "published": "29 Nov 2026, 01:21 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmNNRUUwUzY2LVJaWV9yeFlqbkZ0NEJOUXRDMmZ1LUwyZXYtbXpIeTNra2dncTN0TXhhS1Q1ZTQtUHNfODJKVGYwZ2wxMnNiTUNMMlo1S1NMdUR1UTJzeFJnbW9oLU45TE1RWUtMZnRXUFJ4TEZmVUQwbEtzQlhCNWlIblh5b3NzNElDRlpVMjNKRkhjLVg5VV9GdWQxVkpadmlIeWNkMzBHc05oT3l1Vm1sVUtHLVlr0gG_AUFVX3lxTFBkbndBWHRDQW1vc2dpZnZrOGl0aTFEWEthbjF5emR5dE5UcUkyV1Q0cV84OENYckk2X2xRWUZhajdEZ3VvZFhRVTA3c09yeUI5THRLNWdTM3FCTnp0alcyODB4OXA0bmZHSGJiU3hReGRTMDVsYUJ0WEFxM1p0QjJvQl9WWUdDT1FZdGhWYVk1eURDUktyOThuYk5TQjhsRU1aTm9iZXEtM3V6ZG03ZElmckZJSWxiOTVzb0d3Mml3?oc=5"
+          "title": "Royal Enfield Himalayan 750 launched: Price, features, booking date and more",
+          "source": "NDTV Profit",
+          "published": "28 Nov 2026, 04:11 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFh6Yk5DTVJSYnNJcmxpeUdycXVycGNSTTRsZkpwQW5fUjNsOVltOUpUSkQwVF93R0ZhQ2xGa0lIbHdPNWMxZGRaZ0FOZXBxVlhKbktleGI1QUdkTkZLR25HQk0tYjJnbl9QRmdxV0RjUy1kY2JINUY0Nk04czhUNy1nOUY0UXB3SXlJUGVuNUg3aTZhcEkweU9rak1hTXlrb3VuVU93RFNDUTFCUnFDUGdibnVzRzRXMnfSAcIBQVVfeXFMUEdlS0xpOC03Sjg2Tnc5M3JHaUVjdVIxZ3E0Y3E3Z3dBdUNUQTlhMFFWQWptYXMxM0RkTGExbDFrUl9TMmhpX2drSHBaQnRndEVMYmFfRkQ4Znd3UkFtR1ZycTAxVDVwbzNUUVBVUlJVLXBRalpxMm1qMUUxcTBoMFptSkVrOE9VN2tFaVFJZnY1UjV1MXM0djBJcTltaUVSR0dvdWxHb2ZSLVlEcUdvenJVSWxqYzF2bzFtN29tSWFuOHc?oc=5"
+        },
+        {
+          "title": "Royal Enfield Himalayan 750 launched in India at Rs 4.89 lakh, gets 743cc engine and cruise control",
+          "source": "The Economic Times",
+          "published": "27 Nov 2026, 10:38 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWnMwc05TVlFNZVIzTFFWbjQ2SlN1UHRBVUNKdE5RR3NDbzdiTGhQZFlvWGhCTWpmcmhtSUhjSFVJdVF1TlFackhuOWQtUUl4T3VjemF5MEdZYi0tckViWjYtVDd0RkYxazBlQmJwX2tMNnFIZG03R205SE0zUmlwdE5WVHVWdy05d3dwMVN6LTM2SENMMWFCZXJDZVNsam1VUWM3NDRYZXpFZU10bDR6MFlmeGpiZnJYYzJLVl9Bajg3V3FFaUhCVzdidllvaFQwVGhNZWRlVlEyeDRUVjQyRGVZaVFpQzB3RHFjMkZYaXpZbzBrVjFSZDlaQldqd9IBgwJBVV95cUxNMXRza3dKaG5Rd2tpTEUyYU95NWZEUTZ1MjdkMkpKMlcxTEppX2tuY1J6eGRoNjBOZXhTZWNISGcxOElzRTgxOXJkeGNhaTZhV1otYWYwUWFwSnNvdHJ5aWVydTNidm9QdEg4SlNvMUZ4eFJYUjZTekI0bHEwYzBUZEhyd3ZXbHhGZkY4OGJ4YUt3UGNaOW1QMTFydFM3NU52WHlxaWhVSlZ1VFpFaENqcXplaFJ4QklnOTBGN0w4RlQyalRxamNmU3FsTlhFaHJnTnkxeGNlOHcwQlZleUJuY0QtLUdJODd0Y0hyM1hwb2l5cGZpQW11MHBfZnNtNzJyb2d3?oc=5"
         }
       ],
       "announcements": [],

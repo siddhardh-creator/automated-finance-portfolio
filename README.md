@@ -2,11 +2,9 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 30 Nov 2026, 08:26 PM IST  |  **Market data as of:** 2026-11-30  |  **Start date:** 2026-10-16
+**Last updated:** 30 Nov 2026, 08:35 PM IST  |  **Market data as of:** 2026-11-30  |  **Start date:** 2026-10-16
 
-**Snapshot type:** Live intraday snapshot
-
-_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
+**Snapshot type:** End-of-day final snapshot
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -33,14 +31,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,880.00 | - | ₹13,765.00 | +0.84% | ₹40,25,200 | 15.2% | ₹6,93,390 | +20.81% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹152.22 | - | ₹151.42 | +0.53% | ₹1,52,220 | 0.6% | ₹4,500 | +3.05% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,070.00 | - | ₹8,003.50 | +0.83% | ₹80,70,000 | 30.5% | ₹8,04,000 | +11.07% |
-| Linde India | 500 | ₹5,961.00 | ₹6,811.50 | - | ₹6,983.00 | -2.46% | ₹34,05,750 | 12.9% | ₹4,25,250 | +14.27% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹86.89 | - | ₹84.92 | +2.32% | ₹86,890 | 0.3% | ₹1,890 | +2.22% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,002.80 | - | ₹1,888.40 | +6.06% | ₹20,02,800 | 7.6% | ₹3,25,600 | +19.41% |
-| Bank of India | 1,000 | ₹131.33 | ₹163.78 | - | ₹162.50 | +0.79% | ₹1,63,780 | 0.6% | ₹32,450 | +24.71% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,407.00 | - | ₹1,371.40 | +2.60% | ₹14,07,000 | 5.3% | -₹32,200 | -2.24% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,880.00 | ₹13,880.00 | ₹13,765.00 | +0.84% | ₹40,25,200 | 15.2% | ₹6,93,390 | +20.81% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹152.22 | ₹152.22 | ₹151.42 | +0.53% | ₹1,52,220 | 0.6% | ₹4,500 | +3.05% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,070.00 | ₹8,070.00 | ₹8,003.50 | +0.83% | ₹80,70,000 | 30.5% | ₹8,04,000 | +11.07% |
+| Linde India | 500 | ₹5,961.00 | ₹6,811.50 | ₹6,811.50 | ₹6,983.00 | -2.46% | ₹34,05,750 | 12.9% | ₹4,25,250 | +14.27% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹86.89 | ₹86.89 | ₹84.92 | +2.32% | ₹86,890 | 0.3% | ₹1,890 | +2.22% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,002.80 | ₹2,002.80 | ₹1,888.40 | +6.06% | ₹20,02,800 | 7.6% | ₹3,25,600 | +19.41% |
+| Bank of India | 1,000 | ₹131.33 | ₹163.78 | ₹163.78 | ₹162.50 | +0.79% | ₹1,63,780 | 0.6% | ₹32,450 | +24.71% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,407.00 | ₹1,407.00 | ₹1,371.40 | +2.60% | ₹14,07,000 | 5.3% | -₹32,200 | -2.24% |
 
 **Best since buy:** Bank of India (+24.71%)  ·  **Worst since buy:** Jio Platforms (-2.24%)  ·  **Biggest mover today:** Ather Energy (+6.06%)
 
@@ -59,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 30 Nov 2026, 08:26 PM IST)
+## Performance (as on 30 Nov 2026, 08:35 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -135,7 +133,6 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Maruti inks pact with Gujarat govt to set up manufacturing labs at ITIs](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzZES3R5NjUycEFrZi1VZmc2cFNkeUJvUkZBTFQxVnlzWng0QlB0Tm11SjRrS2ZSUDdoN3B1TmV2WHNRbWY0WFRoRE92ZXRqcnlmbzdtZTNXTnB5SkQ1R29jTFpuNjVVZzh2bGlqb0dMQ01vc1JaRWNFUExiOFVGWmFfSTRIUUUzazBXOW90SGg2Rnl1NmVtMUIzU2dSUjBEQjdxZmhKNVdfcU5DdDNkLWl6ZWFiMkZybVVIM3g5WFJHSXFyX25ubzBqdi1aSkdpOW9sT2NDVdIB3AFBVV95cUxOMlVtRGdlTlh6UlVNcm1VZ1Vub1B4SlByamxyVVhZSkNNajRqRng5cDZNNzlXOUZwTTZMMS1QX05LelFfNk16Q2hoTXhsYlRHaEJxbkZVSXkxZkxybXc5Q1BINmVQeG9oeWF0R0VOemxQVXE5ekFHMHJsTVpsYS1NN0JQT3J2RU5HQUJjdlVWdk1WTXYxRFp0M2otV1NsWmFoTXgxLUdjQlAyZTJ3V09rMjBudHhudmZBaTVKdXlMREdSZy1CZUMtaTIwZlJMNWtGc1A4UVZwbHJzR0Na?oc=5) - _Business Standard, 30 Nov 2026, 01:25 PM IST_
 - [Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-live-updates-30-nov-2026/liveblog/136281986.cms) - _Economic Times, 30 Nov 2026, 10:06 AM IST_
 
 </details>
@@ -197,9 +194,9 @@ _▲ buy · ▼ sell_
 
 - [Royal Enfield enters middleweight ADV battle with Himalayan 750](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFp6U3ltUWRUVU44VEx6b0tLaDNNWTZLT3hNOGNCOHhwTVFSM0dOXzJYa1k3aUhqVW93NW5yNzBBck1GQU9GRXFrZFZLbU5pN25qOE1XSGxLem1ub1o2YUpfZHZNRWJoeEVrRjBIZDNFOEQzYk03d1p0dW83Y2pKV29zRkZDbG9tT2VRekh4S05PSmZZYVJ6TlByY2xLOEl6SWh4bmh6dFdERVlYb3FVelgxSUt6SjZKRUplZdIBwwFBVV95cUxNdW5FZVJYYlBWTW90XzdNLWlzSllJUkZlSFF4d1E4YUdITjB6SG0tbGpUS1E1YXFBVGhpdkczZDhJdjNjM0V2QVZiU0xxMWpSX1BOT2hHSnFaMzZvQ2E2MnIwZTRpcFphYk1JRWVhSVlabS11QVVNQXpkWVI0dGRjb2tpVmpBYWlxSmloS0RkZkVlRXFSQVl3Nm5EczBidUQxOVJqNEdjSmNuTjZ6akoxaHBEY1REOVZpbDhCZUZwUkctN0U?oc=5) - _The Financial Express, 30 Nov 2026, 10:40 AM IST_
 - [Eicher Motors Share Price Highlights: Eicher Motors Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-30-nov-2026/liveblog/136281927.cms) - _Economic Times, 30 Nov 2026, 10:05 AM IST_
-- [Stocks To Watch: Tech Mahindra, HDFC Bank, Eicher Motors, Airtel](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXh5RHo2bHc2SWdjSmgzbEJhSVJNTEpHYU1jN1kwZ1ZZV1k3VUtvS2dtdDNvTi1FVGc1VV9yTDB5M0lqYjV0M0YzR01lVkVYOFFtZ0w0OTc5Y3VNSDQ4Y1F5MUJPTndxMEF6REo3bERYaFZ4cTJkbVVBTGw5NnIzRVpRWDFJZTdpemYyWGJRT3BsS0E3SUJOaDBLb0RBMUZZMjUydEJVSWJVSENTcmt6cjZZMA?oc=5) - _NDTV Profit, 29 Nov 2026, 03:18 PM IST_
 - [He sold seeds from a Royal Enfield and built a Rs 3,550 crore seed empire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1JVT1lnajQ4Tmp5TWs5TnZVZXQzaTNLd0R6OUUzcGtfQ0hZYUJ6Y2w5Z2lDaGN4SnFRTEl5bDd6TDU1aTVzaV9UcHNoeEdweEk0SFMwQXV6dGpHTVpGekZWT25WSTR1czdSQXNZa1VTcFRNamZMQ2VjUWttTnlTLXVmVUZnUnA2M2tZLWlDOEl1VU9yRjBzVHlGY0xZUm5PN1NKeVp3WGlqanY3Y05GVWczbnMyX1BxYlJ4cjg0MU_SAccBQVVfeXFMTVp2eVlGclJiN3RQcFFYMHVSdG1LRmtwblRaWTFnX2ltS3E5OWQwZDhaMjRtRExUWjN5ODU0ZHJqYTlTclBnWDNnejhyZjY5VXV5WHFheXlIdEk4VmdHTURxZ1ZPakNuWU1jamcwaU82WkZ6UVFxTXppd0IwWmQwRnBqQ2p4WlVKQ09nSWVlYnhhbE1Ob1ZMaXl6NlU0WnJJY3JzSk84cnhHWFZNbGM0c3E5aEVFZHVvOXJ6U1U5R2pfNjFramtpdw?oc=5) - _The Financial Express, 29 Nov 2026, 09:00 AM IST_
-- [How Royal Enfield still outsells six western rivals combined](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmNNRUUwUzY2LVJaWV9yeFlqbkZ0NEJOUXRDMmZ1LUwyZXYtbXpIeTNra2dncTN0TXhhS1Q1ZTQtUHNfODJKVGYwZ2wxMnNiTUNMMlo1S1NMdUR1UTJzeFJnbW9oLU45TE1RWUtMZnRXUFJ4TEZmVUQwbEtzQlhCNWlIblh5b3NzNElDRlpVMjNKRkhjLVg5VV9GdWQxVkpadmlIeWNkMzBHc05oT3l1Vm1sVUtHLVlr0gG_AUFVX3lxTFBkbndBWHRDQW1vc2dpZnZrOGl0aTFEWEthbjF5emR5dE5UcUkyV1Q0cV84OENYckk2X2xRWUZhajdEZ3VvZFhRVTA3c09yeUI5THRLNWdTM3FCTnp0alcyODB4OXA0bmZHSGJiU3hReGRTMDVsYUJ0WEFxM1p0QjJvQl9WWUdDT1FZdGhWYVk1eURDUktyOThuYk5TQjhsRU1aTm9iZXEtM3V6ZG03ZElmckZJSWxiOTVzb0d3Mml3?oc=5) - _The Financial Express, 29 Nov 2026, 01:21 AM IST_
+- [Royal Enfield Himalayan 750 launched: Price, features, booking date and more](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFh6Yk5DTVJSYnNJcmxpeUdycXVycGNSTTRsZkpwQW5fUjNsOVltOUpUSkQwVF93R0ZhQ2xGa0lIbHdPNWMxZGRaZ0FOZXBxVlhKbktleGI1QUdkTkZLR25HQk0tYjJnbl9QRmdxV0RjUy1kY2JINUY0Nk04czhUNy1nOUY0UXB3SXlJUGVuNUg3aTZhcEkweU9rak1hTXlrb3VuVU93RFNDUTFCUnFDUGdibnVzRzRXMnfSAcIBQVVfeXFMUEdlS0xpOC03Sjg2Tnc5M3JHaUVjdVIxZ3E0Y3E3Z3dBdUNUQTlhMFFWQWptYXMxM0RkTGExbDFrUl9TMmhpX2drSHBaQnRndEVMYmFfRkQ4Znd3UkFtR1ZycTAxVDVwbzNUUVBVUlJVLXBRalpxMm1qMUUxcTBoMFptSkVrOE9VN2tFaVFJZnY1UjV1MXM0djBJcTltaUVSR0dvdWxHb2ZSLVlEcUdvenJVSWxqYzF2bzFtN29tSWFuOHc?oc=5) - _NDTV Profit, 28 Nov 2026, 04:11 PM IST_
+- [Royal Enfield Himalayan 750 launched in India at Rs 4.89 lakh, gets 743cc engine and cruise control](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWnMwc05TVlFNZVIzTFFWbjQ2SlN1UHRBVUNKdE5RR3NDbzdiTGhQZFlvWGhCTWpmcmhtSUhjSFVJdVF1TlFackhuOWQtUUl4T3VjemF5MEdZYi0tckViWjYtVDd0RkYxazBlQmJwX2tMNnFIZG03R205SE0zUmlwdE5WVHVWdy05d3dwMVN6LTM2SENMMWFCZXJDZVNsam1VUWM3NDRYZXpFZU10bDR6MFlmeGpiZnJYYzJLVl9Bajg3V3FFaUhCVzdidllvaFQwVGhNZWRlVlEyeDRUVjQyRGVZaVFpQzB3RHFjMkZYaXpZbzBrVjFSZDlaQldqd9IBgwJBVV95cUxNMXRza3dKaG5Rd2tpTEUyYU95NWZEUTZ1MjdkMkpKMlcxTEppX2tuY1J6eGRoNjBOZXhTZWNISGcxOElzRTgxOXJkeGNhaTZhV1otYWYwUWFwSnNvdHJ5aWVydTNidm9QdEg4SlNvMUZ4eFJYUjZTekI0bHEwYzBUZEhyd3ZXbHhGZkY4OGJ4YUt3UGNaOW1QMTFydFM3NU52WHlxaWhVSlZ1VFpFaENqcXplaFJ4QklnOTBGN0w4RlQyalRxamNmU3FsTlhFaHJnTnkxeGNlOHcwQlZleUJuY0QtLUdJODd0Y0hyM1hwb2l5cGZpQW11MHBfZnNtNzJyb2d3?oc=5) - _The Economic Times, 27 Nov 2026, 10:38 PM IST_
 
 </details>
 
