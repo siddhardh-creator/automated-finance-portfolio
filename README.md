@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 30 Nov 2026, 01:32 PM IST  |  **Market data as of:** 2026-11-30  |  **Start date:** 2026-10-16
+**Last updated:** 30 Nov 2026, 02:32 PM IST  |  **Market data as of:** 2026-11-30  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,62,91,082** |
-| Total P&L | **₹16,92,352 (+6.88%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹20,89,840 |
+| Current value | **₹2,62,62,492** |
+| Total P&L | **₹16,63,762 (+6.76%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹20,61,250 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | ₹3,110 (+0.01%) |
-| Nifty 50 since start (same money invested) | +12.77% |
-| Outperformance vs Nifty 50 | -5.89% |
+| Today's change | -₹25,480 (-0.10%) |
+| Nifty 50 since start (same money invested) | +12.67% |
+| Outperformance vs Nifty 50 | -5.91% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,703.00 | - | ₹13,765.00 | -0.45% | ₹39,73,870 | 15.1% | ₹6,42,060 | +19.27% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹150.93 | - | ₹151.42 | -0.32% | ₹1,50,930 | 0.6% | ₹3,210 | +2.17% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,000.00 | - | ₹8,003.50 | -0.04% | ₹80,00,000 | 30.4% | ₹7,34,000 | +10.10% |
-| Linde India | 500 | ₹5,961.00 | ₹6,857.50 | - | ₹6,983.00 | -1.80% | ₹34,28,750 | 13.0% | ₹4,48,250 | +15.04% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹87.57 | - | ₹84.92 | +3.12% | ₹87,570 | 0.3% | ₹2,570 | +3.02% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹1,947.00 | - | ₹1,888.40 | +3.10% | ₹19,47,000 | 7.4% | ₹2,69,800 | +16.09% |
-| Bank of India | 1,000 | ₹131.33 | ₹165.28 | - | ₹162.50 | +1.71% | ₹1,65,280 | 0.6% | ₹33,950 | +25.85% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,395.20 | - | ₹1,371.40 | +1.74% | ₹13,95,200 | 5.3% | -₹44,000 | -3.06% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,690.00 | - | ₹13,765.00 | -0.54% | ₹39,70,100 | 15.1% | ₹6,38,290 | +19.16% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹150.62 | - | ₹151.42 | -0.53% | ₹1,50,620 | 0.6% | ₹2,900 | +1.96% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹7,995.00 | - | ₹8,003.50 | -0.11% | ₹79,95,000 | 30.4% | ₹7,29,000 | +10.03% |
+| Linde India | 500 | ₹5,961.00 | ₹6,813.00 | - | ₹6,983.00 | -2.43% | ₹34,06,500 | 13.0% | ₹4,26,000 | +14.29% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹86.41 | - | ₹84.92 | +1.75% | ₹86,410 | 0.3% | ₹1,410 | +1.66% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹1,939.30 | - | ₹1,888.40 | +2.70% | ₹19,39,300 | 7.4% | ₹2,62,100 | +15.63% |
+| Bank of India | 1,000 | ₹131.33 | ₹163.98 | - | ₹162.50 | +0.91% | ₹1,63,980 | 0.6% | ₹32,650 | +24.86% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,408.10 | - | ₹1,371.40 | +2.68% | ₹14,08,100 | 5.4% | -₹31,100 | -2.16% |
 
-**Best since buy:** Bank of India (+25.85%)  ·  **Worst since buy:** Jio Platforms (-3.06%)  ·  **Biggest mover today:** Linc Ltd (+3.12%)
+**Best since buy:** Bank of India (+24.86%)  ·  **Worst since buy:** Jio Platforms (-2.16%)  ·  **Biggest mover today:** Ather Energy (+2.70%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,40,71,800 | 53.5% |
+| Automobiles | ₹1,40,55,020 | 53.5% |
 | Cash | ₹71,42,482 | 27.2% |
-| Industrial Gases | ₹34,28,750 | 13.0% |
-| Telecom & Digital Services | ₹13,95,200 | 5.3% |
-| Financials | ₹1,65,280 | 0.6% |
-| Stationery & Writing Instruments | ₹87,570 | 0.3% |
+| Industrial Gases | ₹34,06,500 | 13.0% |
+| Telecom & Digital Services | ₹14,08,100 | 5.4% |
+| Financials | ₹1,63,980 | 0.6% |
+| Stationery & Writing Instruments | ₹86,410 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 30 Nov 2026, 01:32 PM IST)
+## Performance (as on 30 Nov 2026, 02:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,703.00 | -0.45% | ₹13,662.00 - ₹13,900.00 | 247,201 | 717,441 | 0.34x | 38.35% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,690.00 | -0.54% | ₹13,653.00 - ₹13,900.00 | 315,738 | 717,441 | 0.44x | 38.40% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -149,7 +149,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹150.93 | -0.32% | ₹150.35 - ₹154.40 | 16,096,345 | 25,200,172 | 0.64x | 49.28% | ₹138.58 - ₹211.92 |
+| ₹150.62 | -0.53% | ₹150.35 - ₹154.40 | 25,014,275 | 25,200,172 | 0.99x | 49.32% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -179,7 +179,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,000.00 | -0.04% | ₹7,975.00 - ₹8,130.00 | 353,147 | 628,698 | 0.56x | 30.52% | ₹6,586.00 - ₹8,336.00 |
+| ₹7,995.00 | -0.11% | ₹7,975.00 - ₹8,130.00 | 430,539 | 628,698 | 0.68x | 30.54% | ₹6,586.00 - ₹8,336.00 |
 
 **Research reports**
 
@@ -194,11 +194,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Royal Enfield enters middleweight ADV battle with Himalayan 750](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFp6U3ltUWRUVU44VEx6b0tLaDNNWTZLT3hNOGNCOHhwTVFSM0dOXzJYa1k3aUhqVW93NW5yNzBBck1GQU9GRXFrZFZLbU5pN25qOE1XSGxLem1ub1o2YUpfZHZNRWJoeEVrRjBIZDNFOEQzYk03d1p0dW83Y2pKV29zRkZDbG9tT2VRekh4S05PSmZZYVJ6TlByY2xLOEl6SWh4bmh6dFdERVlYb3FVelgxSUt6SjZKRUplZdIBwwFBVV95cUxNdW5FZVJYYlBWTW90XzdNLWlzSllJUkZlSFF4d1E4YUdITjB6SG0tbGpUS1E1YXFBVGhpdkczZDhJdjNjM0V2QVZiU0xxMWpSX1BOT2hHSnFaMzZvQ2E2MnIwZTRpcFphYk1JRWVhSVlabS11QVVNQXpkWVI0dGRjb2tpVmpBYWlxSmloS0RkZkVlRXFSQVl3Nm5EczBidUQxOVJqNEdjSmNuTjZ6akoxaHBEY1REOVZpbDhCZUZwUkctN0U?oc=5) - _The Financial Express, 30 Nov 2026, 10:40 AM IST_
-- [Stocks To Watch: Tech Mahindra, HDFC Bank, Eicher Motors, Airtel](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXh5RHo2bHc2SWdjSmgzbEJhSVJNTEpHYU1jN1kwZ1ZZV1k3VUtvS2dtdDNvTi1FVGc1VV9yTDB5M0lqYjV0M0YzR01lVkVYOFFtZ0w0OTc5Y3VNSDQ4Y1F5MUJPTndxMEF6REo3bERYaFZ4cTJkbVVBTGw5NnIzRVpRWDFJZTdpemYyWGJRT3BsS0E3SUJOaDBLb0RBMUZZMjUydEJVSWJVSENTcmt6cjZZMA?oc=5) - _NDTV Profit, 29 Nov 2026, 03:18 PM IST_
-- [He sold seeds from a Royal Enfield and built a Rs 3,550 crore seed empire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1JVT1lnajQ4Tmp5TWs5TnZVZXQzaTNLd0R6OUUzcGtfQ0hZYUJ6Y2w5Z2lDaGN4SnFRTEl5bDd6TDU1aTVzaV9UcHNoeEdweEk0SFMwQXV6dGpHTVpGekZWT25WSTR1czdSQXNZa1VTcFRNamZMQ2VjUWttTnlTLXVmVUZnUnA2M2tZLWlDOEl1VU9yRjBzVHlGY0xZUm5PN1NKeVp3WGlqanY3Y05GVWczbnMyX1BxYlJ4cjg0MU_SAccBQVVfeXFMTVp2eVlGclJiN3RQcFFYMHVSdG1LRmtwblRaWTFnX2ltS3E5OWQwZDhaMjRtRExUWjN5ODU0ZHJqYTlTclBnWDNnejhyZjY5VXV5WHFheXlIdEk4VmdHTURxZ1ZPakNuWU1jamcwaU82WkZ6UVFxTXppd0IwWmQwRnBqQ2p4WlVKQ09nSWVlYnhhbE1Ob1ZMaXl6NlU0WnJJY3JzSk84cnhHWFZNbGM0c3E5aEVFZHVvOXJ6U1U5R2pfNjFramtpdw?oc=5) - _The Financial Express, 29 Nov 2026, 09:00 AM IST_
-- [How Royal Enfield still outsells six western rivals combined](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmNNRUUwUzY2LVJaWV9yeFlqbkZ0NEJOUXRDMmZ1LUwyZXYtbXpIeTNra2dncTN0TXhhS1Q1ZTQtUHNfODJKVGYwZ2wxMnNiTUNMMlo1S1NMdUR1UTJzeFJnbW9oLU45TE1RWUtMZnRXUFJ4TEZmVUQwbEtzQlhCNWlIblh5b3NzNElDRlpVMjNKRkhjLVg5VV9GdWQxVkpadmlIeWNkMzBHc05oT3l1Vm1sVUtHLVlr0gG_AUFVX3lxTFBkbndBWHRDQW1vc2dpZnZrOGl0aTFEWEthbjF5emR5dE5UcUkyV1Q0cV84OENYckk2X2xRWUZhajdEZ3VvZFhRVTA3c09yeUI5THRLNWdTM3FCTnp0alcyODB4OXA0bmZHSGJiU3hReGRTMDVsYUJ0WEFxM1p0QjJvQl9WWUdDT1FZdGhWYVk1eURDUktyOThuYk5TQjhsRU1aTm9iZXEtM3V6ZG03ZElmckZJSWxiOTVzb0d3Mml3?oc=5) - _The Financial Express, 29 Nov 2026, 01:21 AM IST_
-- [Royal Enfield Himalayan 750 launched: Price, features, booking date and more](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFh6Yk5DTVJSYnNJcmxpeUdycXVycGNSTTRsZkpwQW5fUjNsOVltOUpUSkQwVF93R0ZhQ2xGa0lIbHdPNWMxZGRaZ0FOZXBxVlhKbktleGI1QUdkTkZLR25HQk0tYjJnbl9QRmdxV0RjUy1kY2JINUY0Nk04czhUNy1nOUY0UXB3SXlJUGVuNUg3aTZhcEkweU9rak1hTXlrb3VuVU93RFNDUTFCUnFDUGdibnVzRzRXMnfSAcIBQVVfeXFMUEdlS0xpOC03Sjg2Tnc5M3JHaUVjdVIxZ3E0Y3E3Z3dBdUNUQTlhMFFWQWptYXMxM0RkTGExbDFrUl9TMmhpX2drSHBaQnRndEVMYmFfRkQ4Znd3UkFtR1ZycTAxVDVwbzNUUVBVUlJVLXBRalpxMm1qMUUxcTBoMFptSkVrOE9VN2tFaVFJZnY1UjV1MXM0djBJcTltaUVSR0dvdWxHb2ZSLVlEcUdvenJVSWxqYzF2bzFtN29tSWFuOHc?oc=5) - _NDTV Profit, 28 Nov 2026, 04:11 PM IST_
+- No fresh headlines from trusted sources in the last few days.
 
 </details>
 
@@ -212,7 +208,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,857.50 | -1.80% | ₹6,845.00 - ₹6,983.00 | 9,069 | 59,049 | 0.15x | 51.99% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,813.00 | -2.43% | ₹6,813.00 - ₹6,983.00 | 15,942 | 59,049 | 0.27x | 52.49% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -240,7 +236,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹87.57 | +3.12% | ₹84.65 - ₹88.50 | 7,389 | 15,892 | 0.46x | 44.26% | ₹76.41 - ₹122.12 |
+| ₹86.41 | +1.75% | ₹84.65 - ₹88.71 | 8,284 | 15,892 | 0.52x | 43.19% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -268,7 +264,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,947.00 | +3.10% | ₹1,895.00 - ₹1,957.00 | 1,014,959 | 2,647,111 | 0.38x | 38.38% | ₹601.35 - ₹1,979.20 |
+| ₹1,939.30 | +2.70% | ₹1,895.00 - ₹1,957.00 | 1,189,824 | 2,647,111 | 0.45x | 38.08% | ₹601.35 - ₹1,979.20 |
 
 **Research reports**
 
@@ -296,7 +292,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹165.28 | +1.71% | ₹164.03 - ₹167.32 | 6,925,545 | 12,497,584 | 0.55x | 33.63% | ₹126.32 - ₹177.20 |
+| ₹163.98 | +0.91% | ₹163.60 - ₹167.32 | 8,587,633 | 12,497,584 | 0.69x | 33.53% | ₹126.32 - ₹177.20 |
 
 **Research reports**
 
@@ -326,7 +322,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,395.20 | +1.74% | ₹1,373.00 - ₹1,399.90 | 1,515,597 | 10,140,784 | 0.15x | 15.10% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,408.10 | +2.68% | ₹1,373.00 - ₹1,413.90 | 2,785,220 | 10,140,784 | 0.27x | 16.87% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
