@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "01 Dec 2026, 03:32 PM IST",
+  "generated_at_ist": "01 Dec 2026, 05:26 PM IST",
   "as_of": "2026-12-01",
   "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
@@ -43,9 +43,9 @@
         "high": 14025.0,
         "low": 13557.0,
         "intraday_range_pct": 3.37,
-        "volume": 652097,
+        "volume": 625911,
         "avg_volume_20d": 729792,
-        "volume_vs_avg": 0.89,
+        "volume_vs_avg": 0.86,
         "volatility_20d_annualised_pct": 39.27,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
@@ -69,16 +69,16 @@
           "link": "https://www.business-standard.com/markets/news/maruti-suzuki-down-3-from-day-s-high-after-posting-2-8-rise-in-nov-sales-126120100464_1.html"
         },
         {
+          "title": "Maruti Suzuki Share Price Live Updates: Maruti Suzuki Bonus Updates",
+          "source": "Economic Times",
+          "published": "01 Dec 2026, 10:06 AM IST",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-today-live-01-dec-2026/liveblog/136313968.cms"
+        },
+        {
           "title": "Maruti inks pact with Gujarat govt to set up advanced manufacturing labs at ITIs",
           "source": "BusinessLine",
           "published": "30 Nov 2026, 02:00 PM IST",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHV6UUNKYmE5WUNyUTI4cjhCNzZaNXprbzhEb0dlanRLbXJTQndHaGt1UGZwSEVrZmZ0NmVqeUdzdF9xS1M1QU5LMnRHeThMd3FQcDdsb0lTY3haWTdtbXdlQWZTSS1peHRMWW1ocGIwZFZ1UHo0X0wyLThpR2hHeXRGeWhBUl9zMFFjNFRGa3pXUFBfSGpCY2M1Q0xDbFRDb1VzMFpldWFmTUxFcFpUSzRmdi1nZHpQUm96TmFaX0FxTDRxRmtaTmE3dFQtMFBUZ0NMajlkT3pldFNiV1hOSg?oc=5"
-        },
-        {
-          "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-          "source": "Economic Times",
-          "published": "30 Nov 2026, 10:06 AM IST",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-live-updates-30-nov-2026/liveblog/136281986.cms"
         }
       ],
       "announcements": [],
@@ -101,9 +101,9 @@
         "high": 152.54,
         "low": 148.1,
         "intraday_range_pct": 2.92,
-        "volume": 30765755,
+        "volume": 30291896,
         "avg_volume_20d": 26767498,
-        "volume_vs_avg": 1.15,
+        "volume_vs_avg": 1.13,
         "volatility_20d_annualised_pct": 50.37,
         "high_52w": 211.92,
         "low_52w": 138.58,
@@ -114,6 +114,12 @@
         "pnl_pct": 0.26
       },
       "news": [
+        {
+          "title": "Ashok Leyland flags off India’s first 28-seater bullet and blast-protected armoured tactical vehicle",
+          "source": "BusinessLine",
+          "published": "01 Dec 2026, 04:00 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTlhbHJCZXFQZ1JUQnVEdUg4YmlHM0NjcnozRFFhbk50MURvYzQtdXFmSm5SeFhibTJwRnBvNGpWRUJOZGJKVWZONjJWa1h2N3ZSZFhreU1oYlFweHo5dHBYLW9pbnd3Z2pmTkpiY0l1eHZPN1dJVkxOR2hyX253cVlVTkt5S21xLU9JM3M0QnRKcUtSU2ZBX0Nib0l1dVVkYlRwLW1FS212aWRRVVFYb2pmZjZqdVlkcDdzUTBQYUJWNFZnWU1vblN0a2NQSGdESVVKZ0o3SmI1TjFvNWJGTjRUcnBKR2k2UmluVEwtbGx0TXPSAfoBQVVfeXFMT3dVMjEwVGk0LVhTU1NCRlNILTg4Vm5QUHFRb0RwWVhVYVhkTVg2eVRrQlZxeEFaRGZicGY1cVEyZzlpZ0RXRmJVWm02T1M2OWVRM25vaE1ibFpxbjgtaEZLV1ZwNG9vT2tKTG1pd0xWZTlkUXBLUEpxZ2FkUUdjT1h4NVVUTlJmMmoxdFVMOFhNSG5STFc2VjJuVGxjd3lOY2xaOHdCWjZXZUFwOU1FUlBfV2o4QkdJZ2NnWUNXVlpwVnlyQUtvV3dqY0Q5RTlrS196YkstcC0wNzNZdjN3NVhNS2kzdlBTaHpTRUtQc2dTZWVJQ2laRXpsUQ?oc=5"
+        },
         {
           "title": "Ashok Leyland secures order for 124 blast-protected tactical vehicles for counter-insurgency operations",
           "source": "The Economic Times",
@@ -137,12 +143,6 @@
           "source": "Moneycontrol.com",
           "published": "29 Nov 2026, 12:02 PM IST",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQi1DbU40bEJDTDRScTRCQXZxdjNtRDNSMFZ2Z3BjTWxmeWRQNUd0ZzdBOTBKdGFpbzdWUTY4YXVzQmxIMENwbWdaZmdFRENza1ItUmhabktaWkVXaUZ5VFVPQ1p4VmgxMTZKYkExZDZnTHlBeUJVWUxXQUhBNGRlekRXMGxCcnZmd2RSa1R4N3doeXFQZEw4czBacHBCWmtaSTVwQW96eUZOVVlSbXlfVlZIVGhDTE1MYmhHNHVwekVud3VkOGMxMUpHUkUwbEtyOUQxVDlFa21VM0RWcXVDakswajY2MDNMd0t0NQ?oc=5"
-        },
-        {
-          "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur",
-          "source": "Ashok Leyland (official newsroom)",
-          "published": "23 Nov 2026",
-          "link": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur"
         }
       ],
       "announcements": [],
@@ -165,9 +165,9 @@
         "high": 8247.5,
         "low": 7980.0,
         "intraday_range_pct": 3.31,
-        "volume": 945431,
+        "volume": 909513,
         "avg_volume_20d": 684165,
-        "volume_vs_avg": 1.38,
+        "volume_vs_avg": 1.33,
         "volatility_20d_annualised_pct": 30.39,
         "high_52w": 8336.0,
         "low_52w": 6586.0,
@@ -191,16 +191,22 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFp6U3ltUWRUVU44VEx6b0tLaDNNWTZLT3hNOGNCOHhwTVFSM0dOXzJYa1k3aUhqVW93NW5yNzBBck1GQU9GRXFrZFZLbU5pN25qOE1XSGxLem1ub1o2YUpfZHZNRWJoeEVrRjBIZDNFOEQzYk03d1p0dW83Y2pKV29zRkZDbG9tT2VRekh4S05PSmZZYVJ6TlByY2xLOEl6SWh4bmh6dFdERVlYb3FVelgxSUt6SjZKRUplZdIBwwFBVV95cUxNdW5FZVJYYlBWTW90XzdNLWlzSllJUkZlSFF4d1E4YUdITjB6SG0tbGpUS1E1YXFBVGhpdkczZDhJdjNjM0V2QVZiU0xxMWpSX1BOT2hHSnFaMzZvQ2E2MnIwZTRpcFphYk1JRWVhSVlabS11QVVNQXpkWVI0dGRjb2tpVmpBYWlxSmloS0RkZkVlRXFSQVl3Nm5EczBidUQxOVJqNEdjSmNuTjZ6akoxaHBEY1REOVZpbDhCZUZwUkctN0U?oc=5"
         },
         {
+          "title": "Stocks To Watch: Tech Mahindra, HDFC Bank, Eicher Motors, Airtel",
+          "source": "NDTV Profit",
+          "published": "29 Nov 2026, 03:18 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXh5RHo2bHc2SWdjSmgzbEJhSVJNTEpHYU1jN1kwZ1ZZV1k3VUtvS2dtdDNvTi1FVGc1VV9yTDB5M0lqYjV0M0YzR01lVkVYOFFtZ0w0OTc5Y3VNSDQ4Y1F5MUJPTndxMEF6REo3bERYaFZ4cTJkbVVBTGw5NnIzRVpRWDFJZTdpemYyWGJRT3BsS0E3SUJOaDBLb0RBMUZZMjUydEJVSWJVSENTcmt6cjZZMA?oc=5"
+        },
+        {
           "title": "He sold seeds from a Royal Enfield and built a Rs 3,550 crore seed empire",
           "source": "The Financial Express",
           "published": "29 Nov 2026, 09:00 AM IST",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1JVT1lnajQ4Tmp5TWs5TnZVZXQzaTNLd0R6OUUzcGtfQ0hZYUJ6Y2w5Z2lDaGN4SnFRTEl5bDd6TDU1aTVzaV9UcHNoeEdweEk0SFMwQXV6dGpHTVpGekZWT25WSTR1czdSQXNZa1VTcFRNamZMQ2VjUWttTnlTLXVmVUZnUnA2M2tZLWlDOEl1VU9yRjBzVHlGY0xZUm5PN1NKeVp3WGlqanY3Y05GVWczbnMyX1BxYlJ4cjg0MU_SAccBQVVfeXFMTVp2eVlGclJiN3RQcFFYMHVSdG1LRmtwblRaWTFnX2ltS3E5OWQwZDhaMjRtRExUWjN5ODU0ZHJqYTlTclBnWDNnejhyZjY5VXV5WHFheXlIdEk4VmdHTURxZ1ZPakNuWU1jamcwaU82WkZ6UVFxTXppd0IwWmQwRnBqQ2p4WlVKQ09nSWVlYnhhbE1Ob1ZMaXl6NlU0WnJJY3JzSk84cnhHWFZNbGM0c3E5aEVFZHVvOXJ6U1U5R2pfNjFramtpdw?oc=5"
         },
         {
-          "title": "Royal Enfield Himalayan 750 launched: Price, features, booking date and more",
-          "source": "NDTV Profit",
-          "published": "28 Nov 2026, 04:11 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFh6Yk5DTVJSYnNJcmxpeUdycXVycGNSTTRsZkpwQW5fUjNsOVltOUpUSkQwVF93R0ZhQ2xGa0lIbHdPNWMxZGRaZ0FOZXBxVlhKbktleGI1QUdkTkZLR25HQk0tYjJnbl9QRmdxV0RjUy1kY2JINUY0Nk04czhUNy1nOUY0UXB3SXlJUGVuNUg3aTZhcEkweU9rak1hTXlrb3VuVU93RFNDUTFCUnFDUGdibnVzRzRXMnfSAcIBQVVfeXFMUEdlS0xpOC03Sjg2Tnc5M3JHaUVjdVIxZ3E0Y3E3Z3dBdUNUQTlhMFFWQWptYXMxM0RkTGExbDFrUl9TMmhpX2drSHBaQnRndEVMYmFfRkQ4Znd3UkFtR1ZycTAxVDVwbzNUUVBVUlJVLXBRalpxMm1qMUUxcTBoMFptSkVrOE9VN2tFaVFJZnY1UjV1MXM0djBJcTltaUVSR0dvdWxHb2ZSLVlEcUdvenJVSWxqYzF2bzFtN29tSWFuOHc?oc=5"
+          "title": "How Royal Enfield still outsells six western rivals combined",
+          "source": "The Financial Express",
+          "published": "29 Nov 2026, 01:21 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSmNNRUUwUzY2LVJaWV9yeFlqbkZ0NEJOUXRDMmZ1LUwyZXYtbXpIeTNra2dncTN0TXhhS1Q1ZTQtUHNfODJKVGYwZ2wxMnNiTUNMMlo1S1NMdUR1UTJzeFJnbW9oLU45TE1RWUtMZnRXUFJ4TEZmVUQwbEtzQlhCNWlIblh5b3NzNElDRlpVMjNKRkhjLVg5VV9GdWQxVkpadmlIeWNkMzBHc05oT3l1Vm1sVUtHLVlr0gG_AUFVX3lxTFBkbndBWHRDQW1vc2dpZnZrOGl0aTFEWEthbjF5emR5dE5UcUkyV1Q0cV84OENYckk2X2xRWUZhajdEZ3VvZFhRVTA3c09yeUI5THRLNWdTM3FCTnp0alcyODB4OXA0bmZHSGJiU3hReGRTMDVsYUJ0WEFxM1p0QjJvQl9WWUdDT1FZdGhWYVk1eURDUktyOThuYk5TQjhsRU1aTm9iZXEtM3V6ZG03ZElmckZJSWxiOTVzb0d3Mml3?oc=5"
         }
       ],
       "announcements": [],
@@ -256,7 +262,7 @@
         "high": 88.01,
         "low": 84.5,
         "intraday_range_pct": 4.04,
-        "volume": 11956,
+        "volume": 11949,
         "avg_volume_20d": 15153,
         "volume_vs_avg": 0.79,
         "volatility_20d_annualised_pct": 43.54,
@@ -289,7 +295,7 @@
         "high": 1982.6,
         "low": 1940.2,
         "intraday_range_pct": 2.12,
-        "volume": 1232489,
+        "volume": 1216414,
         "avg_volume_20d": 2661909,
         "volume_vs_avg": 0.46,
         "volatility_20d_annualised_pct": 39.81,
@@ -347,9 +353,9 @@
         "high": 167.21,
         "low": 163.63,
         "intraday_range_pct": 2.19,
-        "volume": 10437628,
+        "volume": 9938391,
         "avg_volume_20d": 12539208,
-        "volume_vs_avg": 0.83,
+        "volume_vs_avg": 0.79,
         "volatility_20d_annualised_pct": 31.54,
         "high_52w": 177.2,
         "low_52w": 126.32,
@@ -360,6 +366,12 @@
         "pnl_pct": 25.79
       },
       "news": [
+        {
+          "title": "PNB and Bank of India hike MCLR from December 1, 2026: Check revised lending rates",
+          "source": "The Economic Times",
+          "published": "01 Dec 2026, 03:53 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQThEdnNYYUo2c2JiTVlpRU9iUDVBOU00TDNXcEZFSVpaR3VUYTZlWERyLWk1VW5vMUV6TjJRMkFPN1FMbVJUYm9EMGpsUjZMellFWW50bVpNUmYzbFVPd0Q1dmtzUVhqMVFQZW43YzYxWUxTZFNSZnB4YzdZSXd2M3B6UTZHZFVydmc3YTcxTTM5aWhfVjh2VDVXcmtiY0NsVGRIOFVzZkd4M01mbFJOSEs0VEY4d2YwUXYxbGZpQVlTaWZUalBIY0J1R0luaVNxNld4bnBzT19vR3h6SVIyeFVB0gHnAUFVX3lxTE1ZVHVIcW5qUFlvTzFnUHBZdV8zd2xVRWZsNE9fWjNHQTgwVXpFNXdMemQ0bk1INHhvb0lSSjVrVEdDc0haaVBYbXhyalVDTGl2clFDMGc1WUVUYUc1Q0hIZms0eTlYVXFaR0V1SS01ODhPZXBqN1dpZWZwQjlRanNTckcxRERxdFBJWlZoSmFqanhZS2FmMFRFbnhWcl9yYkN0RTlheGZUdzJzSmV3MFlraTdYbTZ6R0VscldBaVdGeDItRGJyVFFHMHNvNzVFYm11dTdFMmp1cjRJdW1YUC0yRzRudm11RQ?oc=5"
+        },
         {
           "title": "$2.2 billion FCNR(B) mop up: Funds deployed towards domestic biz growth after Sept 30, says Bank of India Chief Karnatak",
           "source": "BusinessLine",
@@ -383,12 +395,6 @@
           "source": "Business Standard",
           "published": "29 Nov 2026, 09:12 PM IST",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeVhRRktlV1JnOURGTHlYUmVoSWdOVExDWW13R2tYQ2g1TzZhN0hWSjhIOVVxTGpDVlBVZ0JoLXJJbUExa0J6cGs3bjcwaUFDb3FtbWtBd1k3T19PelFZOUV6aWhlcExOUmh6cjBYMzZCbkJxcXVLZmxxTlBPVEFFYnJZSHBsQWRyeXpXX0M0Q1lPb3lfeW5xZEYwcFJVaXZyWUVWNnhqcDAxd3d4V29QLTZzNlVpaUxuazBvMi1zQXlUb3VBeFROVjBUYVFteXfSAdQBQVVfeXFMTThCcnpLSDhOaEFqaU5wVk1IVExZa3JqT04yblRJTHFSTlpXX3Zxejh1ZUYtWTJHYmprU2xRX3ZhcTB3SHdJNzJCQkNXRjRmVUtSSHlKSzktcF95Tm04aFlmeGs5QWNEZVlXYm8zTVZGYk5jbE5feWZPVTdHamZnSHhXSTFRYlpFRkxkd0JIZUMxUnNTblFXeFpKazBOWGxxcks1cHJjQU45VWZWcXVocGdnejlhbTYyajJGVG1SdVU3SmtyT0xXMGlwTGZxbG1UYktldHA?oc=5"
-        },
-        {
-          "title": "Bank of India raises two MCLR rates from December 1: Will your loan EMI increase? What borrowers should know",
-          "source": "Livemint",
-          "published": "29 Nov 2026, 08:11 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaUljVHNGcV9Sc09aT25xMTB6bjJSY0ZRaU4wRWw0VFBPd1FRMUUtckg5Tm1lWHdSOXdyUjdDUGVGRHFBRmxUaUpaRHl3cGZ4MUpjU2gweFZkWkRXX0l1eUxVcWdtRWZfQkpoTW5HX09QNGZ4T0kzekozaDZxZHRTOFNORXdGMUJ2ejlzZ0hnSFYzYWpsTmxneWVySGZrcFg1UDJpR3RQbU14U0RCQjQwcFRoWGdET3NSNzNtSHBPQjRzUXI4RmVDeHZ3a0YyQjlxQlJGbnFsZTFRTTZfdnJZVEdjSlZiQ0FWVlpycWxB0gHzAUFVX3lxTE1DenBMYU5qTlVzdy0xOTlkU2lsWlgtdkh2cUlJQkllQW80RVcxcHc5c3R6NWhranVDeUNrQW1mM2xXVHd3NkRfY1ZjVkI0NFBfY0h6aUg2bm14Q0FNbHlBRGI4UVZIdFNOTzJNeFkxWko5U3otdVFxNFNsbmdldTRYUm5UN3YwNHBaTmxScXkzWXhHbXFnT0liaVh2cnVSNFF5OUh6M2ktTWt1SDBBLWVfVXQzN1ZlOC1MR2hPWElLYjU3b1lYbDVqcHNJUDZSMzFWc2VMTDY0VDhMODM4WjZjY3NNdGF0emFZcVZMeDF1MVNhWQ?oc=5"
         }
       ],
       "announcements": [],
@@ -411,7 +417,7 @@
         "high": 1429.7,
         "low": 1398.3,
         "intraday_range_pct": 2.23,
-        "volume": 4015042,
+        "volume": 4015037,
         "avg_volume_20d": 6936814,
         "volume_vs_avg": 0.58,
         "volatility_20d_annualised_pct": 16.49,
