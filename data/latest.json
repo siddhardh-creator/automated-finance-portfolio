@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "02 Dec 2026, 03:32 PM IST",
+  "generated_at_ist": "02 Dec 2026, 04:17 PM IST",
   "as_of": "2026-12-02",
   "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
@@ -43,9 +43,9 @@
         "high": 13708.0,
         "low": 13340.0,
         "intraday_range_pct": 2.71,
-        "volume": 484580,
+        "volume": 465363,
         "avg_volume_20d": 747065,
-        "volume_vs_avg": 0.65,
+        "volume_vs_avg": 0.62,
         "volatility_20d_annualised_pct": 38.92,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
@@ -57,16 +57,10 @@
       },
       "news": [
         {
-          "title": "M&M, Tata Motors, TVS Motor, Maruti Suzuki: November Auto Sales Split As Tractor Demand Weakens. What Do Brokerages Prefer?",
-          "source": "NDTV Profit",
-          "published": "02 Dec 2026, 07:30 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWUVLMmtEX19mQWVoa1JfamtrcDRjbllaRG5GYTRibzJyT3gxQ3BTTmZtYmRiMy01a2twNnB2UkpxZ1FwR09uRDBiOEZab09fdFZjbnpXSjJQaTNnN2FqQkFScHB1Y3ByckJzUFEzNDFaUURfT3paaThvUmptZDZtb21SNnNBSmJnUW50MFNiSlNIaGtYTk5vZEZSRDNWTW5xTnRCQjRxWEdqQTg5NnVTOVlCQ0NOR3JmMTVPeHAxd0gyUHM2VTVhalROWl9PSFR6cXd0a2ltZ3NNRWkwMU1iOWtaaDE2bmctVW53ZGI3SDN3bkhtRVhmU01nbjg5YmoxOENYX05FbWxvY2ZnZW9ZbkN6OTllUXVoQ0tybmMxNNIBpwJBVV95cUxOalVSR0tWYk5CSVp3OU9lNlhDWml3OTY4QVg2T3Y2akVJUENSa0dfUzhDVWd4dWc4UDlBRFNFUnRuMmhmVEpTaUJ0VjRidHBZNWcyUmlEM0ttNmJVekgyaEMtWTlKc3M3YzFjUEo4aEVxSmQ3MmJaSnFBY2dITFdFemtOZm1pbUdjYTBDeEkwRjdueDdWbUdscFd0Z3dHVzA5ZEI1SXp5MFNNaXJQX2J1NE1aUDJmdGI4R2JJM0RrTmVxTGl0anNpQUo1OWwzN0xDeDJsQ2lOUVY3anlvQWZ2NzRJTUN4RzRUTHFKSjNadk9vajB0dHVaUzdVWGtsRjdBMlJkLTZGU2dWZEtadFktMWhHNFhWNXYzc1FDVDdkOWI3azhGTkFB?oc=5"
-        },
-        {
-          "title": "Buy, Sell Or Hold: Canara Bank, MTAR Technologies, Infosys, Varun Beverages, Maruti Suzuki | Ask Profit",
-          "source": "NDTV Profit",
-          "published": "02 Dec 2026, 12:39 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcVA0WkRpakVsaXJQUGJTX1h4UFNGeERwem5fNExNaVJJYndFVGR6aDZxVzl2UUtsSGZvNEFZVk5zWm1iU3hRRDdSSWExVDlJSFFYS0h0NjhpZUEzb1d1SlJDUzYwVUhTcDJfeVhxajhWcEFsTXFCdlF4eFg5V0JtY29YdlpQM3dKV2NyQllhWXdWNVM2cm5zbFhyMXgwOUJBT3R5SW9VZVh2MUxWeVZacWdTYmtzeF85MlN6MVJ5M0RkeU1LNkZEcWVnM2Z5VjA0LWlNTXdDcGtWdWtsWklrczE5LTkyLU9YVnhCSXlfRU5rdDZ5MnBmYjd30gGCAkFVX3lxTFBXN0pTNnBwcl9ZNjVNelNaOFVCZURBYndYaEROZUFrTXFrZWx0QkRVTkdZdm11blQ1RkQ5TU84MC1XdGpIWVJTOFJqLTBhQU44aDI0cXBGNDNMT3JUY21BZGwtejBia09zQ3pNalhuY2ZyZ01YRG12VDd2ZGhxTzAzTzlmMG1XUy1mYlJFZTh6MzJjQkhkaTFJWV96X2hiZmFtejllQ0tuZEN3c3IzS1Y2cnNuWWNOcTZFNnJIT2FaclVyMGVGTXdpcGhhZU9pOVhiY0p5UXhleW9pYk9ldU9Ra1NFdnN2NWRieVFwUGJWWlRlQlFab3NIRTNXWFNwMjdWQQ?oc=5"
+          "title": "Maruti Suzuki overtakes Mahindra in November SUV sales as battle for market leadership intensifies",
+          "source": "Moneycontrol.com",
+          "published": "02 Dec 2026, 04:03 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeEVxR3E2UGxQRm1LdzU0STA2R1ZkeXoxd0trVm1Ud2JTZFVwczBNYlF0bHVLSkJyaTZFWXRCbDNPbG9PWng0dEFzU0pBWEZhZUZsczA5WUZkZGRoVXltblVCd2RCTTNNS0VWRDkwLUlhS0Vkb1BVZURBVnUxNlZvV0N3b0s3YWVLSFpqSVlOM3ZwbU52NWhEeklPUVNwcnlYbkdfOVhKVnloMWJwdk9ZUUJwOEdmYVdDVV9Pd2wxQTZJNzA1NUxCa0tSSkNzWFFmUWdDdWhyWmxFYU8zMnF6VkdiaG9PSnVqbFFv0gHwAUFVX3lxTFAxUldVUzYtaFZHbHF0LW5IVVQxMlExSmFOSUJObTVxenNsbjhPZzhybFNfNFpJSHpHeDl6Zk1YMmdXdS1QdGRxVDlDVnQ0bWZsWmFUMlNfaXloa0tTanY4OHcyN0NlVWY2M0lrdldiRURYY3BUaVV3cGptWVpIUzAtbjdxbm0xRnRpbnJsSjBMazVZdUN0NnBBeWZlR2xORXZqNDg5Q3pEdTh6T1psZ1pkN3d5WHF1Y3FIMjUtVUlid2xRWE9SVFlkdW5NN1V0WFhfcFZicDVpRjdFTm8xZy1mZ2pYdmtLQXdtVzdKVFgtRw?oc=5"
         },
         {
           "title": "Maruti pips Mahindra in SUV sales for the first time in FY27; M&M leads overall from Jan to Nov",
@@ -85,6 +79,12 @@
           "source": "Business Standard",
           "published": "01 Dec 2026, 01:43 PM IST",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd0FPUE9rRTZEWVN3WjVFdjhBRVRVNVkwS0pBYXh3bUhCVVB1WFgyWDBsTmFhUkdaS0tkLXlyMERlR0puYmZIbUNaa3VyQjNiTS1MVW90NFlSU2ZMUk9aNjBoWGJON2I0V3hVTThxSUdsbEExOFNNeHRmaENFOFNyakVWRjFIM1pNZ0pfV2tTTFNvc1N3R2lGVjh2ZFFHV0RNTzA2RXlsYnNiNlVDc1htTDZGY0h5eFdHbVNvQndMeV9oQlJBZXNtcVhyRWl6TkdNY3p6dEY2bzJ2YnVpMmfSAd4BQVVfeXFMT3dBT1BPa0U2RFlTd1o1RXY4QUVUVTVZMEtKQWF4d21IQlVQdVhYMlgwbE5hYVJHWktLZC15cjBEZUdKbmJmSG1DWmt1ckIzYk0tTFVvdDRZUlNmTFJPWjYwaFhiTjdiNFd4VU04cUlHbGxBMThTTXh0ZmhDRThTcmpFVkYxSDNaTWdKX1drU0xTb3NTd0dpRlY4dmRRR1dETU8wNkV5bGJzYjZVQ3NYbUw2RmNIeXhXR21Tb0J3THlfaEJSQWVzbXFYckVpek5HTWN6enRGNm8ydmJ1aTJn?oc=5"
+        },
+        {
+          "title": "Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales",
+          "source": "Business Standard",
+          "published": "01 Dec 2026, 01:11 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmExY2F5c2ZCU0xQbXBhT0tWaVpNQWhSUGg5bXNRbm5WdkpSU0d5bWpmMkJDVnVUcHljRnd0aG14andVTGI5OXZpZ1J4N21oTG9MRDZ0SEpSam9BdFpfOFk5YmVuQjN6czhFWldZZldCcG5IT0Q4ZHJ4WmNfY185Y2JGSTR0d1l1a1dfSV91RFBZZzkyek1pdDhXeXdDeGcwRW92ZkNnaHdlaE1PV0w1MjV1eGh0VWdfVjhRMFNiNVN0VlA3dWhLUktlTnBVVFlkcXlFcFlR0gHbAUFVX3lxTE0xdFhVODdtN045cnVlSkRSUXRLYkhaOS1oSTZ5YU40U2ptOXJzRlF2NU9SN0dlajFoMjMzc3psWU80N1RPOWNBY3VsWnl2SlpxemdZMDBZNVlGTjdDbnJSeEtySEthNGd5bmM2ZUs5UXdQTHdsN1U0UVAtVUcwb0xHRGJsa0FBSThtMTZSX1F1YTF3ZUZ5eE1na3B4cnRvUUV1NHoxWjlzSXhxb3NldzdISWFCQVc5b0phckp2NzZTWkh0cWtFQWRRYWZCZGdJNnJoeHVxQ0d0dk8zRQ?oc=5"
         }
       ],
       "announcements": [],
@@ -107,7 +107,7 @@
         "high": 152.9,
         "low": 147.57,
         "intraday_range_pct": 3.6,
-        "volume": 35631584,
+        "volume": 35443683,
         "avg_volume_20d": 27751587,
         "volume_vs_avg": 1.28,
         "volatility_20d_annualised_pct": 50.0,
@@ -171,9 +171,9 @@
         "high": 8145.0,
         "low": 7890.5,
         "intraday_range_pct": 3.15,
-        "volume": 740696,
+        "volume": 723051,
         "avg_volume_20d": 710244,
-        "volume_vs_avg": 1.04,
+        "volume_vs_avg": 1.02,
         "volatility_20d_annualised_pct": 30.3,
         "high_52w": 8336.0,
         "low_52w": 6586.0,
@@ -207,6 +207,12 @@
           "source": "Economic Times",
           "published": "01 Dec 2026, 12:17 PM IST",
           "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-01-dec-2026/liveblog/136317171.cms"
+        },
+        {
+          "title": "Royal Enfield enters middleweight ADV battle with Himalayan 750",
+          "source": "The Financial Express",
+          "published": "30 Nov 2026, 10:40 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFp6U3ltUWRUVU44VEx6b0tLaDNNWTZLT3hNOGNCOHhwTVFSM0dOXzJYa1k3aUhqVW93NW5yNzBBck1GQU9GRXFrZFZLbU5pN25qOE1XSGxLem1ub1o2YUpfZHZNRWJoeEVrRjBIZDNFOEQzYk03d1p0dW83Y2pKV29zRkZDbG9tT2VRekh4S05PSmZZYVJ6TlByY2xLOEl6SWh4bmh6dFdERVlYb3FVelgxSUt6SjZKRUplZdIBwwFBVV95cUxNdW5FZVJYYlBWTW90XzdNLWlzSllJUkZlSFF4d1E4YUdITjB6SG0tbGpUS1E1YXFBVGhpdkczZDhJdjNjM0V2QVZiU0xxMWpSX1BOT2hHSnFaMzZvQ2E2MnIwZTRpcFphYk1JRWVhSVlabS11QVVNQXpkWVI0dGRjb2tpVmpBYWlxSmloS0RkZkVlRXFSQVl3Nm5EczBidUQxOVJqNEdjSmNuTjZ6akoxaHBEY1REOVZpbDhCZUZwUkctN0U?oc=5"
         }
       ],
       "announcements": [],
@@ -229,7 +235,7 @@
         "high": 6809.5,
         "low": 6718.0,
         "intraday_range_pct": 1.34,
-        "volume": 7963,
+        "volume": 7962,
         "avg_volume_20d": 58756,
         "volume_vs_avg": 0.14,
         "volatility_20d_annualised_pct": 52.51,
@@ -262,7 +268,7 @@
         "high": 87.89,
         "low": 85.43,
         "intraday_range_pct": 2.83,
-        "volume": 2669,
+        "volume": 2668,
         "avg_volume_20d": 14842,
         "volume_vs_avg": 0.18,
         "volatility_20d_annualised_pct": 39.64,
@@ -295,9 +301,9 @@
         "high": 1968.8,
         "low": 1910.6,
         "intraday_range_pct": 2.98,
-        "volume": 1276234,
+        "volume": 1230349,
         "avg_volume_20d": 2326681,
-        "volume_vs_avg": 0.55,
+        "volume_vs_avg": 0.53,
         "volatility_20d_annualised_pct": 39.87,
         "high_52w": 2002.8,
         "low_52w": 601.35,
@@ -347,7 +353,7 @@
         "high": 165.56,
         "low": 162.28,
         "intraday_range_pct": 1.99,
-        "volume": 5837973,
+        "volume": 5761507,
         "avg_volume_20d": 12560213,
         "volume_vs_avg": 0.46,
         "volatility_20d_annualised_pct": 31.89,
@@ -411,7 +417,7 @@
         "high": 1421.5,
         "low": 1394.0,
         "intraday_range_pct": 1.96,
-        "volume": 4911649,
+        "volume": 4911364,
         "avg_volume_20d": 5910890,
         "volume_vs_avg": 0.83,
         "volatility_20d_annualised_pct": 16.39,
