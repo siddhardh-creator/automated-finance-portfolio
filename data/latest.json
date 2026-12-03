@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "03 Dec 2026, 05:36 PM IST",
+  "generated_at_ist": "03 Dec 2026, 08:32 PM IST",
   "as_of": "2026-12-03",
-  "snapshot_type": "Live intraday snapshot",
+  "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -57,34 +57,28 @@
       },
       "news": [
         {
-          "title": "Maruti Fronx Facelift Spied: Expected Price, Design, New Interior, Features. Here's What Reports Say",
-          "source": "NDTV Profit",
-          "published": "03 Dec 2026, 12:19 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWRpYzZMZWxtX2NtWWlXVTFXd0JySS1IRUNaa2ZjMnFUTUxvMmFqb3FKR2t6aFpxaDNSdGUya1ZLTy1CTzJyQW9IZlh3amFZYmpyRGpqUFdOODlKMUxuSkszUWgxdk9CR1hCV1lfN2F5Ym9NdF9WTzMwM1NNWnhsUHdrT0R1WnhRNVluSlRpdnlFbzdnMVB0MENSS2JWd1NGQ05ldU1ESnhsbjg1VDBsYnByN0pMaUJDWnEzQ1RRbFJOVDh1QlBrc09Pd200Z3hsMGJRTnRzS1E?oc=5"
-        },
-        {
-          "title": "India's SUV race shifts gears as Maruti Suzuki overtakes Mahindra in November",
+          "title": "Maruti Suzuki launches nationwide winter vehicle care campaign, offers free health checks till Jan 4",
           "source": "The Economic Times",
-          "published": "02 Dec 2026, 04:19 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTjhVbHZBT3BIeGI0U0tfcFJ0YndfMFNDLUg3bXJ3Rnd0elM1YTNqUnVzQ1RDT09QYWR0X0k0Yi1tT3VjQWZpUTZ3bEc3eWtzNmhKRHZHdUd4SnVjZTZlUDF2THJLMlNyZ21xU011Q0x4MXluOEFpOE02bVNpU0hTN2Rkbk1jOFltWHUySHloZE5ieWJ3Ql9IRHFjbTBKQjQ4ckt0MGwteFN4bDJ0MnItVnB5ckI3SW1LUFE2bzZWSEFkMkpKa3BDN2xHT3ZPS256RzJhVWtmeVVjUnBJaldzd3lWYWQ0Ulo1cFHSAe8BQVVfeXFMUHRiVUVlUjFyX3VOLVNBUmdUQ2luUDhxSGtIcGdGMXIxaUYtZk9ycF9UcW1lV0RwcXNOVDJ0RUlRSTA4R1pIeXZmZWpDTGplbGpMUXVvZnNGMWMwcy1aTnBXN2VHYWd4dGZKNW1rYmgycjJLZldwS0ZoeE1VWVJKZGh5dTNOVGNROUlCRVJBUlFSemFpMzJyLTlGMHBBVWZBNzl2MFg3UHVlRU1KLVRIc0hqaWMwZFlGU1FKSVNxbjlaWndTQnA2Z09PMnNPaHRGc1Q4bFRyT1lyQ2dObjBVVVBZX1VVcXg3SDF3RG1sbUk?oc=5"
+          "published": "03 Dec 2026, 06:18 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPc2N4cmZBUWpiZ0pBa0FUYWo0VnVVT0llUHAycTRaQkJaUDJ5UzU0NHp1YklOWHlDLWxlbkl4YUNrNnZHSFVJYXdwbllvUHdYV3dmWHlYTHBnTjExbGlvVmFnYTVWdjUwYXdmM25KVjRaUHREQTNWdmstOEl4TUpKS0MyQ3ZtV0ZrbVF5dzJpT3N0NTl3V1RBVDRpdlZEN0N5SVV2aFZ4dVdEMUVOZlFMRnN3NV9YMXRVT2g4N1FCS1hreXUzM2FJWFJLSEo2YnNGbFlSNzJQZUdkWDl3TUVUdzlfX2R1dFJJV1BwQVFzVUVxY2ZNcHoxaDF4MlEwX04yMTJUemlZRFFnQndPaUU5dWFqMNIBjAJBVV95cUxQM3JnQnFLekFEUVdjREJHUEJhbkFNcmQwSXpKQUZvODFJc0RVXzQ1RFZTSFBoSy00a0ktcElPaGhJN21wM3FZekVpMkdaWGZLdm82ZGVqNWpQM0tlRlNycXBIMmRCN1djcnFpb2tXeUFNOU1JT0ppVHpDUm13bnphX0hVNWdIZzlMM0s3MUV6czl3bFhPbVBPNy1nUkRoSVJXMkZCOElzb2FaUVJ6SlctQTlqblFRbmRkTjh2MFNVdFVjTFpYbWJTQW9vcWoyVjk3S2QtTjdGVlduTTJJZEhPbDdCck02b0NRel82WHMwcG9DX2tfQWhZRHlZM1ZoNFZ0U1F0c21lTUZLQmlN?oc=5"
         },
         {
-          "title": "November Auto Sales: Who Sold The Most Vehicles? Maruti, Tata, M&M, Bajaj Auto To Eicher Motors, Here's The List",
-          "source": "NDTV Profit",
-          "published": "02 Dec 2026, 08:47 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN3FXVXBBUmg4RDNURFlITDk5c1E0Q0hPSEpOVEVWUlhQTEtSVE54V0VxOGkwSmN6dXA1Y2JXeUtldmdNVnB6bFRPRlNDODRaTHlfbjVBMXo2ZmZLYU51VXVkQ25xUk10X0tSdWdWZDlTQTQ0eDkzZDFmbzJMQUdSODB6U3VQQ2h6cWdnS1IydHlaVFpHall5ZTZrMVZuNUp3WU1YcmE1Vkc2S3l3M3VObnN1bWRMQUJjMDNFTlhZRk9mcTBIOXNHZWlxcE1lelBQZ1J4RTl5Wi1DRlg4SnRXbGdlUVHSAewBQVVfeXFMTmJjR2k5bzZvRXJVY2hTUFVrSkpBYVNYZDlMTzFvRERMV3kwbklKWXI3VUVhcy10VndVNWNvZWNUbG9fMGgtSnZBOWI2aS1nUUFpRjJRaW5lVm1kcUhWbUgtNkFZTWVaNGlTRUtVcHh5LUxQRVdYdDZSQkgtYnpYam1lVjBUZ1lpaXZicjdWSFFkc2hpOG90V2lpMVZKdHFrcFJmaGNlN19RaVZ4TGl1bnA3amR2dkpEbW50Yldqbk1zSm1IMEZNaWRsUDdnMDk2ZWhpVjlKcUlzbTV4UjZmZjRsYy1LVGM0bkFkX2M?oc=5"
+          "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
+          "source": "Economic Times",
+          "published": "03 Dec 2026, 10:05 AM IST",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-share-price-live-03-dec-2026/liveblog/136401253.cms"
         },
         {
-          "title": "M&M, Tata Motors, TVS Motor, Maruti Suzuki: November Auto Sales Split As Tractor Demand Weakens. What Do Brokerages Prefer?",
-          "source": "NDTV Profit",
-          "published": "02 Dec 2026, 07:30 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWUVLMmtEX19mQWVoa1JfamtrcDRjbllaRG5GYTRibzJyT3gxQ3BTTmZtYmRiMy01a2twNnB2UkpxZ1FwR09uRDBiOEZab09fdFZjbnpXSjJQaTNnN2FqQkFScHB1Y3ByckJzUFEzNDFaUURfT3paaThvUmptZDZtb21SNnNBSmJnUW50MFNiSlNIaGtYTk5vZEZSRDNWTW5xTnRCQjRxWEdqQTg5NnVTOVlCQ0NOR3JmMTVPeHAxd0gyUHM2VTVhalROWl9PSFR6cXd0a2ltZ3NNRWkwMU1iOWtaaDE2bmctVW53ZGI3SDN3bkhtRVhmU01nbjg5YmoxOENYX05FbWxvY2ZnZW9ZbkN6OTllUXVoQ0tybmMxNNIBpwJBVV95cUxOalVSR0tWYk5CSVp3OU9lNlhDWml3OTY4QVg2T3Y2akVJUENSa0dfUzhDVWd4dWc4UDlBRFNFUnRuMmhmVEpTaUJ0VjRidHBZNWcyUmlEM0ttNmJVekgyaEMtWTlKc3M3YzFjUEo4aEVxSmQ3MmJaSnFBY2dITFdFemtOZm1pbUdjYTBDeEkwRjdueDdWbUdscFd0Z3dHVzA5ZEI1SXp5MFNNaXJQX2J1NE1aUDJmdGI4R2JJM0RrTmVxTGl0anNpQUo1OWwzN0xDeDJsQ2lOUVY3anlvQWZ2NzRJTUN4RzRUTHFKSjNadk9vajB0dHVaUzdVWGtsRjdBMlJkLTZGU2dWZEtadFktMWhHNFhWNXYzc1FDVDdkOWI3azhGTkFB?oc=5"
+          "title": "Maruti Suzuki overtakes Mahindra in November SUV sales as battle for market leadership intensifies",
+          "source": "Moneycontrol.com",
+          "published": "02 Dec 2026, 04:03 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeEVxR3E2UGxQRm1LdzU0STA2R1ZkeXoxd0trVm1Ud2JTZFVwczBNYlF0bHVLSkJyaTZFWXRCbDNPbG9PWng0dEFzU0pBWEZhZUZsczA5WUZkZGRoVXltblVCd2RCTTNNS0VWRDkwLUlhS0Vkb1BVZURBVnUxNlZvV0N3b0s3YWVLSFpqSVlOM3ZwbU52NWhEeklPUVNwcnlYbkdfOVhKVnloMWJwdk9ZUUJwOEdmYVdDVV9Pd2wxQTZJNzA1NUxCa0tSSkNzWFFmUWdDdWhyWmxFYU8zMnF6VkdiaG9PSnVqbFFv0gHwAUFVX3lxTFAxUldVUzYtaFZHbHF0LW5IVVQxMlExSmFOSUJObTVxenNsbjhPZzhybFNfNFpJSHpHeDl6Zk1YMmdXdS1QdGRxVDlDVnQ0bWZsWmFUMlNfaXloa0tTanY4OHcyN0NlVWY2M0lrdldiRURYY3BUaVV3cGptWVpIUzAtbjdxbm0xRnRpbnJsSjBMazVZdUN0NnBBeWZlR2xORXZqNDg5Q3pEdTh6T1psZ1pkN3d5WHF1Y3FIMjUtVUlid2xRWE9SVFlkdW5NN1V0WFhfcFZicDVpRjdFTm8xZy1mZ2pYdmtLQXdtVzdKVFgtRw?oc=5"
         },
         {
-          "title": "Maruti races past Mahindra in SUV sales",
-          "source": "The Financial Express",
-          "published": "01 Dec 2026, 11:27 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmpMeG9VdGFtczRtalo1SFlxekhmZ1BWaVQwYldKLW41WHY4RjFNMlJQN3A4YlhSd1ZYY0k0NDRwNDVvU0lrdHJoVkRzRTlSQktXeld0cC1Ydkd3VDdfcGJGN0YyY0hwb21iYmcwZ2pqbkkwTGRLRm4yUWdicUM1THgwaWRnOW9hUVhtQzA3dnM1c1JFcVHSAZwBQVVfeXFMUEhpS2RTTmZtZEE3VlFfMzEtcXZUNUFBX1JiS3NEZFhKUkRqUkR5OFI1SkhfTC1uZzgwc0ZnZlZTU202QlpOUnNjRmUxZk9pSHZWUm43MG5pOE5IdjA5ZlFnVXNES2FjZkdWUm83MjJvMDlkeUdxT3NnWDlGUTc4aV9fVl9sdjlNVi1sQmctRVJScFhSejA0WmVSa2hX?oc=5"
+          "title": "Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales",
+          "source": "Business Standard",
+          "published": "01 Dec 2026, 01:11 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmExY2F5c2ZCU0xQbXBhT0tWaVpNQWhSUGg5bXNRbm5WdkpSU0d5bWpmMkJDVnVUcHljRnd0aG14andVTGI5OXZpZ1J4N21oTG9MRDZ0SEpSam9BdFpfOFk5YmVuQjN6czhFWldZZldCcG5IT0Q4ZHJ4WmNfY185Y2JGSTR0d1l1a1dfSV91RFBZZzkyek1pdDhXeXdDeGcwRW92ZkNnaHdlaE1PV0w1MjV1eGh0VWdfVjhRMFNiNVN0VlA3dWhLUktlTnBVVFlkcXlFcFlR0gHbAUFVX3lxTE0xdFhVODdtN045cnVlSkRSUXRLYkhaOS1oSTZ5YU40U2ptOXJzRlF2NU9SN0dlajFoMjMzc3psWU80N1RPOWNBY3VsWnl2SlpxemdZMDBZNVlGTjdDbnJSeEtySEthNGd5bmM2ZUs5UXdQTHdsN1U0UVAtVUcwb0xHRGJsa0FBSThtMTZSX1F1YTF3ZUZ5eE1na3B4cnRvUUV1NHoxWjlzSXhxb3NldzdISWFCQVc5b0phckp2NzZTWkh0cWtFQWRRYWZCZGdJNnJoeHVxQ0d0dk8zRQ?oc=5"
         }
       ],
       "announcements": [],
@@ -121,34 +115,16 @@
       },
       "news": [
         {
-          "title": "Ashok Leyland flags off India’s first 28-seater bullet and blast-protected armoured tactical vehicle",
-          "source": "BusinessLine",
-          "published": "01 Dec 2026, 04:00 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTlhbHJCZXFQZ1JUQnVEdUg4YmlHM0NjcnozRFFhbk50MURvYzQtdXFmSm5SeFhibTJwRnBvNGpWRUJOZGJKVWZONjJWa1h2N3ZSZFhreU1oYlFweHo5dHBYLW9pbnd3Z2pmTkpiY0l1eHZPN1dJVkxOR2hyX253cVlVTkt5S21xLU9JM3M0QnRKcUtSU2ZBX0Nib0l1dVVkYlRwLW1FS212aWRRVVFYb2pmZjZqdVlkcDdzUTBQYUJWNFZnWU1vblN0a2NQSGdESVVKZ0o3SmI1TjFvNWJGTjRUcnBKR2k2UmluVEwtbGx0TXPSAfoBQVVfeXFMT3dVMjEwVGk0LVhTU1NCRlNILTg4Vm5QUHFRb0RwWVhVYVhkTVg2eVRrQlZxeEFaRGZicGY1cVEyZzlpZ0RXRmJVWm02T1M2OWVRM25vaE1ibFpxbjgtaEZLV1ZwNG9vT2tKTG1pd0xWZTlkUXBLUEpxZ2FkUUdjT1h4NVVUTlJmMmoxdFVMOFhNSG5STFc2VjJuVGxjd3lOY2xaOHdCWjZXZUFwOU1FUlBfV2o4QkdJZ2NnWUNXVlpwVnlyQUtvV3dqY0Q5RTlrS196YkstcC0wNzNZdjN3NVhNS2kzdlBTaHpTRUtQc2dTZWVJQ2laRXpsUQ?oc=5"
-        },
-        {
-          "title": "Ashok Leyland secures order for 124 blast-protected tactical vehicles for counter-insurgency operations",
-          "source": "The Economic Times",
-          "published": "01 Dec 2026, 02:02 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNREFfbnJPTF9UV3gyaWN2LW1mT0lOLXotTE9LRmU3WWlRNW1vV0Frc0IzVnp4MFl5MFEzdkFEN25GMmFtZ2JCOEJ4MGRIQmxieHJqek9aZUx4aVMwOURzTXBhV0xVaGpxaTVjbGFCNUpjLVpsSEJiS3B0cHhOX3lRbEdZZ0tiMHppdUJweEl0MXdIMkhITWtHWThzQkdoTjEzS2xRSnJXcUZrRWZub2QwaE9qMVNrZFNlOEpHMEhQWG1pc0I0eGVsc2lJU0lRT2p3S1drSFZBZ2JVbHduSlJkLWdRMFRxZnc1UXQ5bm5aVFNwbmJHN2ZEc3B4a0o0aknSAYQCQVVfeXFMTmtfaTk0QUdfMVUxX1V1c3NWV1hfQ19Yay03bGlPMXlUWUZRSi05SlhiQ3pGYjJ2R0llYk5pRkN1YmxvcG1oYUI2eG9BQTJUR1Fvd2Z3dFR5bk41RThOSUhyaHBQMUFScHJCQWdHbk5kMDdUR2xESWVlcl9fT2xOX0VsblZSNHYxdHZUTmktU0E0V0UybVFWMWVZNi14WnVxQkR5TTMzTGYwZjRHcnZYWVVfTmhlNW1TYW80SG9WNGJSM3I1eEJEc2FsWE1VZ3pVVlRmY0Q4UkZ0UnNOaG82UWVwY1A1bFp6VlNaUkdpNUNUZndMQ1ZBR1IwYUs4WnNfblZwWUs?oc=5"
-        },
-        {
-          "title": "Ashok Leyland bags order for 124 blast-protected armoured vehicles",
-          "source": "Business Standard",
-          "published": "01 Dec 2026, 01:46 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNalpEdlBsZHkyamMzNWtWanRoSUlGcFlzOTJCbWQ1NEdxNFRIZHdmTFdaVTRydFZOVXVZekh1WXhJRmN5VF9GY2xqVktXRElVSWpvU1YwRDd1LU1jeS1QNC1iRFZMZEVFYmV5TE02OEVEQjNHMkRuU1hGbkVvMzdmWF8wa3l0OE1mVkVGWnNjYTAwb25URzFXU0pLa2xUTjJoRUR3WkRFVXozQnFXQTRfWUhvaTFVeEhQMU1jNXpST3VsUnFGWHlzUTM0elhnMVVl0gHWAUFVX3lxTFAwMnFGalVZbDZGVXFsTzFEeFEteHZGSm4wX1ZfVUp6NUdhU1VxOWZVeTV0UV9NYTUydk1Vd2JLaVBySEZDMXJUbzR0T250OXh1NUpVZEtpdmFWX0VvLXhFaDRHdi1Pc0lsUEw5amwzc09ldWxpV0p3YmgzU2VxNVVwVHR5SlFEUEJrMmJHc0g4SWFqQ1lLeVpadms2Y05nM3BlaHdWZkhVS2lGcmU0bWdHTElTaW43YTRCSjVOVC1naEVqamZXWlh3b183Z21MeUFnX1ZXSkE?oc=5"
-        },
-        {
-          "title": "Ashok Leyland rolls out 28-seater armoured vehicle for counter-insurgency operations",
-          "source": "The Hindu",
-          "published": "01 Dec 2026, 11:40 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVjItZExHek1JbGEwYjFKWXBJYTh5c0JSNEg0S1Bad1R6RGxPckwzQXk2TGwyaldmYXQ5b3llQzZNWE5JYTRPM0FCOGVrSElnYjBSdFB4Sk1EMFNyM1JtMmkxSkRhSkFnem1rNzNkMmp3emxuTGZHdWV2TzhvLWRlLUJWMzY2MVI4ek50djJlNGxpdXV4eHNIWGF4d3FsTE4wQzFvS05HT1ZWY1Q1MFJtbmhPWGdvSjhPTXdjVmp3ZExzRE1OSHppeGRRdmQ2VlNfaEJWNXRFbDN4Y2oyclAyUNIB5wFBVV95cUxPV0NoX1RJX09jMWFNNTNDbnBXTTRCb25yWXlTZ2JLSlRDdVVKNDNfOFl4RDhJU0kwLUpuNl8wNGY2WHJ2bDR0bVAzMklwNHc1bkJhYzdFWnlmN09rajc4T2xKT2UtdTdmVmU5XzZUS2xyaS1WbnhoWTdhV2d0WjVJYXozRmFvR0Uyd0VHR0c5bDhQa1BXSDFOZDgtMzNCV3d1NjZ6MVRQTGpmbDJ6aXdtbWlnejNLTGUxZ1FBV3paelh2MDdCaEZ4Tm5VSWgyM0JpdVROZGhsbTVtdnNYaG80RXJhMHQ3b1k?oc=5"
-        },
-        {
           "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur",
           "source": "Ashok Leyland (official newsroom)",
           "published": "23 Nov 2026",
           "link": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur"
+        },
+        {
+          "title": "Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics",
+          "source": "Ashok Leyland (official newsroom)",
+          "published": "17 Nov 2026",
+          "link": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics"
         }
       ],
       "announcements": [],
@@ -185,10 +161,34 @@
       },
       "news": [
         {
-          "title": "From selling seeds on a Royal Enfield to building a ₹3,500 crore company: Meet Kaveri Seeds founder G.V....",
-          "source": "Moneycontrol.com",
-          "published": "01 Dec 2026, 03:10 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZm01THhpUmo2WlZjaVZYY01ocE1rcnhRS1QtOHZpb1U3dDZQMlctTTBjVzAzcmNWcEVJdTY1NC1PcUVub2REUElFTGRXalN5UXB3eDZQMndkcFdrS0E0MWt4VGdNNHFPWlhlcnh5dkpzVGtGOU9JMHo3WVEtQlBzRjNKSVRZWFdfWDMxVjZwSW9rQkNwUDc0RkJDMU5vYkJ0ZlBUODhxREExWTBSTjRGeW1waXhfQUdFRlJ3UU1RUHdjTS0zSklndXQ3LW1OQUxFUllvT1d6c0doNURwSjZJd2p4TWtlTnBqZjI3aUFZSWJ3N2lsUk5TX25uanRzc3NRMHNCQdIBigJBVV95cUxOY0hzSnY0SDNSNmZxTkVsMnpmOVhRTzJzSFloU1FFV1Z1NmxBMmE1MHV3czNRdlU3T1FaVjdkZGlzVW9XMGRsWjB4Y1BBYjlMYUVtY0MtR2IyU0RhZzVpMGxVTlUwejR0WG5mSXhrY2FocXJ2N2gyRmxpcnVrMEJfdzBDZENSWFB4V0RQZFBjb1FOSml5cC1IMk1XLXpmMjc2SkxJSW9ZS1lWc1JrZ0JFcHg5YzhQalBHWUVxZHF0eEU4Z0U1YkpsRHdpVWlCUnYxV3FmV3Jtd05TVGkwNVZGNmVWcmYzZ1FvRTBfYjlVeDFac05HWE1sa0ZCTDZzSW5obmZHWjljSWhQUQ?oc=5"
+          "title": "Eicher Motors Share Price Highlights: Eicher Motors Stock Price History",
+          "source": "Economic Times",
+          "published": "03 Dec 2026, 10:04 AM IST",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-share-price-live-updates-03-dec-2026/liveblog/136401121.cms"
+        },
+        {
+          "title": "Royal Enfield Himalayan 750: Bengaluru customer takes delivery of ‘world’s first’ unit; check price, features",
+          "source": "Livemint",
+          "published": "02 Dec 2026, 11:05 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR3k5bHlzRmxIbk43V19hRDE5SzRnTGJwOEtwNW5FY1ozWGpyVHhyLWVCM09hbE5LbUVlM3VybWZVQW9oLWEyUC1fcHIxb0NEUzFHX05FbFEybllSOU5lQ3RsWlYxdWRLdGxyQl93djRJR2Z0bkJaUE1za1R6d3dkWW5yVjd5Znh3WkE0TnFVa24xOFRVLUltX0xQRVpSeXhfeEJIN2E2bHN5TUk0VnRQMmU2ZFpGejg3TE15ZUlIWUJ2ejZCMVBhUmZsQ1lVUlNReHVsbV9MeHh0ZlZqMERtMDZJZFFGckIzLUdkN21mTG3SAfYBQVVfeXFMUFkwaWczRkZCR2VhaXl5WmR1clVhX1I0c0Y3OHN0akY2dlJDaGJKMEdWYXZ6ZkZ0bDdGaFJTSWxqWDYzT0YzSEVUUGxMYXBtMlk1TFBjZDBCbVFlUy1SeWgxMXdBOVNXNUFCQ2YxU0NURHQ3M3pYLXJ5V3V3Nzh6U240azM3bUp3QmFQZDE2RGs1ejhJWDFpLXJGVjdSUjh2VGtvOF9hSF84SXY3eXlUelBYaGstZzNnNk4tV2NwTC1LSDJoQlluaTdScXM4SE9faDJvWGVyZTM2d2xSbHhjbXJ3b2lzekpDcWlZcTNiNk9JRkhhNXRn?oc=5"
+        },
+        {
+          "title": "Royal Enfield Himalayan 750 Accessory List Out, Top Luggage Option Costs Rs 88,000",
+          "source": "NDTV Profit",
+          "published": "02 Dec 2026, 07:31 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamRUMFdzUGNtV2pLeEJZdG03Ti1KTkE4UWNkVVpjYS1iVWlUNkhLTmNPTWhhWUlHUmVkQU9ZZ3FXVGk5aXd4MTFLLVczc2tDYklCSlJzLWlKTjFMTUtCREpGaEhGU1BTaWFhb3R6NlFlQnI2cmo2ZHVjR2s4UEgwQjgxU3V1bGQyR2I2R1h4SnNQZzRJajY3T2tSWFlJTWx6T2Q0WU9wS0ZKc2hUWVB4Z0JEMDRGbThlVU9zX0kxVk10LUhU0gHMAUFVX3lxTE5zUVJvLVNOcGZtUUF6ckhMTDNTN0lESXgxNUJXV0FqbG5tdmhFaU9wTVFlWWNyamtncXNJU0dWc2xTNnN5NS00OGEwUXlERUl3a05lTk4yM2Y1WlU0VmF3Y2pEQkUwM2tNb3pOclNIbHVtbGtneFprRlluUG5ubG5XUjBBRmlpYWZJYWxFMlVzdHJINThCdlNaT1FKMjBUSW5Ba1I0X21VcnlOOExONGs5MU0tbk1oa1IyWEc2cUNVaXJEZGJJYVNFeUVlSA?oc=5"
+        },
+        {
+          "title": "November Auto Sales: Who Sold The Most Vehicles? Maruti, Tata, M&M, Bajaj Auto To Eicher Motors, Here's The List",
+          "source": "NDTV Profit",
+          "published": "02 Dec 2026, 08:47 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN3FXVXBBUmg4RDNURFlITDk5c1E0Q0hPSEpOVEVWUlhQTEtSVE54V0VxOGkwSmN6dXA1Y2JXeUtldmdNVnB6bFRPRlNDODRaTHlfbjVBMXo2ZmZLYU51VXVkQ25xUk10X0tSdWdWZDlTQTQ0eDkzZDFmbzJMQUdSODB6U3VQQ2h6cWdnS1IydHlaVFpHall5ZTZrMVZuNUp3WU1YcmE1Vkc2S3l3M3VObnN1bWRMQUJjMDNFTlhZRk9mcTBIOXNHZWlxcE1lelBQZ1J4RTl5Wi1DRlg4SnRXbGdlUVHSAewBQVVfeXFMTmJjR2k5bzZvRXJVY2hTUFVrSkpBYVNYZDlMTzFvRERMV3kwbklKWXI3VUVhcy10VndVNWNvZWNUbG9fMGgtSnZBOWI2aS1nUUFpRjJRaW5lVm1kcUhWbUgtNkFZTWVaNGlTRUtVcHh5LUxQRVdYdDZSQkgtYnpYam1lVjBUZ1lpaXZicjdWSFFkc2hpOG90V2lpMVZKdHFrcFJmaGNlN19RaVZ4TGl1bnA3amR2dkpEbW50Yldqbk1zSm1IMEZNaWRsUDdnMDk2ZWhpVjlKcUlzbTV4UjZmZjRsYy1LVGM0bkFkX2M?oc=5"
+        },
+        {
+          "title": "Royal Enfield Sells Over 1.1 Lakh Bikes In November, But One Number Went The Other Way",
+          "source": "NDTV Profit",
+          "published": "01 Dec 2026, 11:01 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR2Rab1NjZTNZY3pidWU1Nnk5MnNuZGhueHJ3REdFWThKTUt6b2ZwRDNGTGJFUGlMS0pXT1MtUnRhYnNNaDg5b2hLOGhJR3pvbjQ2VHFrTlFxYTVqZ3lqbXNJRUVEX3FsNHQtOHpMUUhueXFzaUN2emdhbWpTdmZIeUhZUFh2TmU3QTlOQ3FmbS16cnhzX1Z3aGNaSkNGaEI2alF2a2FodTVpVFNBeGNxdjhac1M0SGVWYTlpLW9GT3NOaGQ3M2lrN3JR0gHSAUFVX3lxTFA3T1lWdTBaZmRxN0l4MTNNTVJuc3RadGpFdkVONl9oTnFXbVlxSjNiNGlOd2hhSGdBZzJ4VzdUT3g0YlgxRVdnblFFUDZSV3p3STZnSFZVRVQwY3hzX2Q5bEJUQzNJRkxxNklIckt4eDRLR3pzTzZ4V1lldERZckhtYVBvUG5XdUhwUkR4MEN0SUN0ZDA2YVJ3YTFLdDk3YV9FZTBQTWFIS2tMRU9mTkRqZXBmaEE2Y0twT2k2aE5Qd1kwRVhCV1d3TWZKc3ZBWTI5QQ?oc=5"
         }
       ],
       "announcements": [],
@@ -343,12 +343,6 @@
       },
       "news": [
         {
-          "title": "Cheap deposits a key challenge for banks, says Bank of India CEO Rajneesh Karnatak",
-          "source": "The Economic Times",
-          "published": "03 Dec 2026, 01:39 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTNua0FBRjlGeWY5SVUxQnRhdkpCXy1TTUVzNUlIR0Q5WS1lVllmMTZTbzVZVE1CVm5YbnhsM2JBVE42amx0eUFMbXJCNWR2SmYyLTJVd2dPX3ExLXFzUE1lQWRSaDVlQWRLT0ZFMUphdk9XaFJ2Y2xoMGlDemU4Rzhya01JQVpWZ0ZyMENrMjFLd3g1bWFYdk8yUTcyWklia21WRUpxUnh2dDFBczFUdnRBWDd2WWUxVkdHb0pJQXBzYURjOERnZjZvdjFLUk50WE9zZTJhanBmZFhKY0M1aFVOcjhLTWdmRHNJREVwMERia2Q4eTA0SW5UZWHSAYICQVVfeXFMTmt0dmR5UzdyOVM2UmxfTUswbGFYWXJ2RzVxSjIwVTRaaFRsX09aUmhxR1IxeXVWM2JpZXJBdTZVQk9fcGRwLXhZYndmNUhCbTV0aFp4alBhZzB2XzVMTVlpeloxeS1vT3N3TmQ2Um1GeVBHVHdSdW4tdHRMVm5HMk5GdW1hOFN6WFh6Y1N3MUI0aEVDbXp6Y05xRVJxTUR0X1Fkb2F3dFNjR2xWZVZQRnVyYmcyNkJZeTVMNUNkSjJUaXJNd0sxYkNGSmRaWVE3XzA5M0tUeW9lM0xTc1dtUk16N2dKRTBFbWYydm40TFJKdmhqbEY1dEtjTm5LWmRPNndB?oc=5"
-        },
-        {
           "title": "PNB, Bank of India raise MCLR rates from December 1: Which borrowers will pay more? Check details",
           "source": "Livemint",
           "published": "01 Dec 2026, 06:27 PM IST",
@@ -389,6 +383,12 @@
       },
       "news": [
         {
+          "title": "Jio Financial Services Share Price Live Updates: Jio Financial Services Stock Price History",
+          "source": "Economic Times",
+          "published": "03 Dec 2026, 12:20 PM IST",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jio-financial-services-share-price-today-live-03-dec-2026/liveblog/136405739.cms"
+        },
+        {
           "title": "Jio Platforms shares gain 2% on Accenture JV announcement; Motilal Oswal sees $12-18 billion value...",
           "source": "Moneycontrol.com",
           "published": "03 Dec 2026, 11:40 AM IST",
@@ -411,12 +411,6 @@
           "source": "Business Standard",
           "published": "03 Dec 2026, 09:33 AM IST",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM0Z1Nm9xTG9kQTdpUDh6NEFYcml5MzJ3ZldXdFlJOEpPZzU4eUVBdWk4cm4zem9KT3phc0xJeUtMdzhmaDhDdDBlMkZ0Z0YyRmJCbm50eE51UTNJZlEzOGt6VWl5cDA5d1NWaVlBUWxYSzl1VEFyZy1xS0xYVFpyUVFyY3RJckxDamU0cXRpcHdqOW5RXzNYZXhPWlJCSHlnUUx2VXFFTktmNEkteHVGS3h6T20xSEVGYjFKbWJMTEVITFRNajhrc1ExUGpTd2R1SVHSAdcBQVVfeXFMTTV5S0xoNk40M1BkdVJwUjh4ZW5KQUlYdmZOMjJNc3F2SnczQ2NjNUhTNzBkZnNxYzl6bEt3aVBhZUFnWnJHS2drTHE3Wi1MSGNUQV9JZDNBOWpSWmhxVUVIMW43TUNpWm5McHJ0TzFNVUt2UXdMVVRiMThfS0R6Q2VGemt3bDBJcmtoUmdwY2Y3YS1UdkJsX2JkcjFUbkEwMDgyNktaWHJ2bGR3Zy1NbVlBc2c3Rk53LTIxTEplOE9XekNaZ3NGRlhiaW9NREpJMGQyT3lwbDQ?oc=5"
-        },
-        {
-          "title": "Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December",
-          "source": "Mint",
-          "published": "03 Dec 2026, 08:44 AM IST",
-          "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html"
         }
       ],
       "announcements": [],
