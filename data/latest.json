@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "03 Dec 2026, 05:27 PM IST",
+  "generated_at_ist": "03 Dec 2026, 05:36 PM IST",
   "as_of": "2026-12-03",
-  "snapshot_type": "End-of-day final snapshot",
+  "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -121,16 +121,34 @@
       },
       "news": [
         {
+          "title": "Ashok Leyland flags off India’s first 28-seater bullet and blast-protected armoured tactical vehicle",
+          "source": "BusinessLine",
+          "published": "01 Dec 2026, 04:00 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTlhbHJCZXFQZ1JUQnVEdUg4YmlHM0NjcnozRFFhbk50MURvYzQtdXFmSm5SeFhibTJwRnBvNGpWRUJOZGJKVWZONjJWa1h2N3ZSZFhreU1oYlFweHo5dHBYLW9pbnd3Z2pmTkpiY0l1eHZPN1dJVkxOR2hyX253cVlVTkt5S21xLU9JM3M0QnRKcUtSU2ZBX0Nib0l1dVVkYlRwLW1FS212aWRRVVFYb2pmZjZqdVlkcDdzUTBQYUJWNFZnWU1vblN0a2NQSGdESVVKZ0o3SmI1TjFvNWJGTjRUcnBKR2k2UmluVEwtbGx0TXPSAfoBQVVfeXFMT3dVMjEwVGk0LVhTU1NCRlNILTg4Vm5QUHFRb0RwWVhVYVhkTVg2eVRrQlZxeEFaRGZicGY1cVEyZzlpZ0RXRmJVWm02T1M2OWVRM25vaE1ibFpxbjgtaEZLV1ZwNG9vT2tKTG1pd0xWZTlkUXBLUEpxZ2FkUUdjT1h4NVVUTlJmMmoxdFVMOFhNSG5STFc2VjJuVGxjd3lOY2xaOHdCWjZXZUFwOU1FUlBfV2o4QkdJZ2NnWUNXVlpwVnlyQUtvV3dqY0Q5RTlrS196YkstcC0wNzNZdjN3NVhNS2kzdlBTaHpTRUtQc2dTZWVJQ2laRXpsUQ?oc=5"
+        },
+        {
+          "title": "Ashok Leyland secures order for 124 blast-protected tactical vehicles for counter-insurgency operations",
+          "source": "The Economic Times",
+          "published": "01 Dec 2026, 02:02 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNREFfbnJPTF9UV3gyaWN2LW1mT0lOLXotTE9LRmU3WWlRNW1vV0Frc0IzVnp4MFl5MFEzdkFEN25GMmFtZ2JCOEJ4MGRIQmxieHJqek9aZUx4aVMwOURzTXBhV0xVaGpxaTVjbGFCNUpjLVpsSEJiS3B0cHhOX3lRbEdZZ0tiMHppdUJweEl0MXdIMkhITWtHWThzQkdoTjEzS2xRSnJXcUZrRWZub2QwaE9qMVNrZFNlOEpHMEhQWG1pc0I0eGVsc2lJU0lRT2p3S1drSFZBZ2JVbHduSlJkLWdRMFRxZnc1UXQ5bm5aVFNwbmJHN2ZEc3B4a0o0aknSAYQCQVVfeXFMTmtfaTk0QUdfMVUxX1V1c3NWV1hfQ19Yay03bGlPMXlUWUZRSi05SlhiQ3pGYjJ2R0llYk5pRkN1YmxvcG1oYUI2eG9BQTJUR1Fvd2Z3dFR5bk41RThOSUhyaHBQMUFScHJCQWdHbk5kMDdUR2xESWVlcl9fT2xOX0VsblZSNHYxdHZUTmktU0E0V0UybVFWMWVZNi14WnVxQkR5TTMzTGYwZjRHcnZYWVVfTmhlNW1TYW80SG9WNGJSM3I1eEJEc2FsWE1VZ3pVVlRmY0Q4UkZ0UnNOaG82UWVwY1A1bFp6VlNaUkdpNUNUZndMQ1ZBR1IwYUs4WnNfblZwWUs?oc=5"
+        },
+        {
+          "title": "Ashok Leyland bags order for 124 blast-protected armoured vehicles",
+          "source": "Business Standard",
+          "published": "01 Dec 2026, 01:46 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNalpEdlBsZHkyamMzNWtWanRoSUlGcFlzOTJCbWQ1NEdxNFRIZHdmTFdaVTRydFZOVXVZekh1WXhJRmN5VF9GY2xqVktXRElVSWpvU1YwRDd1LU1jeS1QNC1iRFZMZEVFYmV5TE02OEVEQjNHMkRuU1hGbkVvMzdmWF8wa3l0OE1mVkVGWnNjYTAwb25URzFXU0pLa2xUTjJoRUR3WkRFVXozQnFXQTRfWUhvaTFVeEhQMU1jNXpST3VsUnFGWHlzUTM0elhnMVVl0gHWAUFVX3lxTFAwMnFGalVZbDZGVXFsTzFEeFEteHZGSm4wX1ZfVUp6NUdhU1VxOWZVeTV0UV9NYTUydk1Vd2JLaVBySEZDMXJUbzR0T250OXh1NUpVZEtpdmFWX0VvLXhFaDRHdi1Pc0lsUEw5amwzc09ldWxpV0p3YmgzU2VxNVVwVHR5SlFEUEJrMmJHc0g4SWFqQ1lLeVpadms2Y05nM3BlaHdWZkhVS2lGcmU0bWdHTElTaW43YTRCSjVOVC1naEVqamZXWlh3b183Z21MeUFnX1ZXSkE?oc=5"
+        },
+        {
+          "title": "Ashok Leyland rolls out 28-seater armoured vehicle for counter-insurgency operations",
+          "source": "The Hindu",
+          "published": "01 Dec 2026, 11:40 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVjItZExHek1JbGEwYjFKWXBJYTh5c0JSNEg0S1Bad1R6RGxPckwzQXk2TGwyaldmYXQ5b3llQzZNWE5JYTRPM0FCOGVrSElnYjBSdFB4Sk1EMFNyM1JtMmkxSkRhSkFnem1rNzNkMmp3emxuTGZHdWV2TzhvLWRlLUJWMzY2MVI4ek50djJlNGxpdXV4eHNIWGF4d3FsTE4wQzFvS05HT1ZWY1Q1MFJtbmhPWGdvSjhPTXdjVmp3ZExzRE1OSHppeGRRdmQ2VlNfaEJWNXRFbDN4Y2oyclAyUNIB5wFBVV95cUxPV0NoX1RJX09jMWFNNTNDbnBXTTRCb25yWXlTZ2JLSlRDdVVKNDNfOFl4RDhJU0kwLUpuNl8wNGY2WHJ2bDR0bVAzMklwNHc1bkJhYzdFWnlmN09rajc4T2xKT2UtdTdmVmU5XzZUS2xyaS1WbnhoWTdhV2d0WjVJYXozRmFvR0Uyd0VHR0c5bDhQa1BXSDFOZDgtMzNCV3d1NjZ6MVRQTGpmbDJ6aXdtbWlnejNLTGUxZ1FBV3paelh2MDdCaEZ4Tm5VSWgyM0JpdVROZGhsbTVtdnNYaG80RXJhMHQ3b1k?oc=5"
+        },
+        {
           "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur",
           "source": "Ashok Leyland (official newsroom)",
           "published": "23 Nov 2026",
           "link": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur"
-        },
-        {
-          "title": "Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics",
-          "source": "Ashok Leyland (official newsroom)",
-          "published": "17 Nov 2026",
-          "link": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics"
         }
       ],
       "announcements": [],
@@ -324,6 +342,12 @@
         "pnl_pct": 22.58
       },
       "news": [
+        {
+          "title": "Cheap deposits a key challenge for banks, says Bank of India CEO Rajneesh Karnatak",
+          "source": "The Economic Times",
+          "published": "03 Dec 2026, 01:39 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTNua0FBRjlGeWY5SVUxQnRhdkpCXy1TTUVzNUlIR0Q5WS1lVllmMTZTbzVZVE1CVm5YbnhsM2JBVE42amx0eUFMbXJCNWR2SmYyLTJVd2dPX3ExLXFzUE1lQWRSaDVlQWRLT0ZFMUphdk9XaFJ2Y2xoMGlDemU4Rzhya01JQVpWZ0ZyMENrMjFLd3g1bWFYdk8yUTcyWklia21WRUpxUnh2dDFBczFUdnRBWDd2WWUxVkdHb0pJQXBzYURjOERnZjZvdjFLUk50WE9zZTJhanBmZFhKY0M1aFVOcjhLTWdmRHNJREVwMERia2Q4eTA0SW5UZWHSAYICQVVfeXFMTmt0dmR5UzdyOVM2UmxfTUswbGFYWXJ2RzVxSjIwVTRaaFRsX09aUmhxR1IxeXVWM2JpZXJBdTZVQk9fcGRwLXhZYndmNUhCbTV0aFp4alBhZzB2XzVMTVlpeloxeS1vT3N3TmQ2Um1GeVBHVHdSdW4tdHRMVm5HMk5GdW1hOFN6WFh6Y1N3MUI0aEVDbXp6Y05xRVJxTUR0X1Fkb2F3dFNjR2xWZVZQRnVyYmcyNkJZeTVMNUNkSjJUaXJNd0sxYkNGSmRaWVE3XzA5M0tUeW9lM0xTc1dtUk16N2dKRTBFbWYydm40TFJKdmhqbEY1dEtjTm5LWmRPNndB?oc=5"
+        },
         {
           "title": "PNB, Bank of India raise MCLR rates from December 1: Which borrowers will pay more? Check details",
           "source": "Livemint",

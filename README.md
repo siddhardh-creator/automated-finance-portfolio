@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 03 Dec 2026, 05:27 PM IST  |  **Market data as of:** 2026-12-03  |  **Start date:** 2026-10-16
+**Last updated:** 03 Dec 2026, 05:36 PM IST  |  **Market data as of:** 2026-12-03  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,590.00 | ₹13,590.00 | ₹13,640.00 | -0.37% | ₹39,41,100 | 15.0% | ₹6,09,290 | +18.29% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹150.33 | ₹150.33 | ₹151.78 | -0.96% | ₹1,50,330 | 0.6% | ₹2,610 | +1.77% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,172.00 | ₹8,172.00 | ₹8,100.00 | +0.89% | ₹81,72,000 | 31.0% | ₹9,06,000 | +12.47% |
-| Linde India | 500 | ₹5,961.00 | ₹6,592.50 | ₹6,592.50 | ₹6,736.50 | -2.14% | ₹32,96,250 | 12.5% | ₹3,15,750 | +10.59% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹86.20 | ₹86.20 | ₹86.86 | -0.76% | ₹86,200 | 0.3% | ₹1,200 | +1.41% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹1,978.00 | ₹1,978.00 | ₹1,950.00 | +1.44% | ₹19,78,000 | 7.5% | ₹3,00,800 | +17.93% |
-| Bank of India | 1,000 | ₹131.33 | ₹160.98 | ₹160.98 | ₹164.86 | -2.35% | ₹1,60,980 | 0.6% | ₹29,650 | +22.58% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,403.00 | ₹1,403.00 | ₹1,396.00 | +0.50% | ₹14,03,000 | 5.3% | -₹36,200 | -2.52% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,590.00 | - | ₹13,640.00 | -0.37% | ₹39,41,100 | 15.0% | ₹6,09,290 | +18.29% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹150.33 | - | ₹151.78 | -0.96% | ₹1,50,330 | 0.6% | ₹2,610 | +1.77% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,172.00 | - | ₹8,100.00 | +0.89% | ₹81,72,000 | 31.0% | ₹9,06,000 | +12.47% |
+| Linde India | 500 | ₹5,961.00 | ₹6,592.50 | - | ₹6,736.50 | -2.14% | ₹32,96,250 | 12.5% | ₹3,15,750 | +10.59% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹86.20 | - | ₹86.86 | -0.76% | ₹86,200 | 0.3% | ₹1,200 | +1.41% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹1,978.00 | - | ₹1,950.00 | +1.44% | ₹19,78,000 | 7.5% | ₹3,00,800 | +17.93% |
+| Bank of India | 1,000 | ₹131.33 | ₹160.98 | - | ₹164.86 | -2.35% | ₹1,60,980 | 0.6% | ₹29,650 | +22.58% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,403.00 | - | ₹1,396.00 | +0.50% | ₹14,03,000 | 5.3% | -₹36,200 | -2.52% |
 
 **Best since buy:** Bank of India (+22.58%)  ·  **Worst since buy:** Jio Platforms (-2.52%)  ·  **Biggest mover today:** Bank of India (-2.35%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 03 Dec 2026, 05:27 PM IST)
+## Performance (as on 03 Dec 2026, 05:36 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -166,8 +168,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Ashok Leyland flags off India’s first 28-seater bullet and blast-protected armoured tactical vehicle](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTlhbHJCZXFQZ1JUQnVEdUg4YmlHM0NjcnozRFFhbk50MURvYzQtdXFmSm5SeFhibTJwRnBvNGpWRUJOZGJKVWZONjJWa1h2N3ZSZFhreU1oYlFweHo5dHBYLW9pbnd3Z2pmTkpiY0l1eHZPN1dJVkxOR2hyX253cVlVTkt5S21xLU9JM3M0QnRKcUtSU2ZBX0Nib0l1dVVkYlRwLW1FS212aWRRVVFYb2pmZjZqdVlkcDdzUTBQYUJWNFZnWU1vblN0a2NQSGdESVVKZ0o3SmI1TjFvNWJGTjRUcnBKR2k2UmluVEwtbGx0TXPSAfoBQVVfeXFMT3dVMjEwVGk0LVhTU1NCRlNILTg4Vm5QUHFRb0RwWVhVYVhkTVg2eVRrQlZxeEFaRGZicGY1cVEyZzlpZ0RXRmJVWm02T1M2OWVRM25vaE1ibFpxbjgtaEZLV1ZwNG9vT2tKTG1pd0xWZTlkUXBLUEpxZ2FkUUdjT1h4NVVUTlJmMmoxdFVMOFhNSG5STFc2VjJuVGxjd3lOY2xaOHdCWjZXZUFwOU1FUlBfV2o4QkdJZ2NnWUNXVlpwVnlyQUtvV3dqY0Q5RTlrS196YkstcC0wNzNZdjN3NVhNS2kzdlBTaHpTRUtQc2dTZWVJQ2laRXpsUQ?oc=5) - _BusinessLine, 01 Dec 2026, 04:00 PM IST_
+- [Ashok Leyland secures order for 124 blast-protected tactical vehicles for counter-insurgency operations](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNREFfbnJPTF9UV3gyaWN2LW1mT0lOLXotTE9LRmU3WWlRNW1vV0Frc0IzVnp4MFl5MFEzdkFEN25GMmFtZ2JCOEJ4MGRIQmxieHJqek9aZUx4aVMwOURzTXBhV0xVaGpxaTVjbGFCNUpjLVpsSEJiS3B0cHhOX3lRbEdZZ0tiMHppdUJweEl0MXdIMkhITWtHWThzQkdoTjEzS2xRSnJXcUZrRWZub2QwaE9qMVNrZFNlOEpHMEhQWG1pc0I0eGVsc2lJU0lRT2p3S1drSFZBZ2JVbHduSlJkLWdRMFRxZnc1UXQ5bm5aVFNwbmJHN2ZEc3B4a0o0aknSAYQCQVVfeXFMTmtfaTk0QUdfMVUxX1V1c3NWV1hfQ19Yay03bGlPMXlUWUZRSi05SlhiQ3pGYjJ2R0llYk5pRkN1YmxvcG1oYUI2eG9BQTJUR1Fvd2Z3dFR5bk41RThOSUhyaHBQMUFScHJCQWdHbk5kMDdUR2xESWVlcl9fT2xOX0VsblZSNHYxdHZUTmktU0E0V0UybVFWMWVZNi14WnVxQkR5TTMzTGYwZjRHcnZYWVVfTmhlNW1TYW80SG9WNGJSM3I1eEJEc2FsWE1VZ3pVVlRmY0Q4UkZ0UnNOaG82UWVwY1A1bFp6VlNaUkdpNUNUZndMQ1ZBR1IwYUs4WnNfblZwWUs?oc=5) - _The Economic Times, 01 Dec 2026, 02:02 PM IST_
+- [Ashok Leyland bags order for 124 blast-protected armoured vehicles](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNalpEdlBsZHkyamMzNWtWanRoSUlGcFlzOTJCbWQ1NEdxNFRIZHdmTFdaVTRydFZOVXVZekh1WXhJRmN5VF9GY2xqVktXRElVSWpvU1YwRDd1LU1jeS1QNC1iRFZMZEVFYmV5TE02OEVEQjNHMkRuU1hGbkVvMzdmWF8wa3l0OE1mVkVGWnNjYTAwb25URzFXU0pLa2xUTjJoRUR3WkRFVXozQnFXQTRfWUhvaTFVeEhQMU1jNXpST3VsUnFGWHlzUTM0elhnMVVl0gHWAUFVX3lxTFAwMnFGalVZbDZGVXFsTzFEeFEteHZGSm4wX1ZfVUp6NUdhU1VxOWZVeTV0UV9NYTUydk1Vd2JLaVBySEZDMXJUbzR0T250OXh1NUpVZEtpdmFWX0VvLXhFaDRHdi1Pc0lsUEw5amwzc09ldWxpV0p3YmgzU2VxNVVwVHR5SlFEUEJrMmJHc0g4SWFqQ1lLeVpadms2Y05nM3BlaHdWZkhVS2lGcmU0bWdHTElTaW43YTRCSjVOVC1naEVqamZXWlh3b183Z21MeUFnX1ZXSkE?oc=5) - _Business Standard, 01 Dec 2026, 01:46 PM IST_
+- [Ashok Leyland rolls out 28-seater armoured vehicle for counter-insurgency operations](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVjItZExHek1JbGEwYjFKWXBJYTh5c0JSNEg0S1Bad1R6RGxPckwzQXk2TGwyaldmYXQ5b3llQzZNWE5JYTRPM0FCOGVrSElnYjBSdFB4Sk1EMFNyM1JtMmkxSkRhSkFnem1rNzNkMmp3emxuTGZHdWV2TzhvLWRlLUJWMzY2MVI4ek50djJlNGxpdXV4eHNIWGF4d3FsTE4wQzFvS05HT1ZWY1Q1MFJtbmhPWGdvSjhPTXdjVmp3ZExzRE1OSHppeGRRdmQ2VlNfaEJWNXRFbDN4Y2oyclAyUNIB5wFBVV95cUxPV0NoX1RJX09jMWFNNTNDbnBXTTRCb25yWXlTZ2JLSlRDdVVKNDNfOFl4RDhJU0kwLUpuNl8wNGY2WHJ2bDR0bVAzMklwNHc1bkJhYzdFWnlmN09rajc4T2xKT2UtdTdmVmU5XzZUS2xyaS1WbnhoWTdhV2d0WjVJYXozRmFvR0Uyd0VHR0c5bDhQa1BXSDFOZDgtMzNCV3d1NjZ6MVRQTGpmbDJ6aXdtbWlnejNLTGUxZ1FBV3paelh2MDdCaEZ4Tm5VSWgyM0JpdVROZGhsbTVtdnNYaG80RXJhMHQ3b1k?oc=5) - _The Hindu, 01 Dec 2026, 11:40 AM IST_
 - [Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur) - _Ashok Leyland (official newsroom), 23 Nov 2026_
-- [Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics) - _Ashok Leyland (official newsroom), 17 Nov 2026_
 
 </details>
 
@@ -310,6 +315,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Cheap deposits a key challenge for banks, says Bank of India CEO Rajneesh Karnatak](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTNua0FBRjlGeWY5SVUxQnRhdkpCXy1TTUVzNUlIR0Q5WS1lVllmMTZTbzVZVE1CVm5YbnhsM2JBVE42amx0eUFMbXJCNWR2SmYyLTJVd2dPX3ExLXFzUE1lQWRSaDVlQWRLT0ZFMUphdk9XaFJ2Y2xoMGlDemU4Rzhya01JQVpWZ0ZyMENrMjFLd3g1bWFYdk8yUTcyWklia21WRUpxUnh2dDFBczFUdnRBWDd2WWUxVkdHb0pJQXBzYURjOERnZjZvdjFLUk50WE9zZTJhanBmZFhKY0M1aFVOcjhLTWdmRHNJREVwMERia2Q4eTA0SW5UZWHSAYICQVVfeXFMTmt0dmR5UzdyOVM2UmxfTUswbGFYWXJ2RzVxSjIwVTRaaFRsX09aUmhxR1IxeXVWM2JpZXJBdTZVQk9fcGRwLXhZYndmNUhCbTV0aFp4alBhZzB2XzVMTVlpeloxeS1vT3N3TmQ2Um1GeVBHVHdSdW4tdHRMVm5HMk5GdW1hOFN6WFh6Y1N3MUI0aEVDbXp6Y05xRVJxTUR0X1Fkb2F3dFNjR2xWZVZQRnVyYmcyNkJZeTVMNUNkSjJUaXJNd0sxYkNGSmRaWVE3XzA5M0tUeW9lM0xTc1dtUk16N2dKRTBFbWYydm40TFJKdmhqbEY1dEtjTm5LWmRPNndB?oc=5) - _The Economic Times, 03 Dec 2026, 01:39 AM IST_
 - [PNB, Bank of India raise MCLR rates from December 1: Which borrowers will pay more? Check details](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcG92X0w0LU1ZSmxDQzhyNS1BeHo1Sm5mbXMwZFY2dFBCSm9kWnkzei1Lb3lGYkdndXNPdjNiZ0xiX3RUdUhENE9DQncwa0R5TmpFdjJTZk9tM1N2WEYta3RrZkV5UHJIb2xhS2V1ZFpZU3ozNkNscnNlZVpVMXhRSVUxUXBWN21CMklxaUZKYk1ENHItQjhxVDlWT1V6OFhFWF9DcFQ5LVdyM1pQeGtFRnZLcGVTRkJ0MGNMbzQ4dkQ0Z1BDNnJZSHo4TmE1ZlJVekpTTndocnExQTRhOW1INWdodjl6eE0xSE92ZmRFX2dGWnhO0gH6AUFVX3lxTFBuWko4UDJmd3JQQ3M0dDNsdFpycXpjRXF2WkphZHVXd01GMTR6VmpIcmthUjNJcENsYjZKdmhDZ2h6dWNjQmp1UW9Ib0gtLVlrNGpCSV8ycGJxTTBZV2VjVHhIVHpiZ090NlZNeEVjVDN1UzhyUEF5VEZrSHNnb0w5WXgyN0pBSktPVHZSdy02SlpuZXdGY2ROdGl0T1RkRlNVSExoaVNROVBaYi12MjBEZy1sVVVPR0RfVno3cXdISFVLS0Q1YjJ3a3VTaWJIa2RacVRhWlFGM2I4Vnc5Q091OEszR0prR3RGOXI2dkJ4dlNfUVRXMmo4UUE?oc=5) - _Livemint, 01 Dec 2026, 06:27 PM IST_
 
 </details>
