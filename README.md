@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 03 Dec 2026, 03:32 PM IST  |  **Market data as of:** 2026-12-03  |  **Start date:** 2026-10-16
+**Last updated:** 03 Dec 2026, 05:27 PM IST  |  **Market data as of:** 2026-12-03  |  **Start date:** 2026-10-16
 
 **Snapshot type:** End-of-day final snapshot
 
@@ -57,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 03 Dec 2026, 03:32 PM IST)
+## Performance (as on 03 Dec 2026, 05:27 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -118,7 +118,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,590.00 | -0.37% | ₹13,455.00 - ₹13,706.00 | 367,108 | 749,632 | 0.49x | 38.99% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,590.00 | -0.37% | ₹13,455.00 - ₹13,706.00 | 355,026 | 749,632 | 0.47x | 38.99% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -135,9 +135,9 @@ _▲ buy · ▼ sell_
 
 - [Maruti Fronx Facelift Spied: Expected Price, Design, New Interior, Features. Here's What Reports Say](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWRpYzZMZWxtX2NtWWlXVTFXd0JySS1IRUNaa2ZjMnFUTUxvMmFqb3FKR2t6aFpxaDNSdGUya1ZLTy1CTzJyQW9IZlh3amFZYmpyRGpqUFdOODlKMUxuSkszUWgxdk9CR1hCV1lfN2F5Ym9NdF9WTzMwM1NNWnhsUHdrT0R1WnhRNVluSlRpdnlFbzdnMVB0MENSS2JWd1NGQ05ldU1ESnhsbjg1VDBsYnByN0pMaUJDWnEzQ1RRbFJOVDh1QlBrc09Pd200Z3hsMGJRTnRzS1E?oc=5) - _NDTV Profit, 03 Dec 2026, 12:19 PM IST_
 - [India's SUV race shifts gears as Maruti Suzuki overtakes Mahindra in November](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTjhVbHZBT3BIeGI0U0tfcFJ0YndfMFNDLUg3bXJ3Rnd0elM1YTNqUnVzQ1RDT09QYWR0X0k0Yi1tT3VjQWZpUTZ3bEc3eWtzNmhKRHZHdUd4SnVjZTZlUDF2THJLMlNyZ21xU011Q0x4MXluOEFpOE02bVNpU0hTN2Rkbk1jOFltWHUySHloZE5ieWJ3Ql9IRHFjbTBKQjQ4ckt0MGwteFN4bDJ0MnItVnB5ckI3SW1LUFE2bzZWSEFkMkpKa3BDN2xHT3ZPS256RzJhVWtmeVVjUnBJaldzd3lWYWQ0Ulo1cFHSAe8BQVVfeXFMUHRiVUVlUjFyX3VOLVNBUmdUQ2luUDhxSGtIcGdGMXIxaUYtZk9ycF9UcW1lV0RwcXNOVDJ0RUlRSTA4R1pIeXZmZWpDTGplbGpMUXVvZnNGMWMwcy1aTnBXN2VHYWd4dGZKNW1rYmgycjJLZldwS0ZoeE1VWVJKZGh5dTNOVGNROUlCRVJBUlFSemFpMzJyLTlGMHBBVWZBNzl2MFg3UHVlRU1KLVRIc0hqaWMwZFlGU1FKSVNxbjlaWndTQnA2Z09PMnNPaHRGc1Q4bFRyT1lyQ2dObjBVVVBZX1VVcXg3SDF3RG1sbUk?oc=5) - _The Economic Times, 02 Dec 2026, 04:19 PM IST_
+- [November Auto Sales: Who Sold The Most Vehicles? Maruti, Tata, M&M, Bajaj Auto To Eicher Motors, Here's The List](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN3FXVXBBUmg4RDNURFlITDk5c1E0Q0hPSEpOVEVWUlhQTEtSVE54V0VxOGkwSmN6dXA1Y2JXeUtldmdNVnB6bFRPRlNDODRaTHlfbjVBMXo2ZmZLYU51VXVkQ25xUk10X0tSdWdWZDlTQTQ0eDkzZDFmbzJMQUdSODB6U3VQQ2h6cWdnS1IydHlaVFpHall5ZTZrMVZuNUp3WU1YcmE1Vkc2S3l3M3VObnN1bWRMQUJjMDNFTlhZRk9mcTBIOXNHZWlxcE1lelBQZ1J4RTl5Wi1DRlg4SnRXbGdlUVHSAewBQVVfeXFMTmJjR2k5bzZvRXJVY2hTUFVrSkpBYVNYZDlMTzFvRERMV3kwbklKWXI3VUVhcy10VndVNWNvZWNUbG9fMGgtSnZBOWI2aS1nUUFpRjJRaW5lVm1kcUhWbUgtNkFZTWVaNGlTRUtVcHh5LUxQRVdYdDZSQkgtYnpYam1lVjBUZ1lpaXZicjdWSFFkc2hpOG90V2lpMVZKdHFrcFJmaGNlN19RaVZ4TGl1bnA3amR2dkpEbW50Yldqbk1zSm1IMEZNaWRsUDdnMDk2ZWhpVjlKcUlzbTV4UjZmZjRsYy1LVGM0bkFkX2M?oc=5) - _NDTV Profit, 02 Dec 2026, 08:47 AM IST_
 - [M&M, Tata Motors, TVS Motor, Maruti Suzuki: November Auto Sales Split As Tractor Demand Weakens. What Do Brokerages Prefer?](https://news.google.com/rss/articles/CBMinwJBVV95cUxPWUVLMmtEX19mQWVoa1JfamtrcDRjbllaRG5GYTRibzJyT3gxQ3BTTmZtYmRiMy01a2twNnB2UkpxZ1FwR09uRDBiOEZab09fdFZjbnpXSjJQaTNnN2FqQkFScHB1Y3ByckJzUFEzNDFaUURfT3paaThvUmptZDZtb21SNnNBSmJnUW50MFNiSlNIaGtYTk5vZEZSRDNWTW5xTnRCQjRxWEdqQTg5NnVTOVlCQ0NOR3JmMTVPeHAxd0gyUHM2VTVhalROWl9PSFR6cXd0a2ltZ3NNRWkwMU1iOWtaaDE2bmctVW53ZGI3SDN3bkhtRVhmU01nbjg5YmoxOENYX05FbWxvY2ZnZW9ZbkN6OTllUXVoQ0tybmMxNNIBpwJBVV95cUxOalVSR0tWYk5CSVp3OU9lNlhDWml3OTY4QVg2T3Y2akVJUENSa0dfUzhDVWd4dWc4UDlBRFNFUnRuMmhmVEpTaUJ0VjRidHBZNWcyUmlEM0ttNmJVekgyaEMtWTlKc3M3YzFjUEo4aEVxSmQ3MmJaSnFBY2dITFdFemtOZm1pbUdjYTBDeEkwRjdueDdWbUdscFd0Z3dHVzA5ZEI1SXp5MFNNaXJQX2J1NE1aUDJmdGI4R2JJM0RrTmVxTGl0anNpQUo1OWwzN0xDeDJsQ2lOUVY3anlvQWZ2NzRJTUN4RzRUTHFKSjNadk9vajB0dHVaUzdVWGtsRjdBMlJkLTZGU2dWZEtadFktMWhHNFhWNXYzc1FDVDdkOWI3azhGTkFB?oc=5) - _NDTV Profit, 02 Dec 2026, 07:30 AM IST_
 - [Maruti races past Mahindra in SUV sales](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmpMeG9VdGFtczRtalo1SFlxekhmZ1BWaVQwYldKLW41WHY4RjFNMlJQN3A4YlhSd1ZYY0k0NDRwNDVvU0lrdHJoVkRzRTlSQktXeld0cC1Ydkd3VDdfcGJGN0YyY0hwb21iYmcwZ2pqbkkwTGRLRm4yUWdicUM1THgwaWRnOW9hUVhtQzA3dnM1c1JFcVHSAZwBQVVfeXFMUEhpS2RTTmZtZEE3VlFfMzEtcXZUNUFBX1JiS3NEZFhKUkRqUkR5OFI1SkhfTC1uZzgwc0ZnZlZTU202QlpOUnNjRmUxZk9pSHZWUm43MG5pOE5IdjA5ZlFnVXNES2FjZkdWUm83MjJvMDlkeUdxT3NnWDlGUTc4aV9fVl9sdjlNVi1sQmctRVJScFhSejA0WmVSa2hX?oc=5) - _The Financial Express, 01 Dec 2026, 11:27 PM IST_
-- [Maruti pips Mahindra in SUV sales for the first time in FY27; M&M leads overall from Jan to Nov](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV3NPLUhseUo3Q3hJbDd4eDk3Xy1iQ2lYQTR0d3JmWlBYWjI1cUVQOUhQSU43TG1neWJ3Ml9BSkxfaE5MNk9xVXVwOWR1ZEJLamQwX1laaTd1TWdZX2w3YndPM0swbjZySEZNblFpbHdBcmJ0cTFWczFnTWZZUE9nU1MzZVl2OHdnSkV4U1VNbDdTZklzWHRwVDZvUzFuMXBJS29TQ2gwbUNLOEFjY0dZUjhPVEhtbkdzbmNKN21fWnVoMjEwMVJQZF9iX0x5d3ptOGRBajFQNXA2dFZMaE9QaW9NQmtQekhVcVlUVkVqZlpJUdIB-AFBVV95cUxPNDJaZ1lFQks2WV95S1hKRTNLVnY3dHBfYTlKMzFhSFR0VmtlaGhRWm1IXzBCVVZKcDFsdlE4NXg1dURRR0RWS1A0TzJEbmlpaVdGY01WTFhVeGtrWWNVVl83Q1hRUGs5cVVpVl9TNFQyNk9nUmtMYmF3ZXNlYS1ienFsN1AwYkFIeGxUaHRGVnBwVGxwWDdCUUNDRzZIdDh1RDFqRnMyMHJiQkpzU3p0WWlSNHpiVFd0QzdKSDhpcGRIVHE3Zk1CMmpxeEV4dDh4WUpNb3A3aHVRVEwxVHB5Qk15b3RjSWUxVTN5RUNSWXpGUFpwV3ZXcA?oc=5) - _BusinessLine, 01 Dec 2026, 08:25 PM IST_
 
 </details>
 
@@ -151,7 +151,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹150.33 | -0.96% | ₹149.05 - ₹152.82 | 17,354,471 | 28,847,023 | 0.6x | 49.41% | ₹138.58 - ₹211.92 |
+| ₹150.33 | -0.96% | ₹149.05 - ₹152.82 | 17,201,068 | 28,847,023 | 0.6x | 49.41% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -166,9 +166,6 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Ashok Leyland flags off India’s first 28-seater bullet and blast-protected armoured tactical vehicle](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTlhbHJCZXFQZ1JUQnVEdUg4YmlHM0NjcnozRFFhbk50MURvYzQtdXFmSm5SeFhibTJwRnBvNGpWRUJOZGJKVWZONjJWa1h2N3ZSZFhreU1oYlFweHo5dHBYLW9pbnd3Z2pmTkpiY0l1eHZPN1dJVkxOR2hyX253cVlVTkt5S21xLU9JM3M0QnRKcUtSU2ZBX0Nib0l1dVVkYlRwLW1FS212aWRRVVFYb2pmZjZqdVlkcDdzUTBQYUJWNFZnWU1vblN0a2NQSGdESVVKZ0o3SmI1TjFvNWJGTjRUcnBKR2k2UmluVEwtbGx0TXPSAfoBQVVfeXFMT3dVMjEwVGk0LVhTU1NCRlNILTg4Vm5QUHFRb0RwWVhVYVhkTVg2eVRrQlZxeEFaRGZicGY1cVEyZzlpZ0RXRmJVWm02T1M2OWVRM25vaE1ibFpxbjgtaEZLV1ZwNG9vT2tKTG1pd0xWZTlkUXBLUEpxZ2FkUUdjT1h4NVVUTlJmMmoxdFVMOFhNSG5STFc2VjJuVGxjd3lOY2xaOHdCWjZXZUFwOU1FUlBfV2o4QkdJZ2NnWUNXVlpwVnlyQUtvV3dqY0Q5RTlrS196YkstcC0wNzNZdjN3NVhNS2kzdlBTaHpTRUtQc2dTZWVJQ2laRXpsUQ?oc=5) - _BusinessLine, 01 Dec 2026, 04:00 PM IST_
-- [Ashok Leyland bags order for 124 blast-protected armoured vehicles](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNalpEdlBsZHkyamMzNWtWanRoSUlGcFlzOTJCbWQ1NEdxNFRIZHdmTFdaVTRydFZOVXVZekh1WXhJRmN5VF9GY2xqVktXRElVSWpvU1YwRDd1LU1jeS1QNC1iRFZMZEVFYmV5TE02OEVEQjNHMkRuU1hGbkVvMzdmWF8wa3l0OE1mVkVGWnNjYTAwb25URzFXU0pLa2xUTjJoRUR3WkRFVXozQnFXQTRfWUhvaTFVeEhQMU1jNXpST3VsUnFGWHlzUTM0elhnMVVl0gHWAUFVX3lxTFAwMnFGalVZbDZGVXFsTzFEeFEteHZGSm4wX1ZfVUp6NUdhU1VxOWZVeTV0UV9NYTUydk1Vd2JLaVBySEZDMXJUbzR0T250OXh1NUpVZEtpdmFWX0VvLXhFaDRHdi1Pc0lsUEw5amwzc09ldWxpV0p3YmgzU2VxNVVwVHR5SlFEUEJrMmJHc0g4SWFqQ1lLeVpadms2Y05nM3BlaHdWZkhVS2lGcmU0bWdHTElTaW43YTRCSjVOVC1naEVqamZXWlh3b183Z21MeUFnX1ZXSkE?oc=5) - _Business Standard, 01 Dec 2026, 01:46 PM IST_
-- [Ashok Leyland rolls out 28-seater armoured vehicle for counter-insurgency operations](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVjItZExHek1JbGEwYjFKWXBJYTh5c0JSNEg0S1Bad1R6RGxPckwzQXk2TGwyaldmYXQ5b3llQzZNWE5JYTRPM0FCOGVrSElnYjBSdFB4Sk1EMFNyM1JtMmkxSkRhSkFnem1rNzNkMmp3emxuTGZHdWV2TzhvLWRlLUJWMzY2MVI4ek50djJlNGxpdXV4eHNIWGF4d3FsTE4wQzFvS05HT1ZWY1Q1MFJtbmhPWGdvSjhPTXdjVmp3ZExzRE1OSHppeGRRdmQ2VlNfaEJWNXRFbDN4Y2oyclAyUNIB5wFBVV95cUxPV0NoX1RJX09jMWFNNTNDbnBXTTRCb25yWXlTZ2JLSlRDdVVKNDNfOFl4RDhJU0kwLUpuNl8wNGY2WHJ2bDR0bVAzMklwNHc1bkJhYzdFWnlmN09rajc4T2xKT2UtdTdmVmU5XzZUS2xyaS1WbnhoWTdhV2d0WjVJYXozRmFvR0Uyd0VHR0c5bDhQa1BXSDFOZDgtMzNCV3d1NjZ6MVRQTGpmbDJ6aXdtbWlnejNLTGUxZ1FBV3paelh2MDdCaEZ4Tm5VSWgyM0JpdVROZGhsbTVtdnNYaG80RXJhMHQ3b1k?oc=5) - _The Hindu, 01 Dec 2026, 11:40 AM IST_
 - [Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur) - _Ashok Leyland (official newsroom), 23 Nov 2026_
 - [Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics) - _Ashok Leyland (official newsroom), 17 Nov 2026_
 
@@ -184,7 +181,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,172.00 | +0.89% | ₹8,051.00 - ₹8,172.00 | 432,289 | 728,603 | 0.59x | 28.80% | ₹6,586.00 - ₹8,336.00 |
+| ₹8,172.00 | +0.89% | ₹8,051.00 - ₹8,172.00 | 421,147 | 728,603 | 0.58x | 28.80% | ₹6,586.00 - ₹8,336.00 |
 
 **Research reports**
 
@@ -213,7 +210,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,592.50 | -2.14% | ₹6,555.00 - ₹6,769.50 | 30,417 | 58,662 | 0.52x | 53.47% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,592.50 | -2.14% | ₹6,555.00 - ₹6,769.50 | 30,412 | 58,662 | 0.52x | 53.47% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -241,7 +238,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹86.20 | -0.76% | ₹84.90 - ₹86.95 | 7,944 | 12,296 | 0.65x | 32.24% | ₹76.41 - ₹122.12 |
+| ₹86.20 | -0.76% | ₹84.90 - ₹86.95 | 7,943 | 12,296 | 0.65x | 32.24% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -269,7 +266,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,978.00 | +1.44% | ₹1,938.80 - ₹1,984.00 | 1,221,193 | 2,225,220 | 0.55x | 39.94% | ₹601.35 - ₹2,002.80 |
+| ₹1,978.00 | +1.44% | ₹1,938.80 - ₹1,984.00 | 1,209,715 | 2,225,220 | 0.54x | 39.94% | ₹601.35 - ₹2,002.80 |
 
 **Research reports**
 
@@ -299,7 +296,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹160.98 | -2.35% | ₹159.73 - ₹165.00 | 10,004,686 | 12,620,684 | 0.79x | 33.43% | ₹126.32 - ₹177.20 |
+| ₹160.98 | -2.35% | ₹159.73 - ₹165.00 | 9,945,600 | 12,620,684 | 0.79x | 33.43% | ₹126.32 - ₹177.20 |
 
 **Research reports**
 
@@ -314,8 +311,6 @@ _Research report coming soon._
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
 - [PNB, Bank of India raise MCLR rates from December 1: Which borrowers will pay more? Check details](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcG92X0w0LU1ZSmxDQzhyNS1BeHo1Sm5mbXMwZFY2dFBCSm9kWnkzei1Lb3lGYkdndXNPdjNiZ0xiX3RUdUhENE9DQncwa0R5TmpFdjJTZk9tM1N2WEYta3RrZkV5UHJIb2xhS2V1ZFpZU3ozNkNscnNlZVpVMXhRSVUxUXBWN21CMklxaUZKYk1ENHItQjhxVDlWT1V6OFhFWF9DcFQ5LVdyM1pQeGtFRnZLcGVTRkJ0MGNMbzQ4dkQ0Z1BDNnJZSHo4TmE1ZlJVekpTTndocnExQTRhOW1INWdodjl6eE0xSE92ZmRFX2dGWnhO0gH6AUFVX3lxTFBuWko4UDJmd3JQQ3M0dDNsdFpycXpjRXF2WkphZHVXd01GMTR6VmpIcmthUjNJcENsYjZKdmhDZ2h6dWNjQmp1UW9Ib0gtLVlrNGpCSV8ycGJxTTBZV2VjVHhIVHpiZ090NlZNeEVjVDN1UzhyUEF5VEZrSHNnb0w5WXgyN0pBSktPVHZSdy02SlpuZXdGY2ROdGl0T1RkRlNVSExoaVNROVBaYi12MjBEZy1sVVVPR0RfVno3cXdISFVLS0Q1YjJ3a3VTaWJIa2RacVRhWlFGM2I4Vnc5Q091OEszR0prR3RGOXI2dkJ4dlNfUVRXMmo4UUE?oc=5) - _Livemint, 01 Dec 2026, 06:27 PM IST_
-- [$2.2 billion FCNR(B) mop up: Funds deployed towards domestic biz growth after Sept 30, says Bank of India Chief Karnatak](https://news.google.com/rss/articles/CBMimAJBVV95cUxNcC13LUhPYzV0a1JwOWUzdDFZNEJlTFgzRi0zTUpKOHkweFFvc0NkRnhPaDU3LVp1dHVtYU5RZVBlNFhGbWd0aUZmTTRTeS1MVUxGbk1md1FvZWY1SkVKRjZ3ZVVmYVdHTjljclNiWmlqWXFKVHlBeFB2Z2hIM3lLVkZSZHFsT0JaY0pMVUQ3T0hlLUxSelg0VGMtTkpJd3RqcGZpTVdPbFJlclZBTHBlM1JvRUNGN3d2ak02TEpvcGthRE5tYzNpbnJDSWV5YnhGR3lKX0ljLXlJdG1Ua2t1ckUyZjFjNkdZazcwM0NoNjc0Y1MxOEQ1RmRKQjlpb0JiRDZ3azFBemRzS3FjUGwxa3lqVFJlSmZG0gGfAkFVX3lxTE5yZFV2RXlIQ09CYk1rN3AtaXpqMFdOeDVwbFlRVldXcVdvQXZqdWo0RnVpeUVidTVMMjBadkNwbzVLM0ZqV0FkTE9CTDZON3l3aFpQMEVydllsZGRNOHJ1Ukw3aUFZU3BIdEQ4R3VqUjA1OGNKRGFkb3AzZWg2eThnTVlBc2lXSkFZTV9sblNfR3lHR3pHdVQ1VjNfaElQdE1IT21Ecl9DV1FQcWRibDZyWFBBZ1dIZVpXRjlqU3oxdXZOX0lZelo4cmdfVUNOdWN4ckdVUTFNTlNEcHYyLUxRRDlJbkU1Q3QzeXhlekViRzFKcGMtTzhkTXlZdFpTZnJjUlh5NE9TdjQwUkdDRUFoakFSWThPVjA5cHdaTnAw?oc=5) - _BusinessLine, 01 Dec 2026, 12:34 PM IST_
-- [Bank of India targets ₹31 lakh crore business by 2031; eyes larger RAM, cards franchise](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOG5oTWVxVVNIUnpGS1JvTTdxUGFmdU15NEpkNDl6VFplS2gxRHVNTHhJaDZTWWRKdEVaNno5dzZpVXVPTEtZZXJkRFcyaTVKdHdzLUxxZDMyRldNcHM1bjNKUnc0SHRPVVR0M0FXakRtUFQ3akt4OHJQcEpYT3N5Tm44RjZEVUxTa01qYUxWcjI5ZlRjM2lVb2FOa01LN1RreDY0WVlFS0s3Q2NvSDN0enBnVUxseE5MaWd4VmZhdWRoY0lwR2JXUjMtRTFGclFZWWlCSHpvcURUU1A4Yk9hOFdOTHNvVDZPSEU0MGRhdi3SAfcBQVVfeXFMTXFvTm9rQ2lSOTBDcC1UaGJQVG96TG1YcFZQeXRCOGRsdHliY3lkc2JLNkk5bkFiVXRLWjF3RW9CMDk4SXE2cWZVVGxkWUJMWlZXc2RQUWF2REc4elE4bTQ1eVNvc3dIa3hydFZ6UUNjdDlOdHlLZ1B0aFZkTUFaVmVlNUxWTGlnTll3bGttd2NQclVyaFVidE8ybzI1T3Q0akJ3UEd3dFQ5bEY5ZldfMGVoSjRZYTJ5Q2xYM3BwbzcxQms0OXE2MXZyZWk0blhKdEtDaFRYdDhBZEhqcDdXaWxyX0lmcm5rY0Z1NHZ5bGhsUXZfRnNhQQ?oc=5) - _BusinessLine, 30 Nov 2026, 03:50 PM IST_
 
 </details>
 
@@ -329,7 +324,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,403.00 | +0.50% | ₹1,400.20 - ₹1,424.00 | 5,429,642 | 5,489,041 | 0.99x | 15.87% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,403.00 | +0.50% | ₹1,400.20 - ₹1,424.00 | 5,429,630 | 5,489,041 | 0.99x | 15.87% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
@@ -347,7 +342,7 @@ _Research report coming soon._
 - [Jio Platforms-Accenture joint venture could unlock $12-18 billion valuation: Motilal Oswal](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmMyZm03eEZ5WU1uNlNxbU53ZFJhRG9lSTZlT0hvTUFia1d1cWx5SU9BSmYyQ20xUFdvQ2tqYWJta1VScjB0bTJJcDBWRXZLT3JMQTljeDk5emZWTnhaT0pfXzdWdzNobVl2azlISE5rV0FmZXpsVk05S0NXVjZDSWx0U25SZGlXMFdyV3lzQUNfY1VYLVktTDVjcFR0MmhZNGNzaXNvOGVhQTVqNnF6dWFvckttWV9OZDAwMEpGcDRNaTBDWmJGNERVcWhzVmt2dkNneXV2a0RTbnFB0gHiAUFVX3lxTE45bzh1UmNTNDZoYWFPZlN2RUU3RnRoaVFtcmE3TWRrODdIV1pGVjRacmtBemk5c0xwZ0NsWDZwY0hvT0RWOGVzMnh3OE5vQlpfaU5KeUZEVm9PcmZmWUh4azJuM3BNWllkQ3FfWVZDNUJsa2EtcXlFenNFMkhMczdGdkNqc0ZsZV85Z3gxd3ZpbEJQNEZfdnNEd2NJNGNqZmpjTFptZVVxYXdkSzF5R1FuRTZRMTNoT2pYTTVPMWZJZUI2WDVjTVBWMTRsS1BvTjF6a3JLQzQ3MFVCa0c4ZzU1T0E?oc=5) - _Moneycontrol.com, 03 Dec 2026, 11:12 AM IST_
 - [Buy Jio Platforms; target of Rs 1515: Motilal Oswal](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVElnbVYwS3ZHZ3BMWGhPQndoMkVGNERob2h3NjhwNks4cU5tN1dIczluZ3lyRkMzanhQejZobFdHNkRsRmlwdndGVHJvdDA1a21lVVBSSVRSOFR5YlFxeVB2Q1d3MXdId0RsWVItM3kzQ0EtaDlHTlFOZkZwLWt6VzJwVHF4Vzk3NnQtTUFQN011bzlfZWZfc2t0cUZDNWJEeFdVVDhsMFJYUEFwejFJaXZfalVNZ9IBuwFBVV95cUxNcHNDRkpmTERRd2RscWZ4M3pqLUMtcVRFRC00NEtWSHZjS0tRMXhDcjU4SHlNMm5WcHYydUlJb2VETlAwNUR5RFRkUXBXMlU2Y01WLUJOdG1yU2xPSDJpTjdqUnU4bEpSbTVGaldGdlpBQ2hiU0hneUFjTURwcGRlRGZPVHFOeVpERUxnd0ExUlI5QUlDNUdIX3ZYRW5XWHBIRjFDUVN4M0NwYmM5SUMtWk1haW9UamtWbDFV?oc=5) - _Moneycontrol.com, 03 Dec 2026, 10:43 AM IST_
 - [Jio Platforms shares gain 2% on Accenture JV; MOFSL decodes deal impact](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM0Z1Nm9xTG9kQTdpUDh6NEFYcml5MzJ3ZldXdFlJOEpPZzU4eUVBdWk4cm4zem9KT3phc0xJeUtMdzhmaDhDdDBlMkZ0Z0YyRmJCbm50eE51UTNJZlEzOGt6VWl5cDA5d1NWaVlBUWxYSzl1VEFyZy1xS0xYVFpyUVFyY3RJckxDamU0cXRpcHdqOW5RXzNYZXhPWlJCSHlnUUx2VXFFTktmNEkteHVGS3h6T20xSEVGYjFKbWJMTEVITFRNajhrc1ExUGpTd2R1SVHSAdcBQVVfeXFMTTV5S0xoNk40M1BkdVJwUjh4ZW5KQUlYdmZOMjJNc3F2SnczQ2NjNUhTNzBkZnNxYzl6bEt3aVBhZUFnWnJHS2drTHE3Wi1MSGNUQV9JZDNBOWpSWmhxVUVIMW43TUNpWm5McHJ0TzFNVUt2UXdMVVRiMThfS0R6Q2VGemt3bDBJcmtoUmdwY2Y3YS1UdkJsX2JkcjFUbkEwMDgyNktaWHJ2bGR3Zy1NbVlBc2c3Rk53LTIxTEplOE9XekNaZ3NGRlhiaW9NREpJMGQyT3lwbDQ?oc=5) - _Business Standard, 03 Dec 2026, 09:33 AM IST_
-- [Jio Platforms: Motilal Oswal Remains Bullish On Accenture JV Opportunity; Check Target Price](https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVpxQ3plYVl4QTRyeTdUM2FtLVFGdC1RUFh0OWF6UkFRMWlYa1dSUjNqZXktbExQdHNsNFZiRU9tSktUUnhQT2I2S3R6T2lGN0ZjRndzVjcxNEN2aDM5VkRoOVk0WUdoZlJYUjhfcDhBdVVDZWwtMnBSWDBvQ0ZkY3dEazY1Z3VMcHpOa0M4RUdQVVZ1NU5yZzFyZTFPakZCSWRzd2pXNXlzNm9XMlp1THZ5S2g4LVludFU1Slo1LTJmU29ZMGR4X1hsS0RPQmc?oc=5) - _NDTV Profit, 03 Dec 2026, 08:58 AM IST_
+- [Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html) - _Mint, 03 Dec 2026, 08:44 AM IST_
 
 </details>
 
