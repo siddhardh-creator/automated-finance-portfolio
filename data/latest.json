@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "04 Dec 2026, 12:32 PM IST",
+  "generated_at_ist": "04 Dec 2026, 01:32 PM IST",
   "as_of": "2026-12-04",
   "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
@@ -7,23 +7,23 @@
     "capital": 24598730.0,
     "initial_capital": 10000000,
     "invested": 17058760.0,
-    "holdings_value": 19028560.05,
+    "holdings_value": 19041279.98,
     "cash": 7142481.89,
-    "value": 26171041.93,
-    "pnl_inr": 1572311.93,
-    "pnl_pct": 6.39,
-    "unrealised_pnl_inr": 1969800.05,
+    "value": 26183761.85,
+    "pnl_inr": 1585031.85,
+    "pnl_pct": 6.44,
+    "unrealised_pnl_inr": 1982519.97,
     "realised_pnl_inr": -398488.11,
     "dividends_received_inr": 1000.0,
-    "day_pnl_inr": -131959.95,
-    "day_pnl_pct": -0.5,
+    "day_pnl_inr": -119240.03,
+    "day_pnl_pct": -0.45,
     "open_positions": 8
   },
   "benchmark": {
     "name": "Nifty 50",
-    "close": 25689.5,
-    "return_pct": 11.63,
-    "day_change_pct": 0.16
+    "close": 25695.65,
+    "return_pct": 11.66,
+    "day_change_pct": 0.18
   },
   "stocks": [
     {
@@ -36,31 +36,37 @@
       "first_buy": "2026-10-16",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 13540.0,
+        "close": 13511.0,
         "prev_close": 13590.0,
-        "day_change_pct": -0.37,
+        "day_change_pct": -0.58,
         "open": 13579.0,
         "high": 13624.0,
         "low": 13400.0,
         "intraday_range_pct": 1.65,
-        "volume": 182784,
+        "volume": 224690,
         "avg_volume_20d": 749190,
-        "volume_vs_avg": 0.24,
-        "volatility_20d_annualised_pct": 39.14,
+        "volume_vs_avg": 0.3,
+        "volatility_20d_annualised_pct": 39.22,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
         "shares": 290,
         "base_price": 11489.0,
-        "market_value": 3926600.0,
-        "pnl_inr": 594790.0,
-        "pnl_pct": 17.85
+        "market_value": 3918190.0,
+        "pnl_inr": 586380.0,
+        "pnl_pct": 17.6
       },
       "news": [
         {
           "title": "Maruti Suzuki launches nationwide winter vehicle care campaign, offers free health checks till Jan 4",
           "source": "The Economic Times",
           "published": "03 Dec 2026, 06:18 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPc2N4cmZBUWpiZ0pBa0FUYWo0VnVVT0llUHAycTRaQkJaUDJ5UzU0NHp1YklOWHlDLWxlbkl4YUNrNnZHSFVJYXdwbllvUHdYV3dmWHlYTHBnTjExbGlvVmFnYTVWdjUwYXdmM25KVjRaUHREQTNWdmstOEl4TUpKS0MyQ3ZtV0ZrbVF5dzJpT3N0NTl3V1RBVDRpdlZEN0N5SVV2aFZ4dVdEMUVOZlFMRnN3NV9YMXRVT2g4N1FCS1hreXUzM2FJWFJLSEo2YnNGbFlSNzJQZUdkWDl3TUVUdzlfX2R1dFJJV1BwQVFzVUVxY2ZNcHoxaDF4MlEwX04yMTJUemlZRFFnQndPaUU5dWFqMNIBjAJBVV95cUxQM3JnQnFLekFEUVdjREJHUEJhbkFNcmQwSXpKQUZvODFJc0RVXzQ1RFZTSFBoSy00a0ktcElPaGhJN21wM3FZekVpMkdaWGZLdm82ZGVqNWpQM0tlRlNycXBIMmRCN1djcnFpb2tXeUFNOU1JT0ppVHpDUm13bnphX0hVNWdIZzlMM0s3MUV6czl3bFhPbVBPNy1nUkRoSVJXMkZCOElzb2FaUVJ6SlctQTlqblFRbmRkTjh2MFNVdFVjTFpYbWJTQW9vcWoyVjk3S2QtTjdGVlduTTJJZEhPbDdCck02b0NRel82WHMwcG9DX2tfQWhZRHlZM1ZoNFZ0U1F0c21lTUZLQmlN?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTmlwZHF0UG9GcUQ0My1QMEViVmJGRnA3NjdGREgwTURjN2JNZFdKcGkyd3ZQdXY3QlFHUGo1aXFpOGpDaUpWRVJQd3ljaXZFVHpmR3JvRGIzSHBKQnRBNDV6YXVqVGFDN2JmaGNZaWxkVnNxS3lSdFh5TkJhaFJ2a3BHYlFEdFZSajlXR2ZFbGV3U3NRSU02Z2RrLWZSTnpyZHlKb0x5b2pZZ1NfSE1mN0dfWVB0TU9BZGwwYUY3bEpPUEUwM3RfQlRaS0RSWVQ1U0VfZTFWVDVUOUVuekh0Q05GbmRiQWNXOHI1aDNtMnJScm9JLURwY2xfcGhfNVVwRVFJMXgxMNIBjAJBVV95cUxQM3JnQnFLekFEUVdjREJHUEJhbkFNcmQwSXpKQUZvODFJc0RVXzQ1RFZTSFBoSy00a0ktcElPaGhJN21wM3FZekVpMkdaWGZLdm82ZGVqNWpQM0tlRlNycXBIMmRCN1djcnFpb2tXeUFNOU1JT0ppVHpDUm13bnphX0hVNWdIZzlMM0s3MUV6czl3bFhPbVBPNy1nUkRoSVJXMkZCOElzb2FaUVJ6SlctQTlqblFRbmRkTjh2MFNVdFVjTFpYbWJTQW9vcWoyVjk3S2QtTjdGVlduTTJJZEhPbDdCck02b0NRel82WHMwcG9DX2tfQWhZRHlZM1ZoNFZ0U1F0c21lTUZLQmlN?oc=5"
+        },
+        {
+          "title": "Maruti Fronx Facelift Spied: Expected Price, Design, New Interior, Features. Here's What Reports Say",
+          "source": "NDTV Profit",
+          "published": "03 Dec 2026, 12:19 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWRpYzZMZWxtX2NtWWlXVTFXd0JySS1IRUNaa2ZjMnFUTUxvMmFqb3FKR2t6aFpxaDNSdGUya1ZLTy1CTzJyQW9IZlh3amFZYmpyRGpqUFdOODlKMUxuSkszUWgxdk9CR1hCV1lfN2F5Ym9NdF9WTzMwM1NNWnhsUHdrT0R1WnhRNVluSlRpdnlFbzdnMVB0MENSS2JWd1NGQ05ldU1ESnhsbjg1VDBsYnByN0pMaUJDWnEzQ1RRbFJOVDh1QlBrc09Pd200Z3hsMGJRTnRzS1E?oc=5"
         },
         {
           "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
@@ -75,14 +81,14 @@
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeEVxR3E2UGxQRm1LdzU0STA2R1ZkeXoxd0trVm1Ud2JTZFVwczBNYlF0bHVLSkJyaTZFWXRCbDNPbG9PWng0dEFzU0pBWEZhZUZsczA5WUZkZGRoVXltblVCd2RCTTNNS0VWRDkwLUlhS0Vkb1BVZURBVnUxNlZvV0N3b0s3YWVLSFpqSVlOM3ZwbU52NWhEeklPUVNwcnlYbkdfOVhKVnloMWJwdk9ZUUJwOEdmYVdDVV9Pd2wxQTZJNzA1NUxCa0tSSkNzWFFmUWdDdWhyWmxFYU8zMnF6VkdiaG9PSnVqbFFv0gHwAUFVX3lxTFAxUldVUzYtaFZHbHF0LW5IVVQxMlExSmFOSUJObTVxenNsbjhPZzhybFNfNFpJSHpHeDl6Zk1YMmdXdS1QdGRxVDlDVnQ0bWZsWmFUMlNfaXloa0tTanY4OHcyN0NlVWY2M0lrdldiRURYY3BUaVV3cGptWVpIUzAtbjdxbm0xRnRpbnJsSjBMazVZdUN0NnBBeWZlR2xORXZqNDg5Q3pEdTh6T1psZ1pkN3d5WHF1Y3FIMjUtVUlid2xRWE9SVFlkdW5NN1V0WFhfcFZicDVpRjdFTm8xZy1mZ2pYdmtLQXdtVzdKVFgtRw?oc=5"
         },
         {
-          "title": "Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales",
-          "source": "Business Standard",
-          "published": "01 Dec 2026, 01:11 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmExY2F5c2ZCU0xQbXBhT0tWaVpNQWhSUGg5bXNRbm5WdkpSU0d5bWpmMkJDVnVUcHljRnd0aG14andVTGI5OXZpZ1J4N21oTG9MRDZ0SEpSam9BdFpfOFk5YmVuQjN6czhFWldZZldCcG5IT0Q4ZHJ4WmNfY185Y2JGSTR0d1l1a1dfSV91RFBZZzkyek1pdDhXeXdDeGcwRW92ZkNnaHdlaE1PV0w1MjV1eGh0VWdfVjhRMFNiNVN0VlA3dWhLUktlTnBVVFlkcXlFcFlR0gHbAUFVX3lxTE0xdFhVODdtN045cnVlSkRSUXRLYkhaOS1oSTZ5YU40U2ptOXJzRlF2NU9SN0dlajFoMjMzc3psWU80N1RPOWNBY3VsWnl2SlpxemdZMDBZNVlGTjdDbnJSeEtySEthNGd5bmM2ZUs5UXdQTHdsN1U0UVAtVUcwb0xHRGJsa0FBSThtMTZSX1F1YTF3ZUZ5eE1na3B4cnRvUUV1NHoxWjlzSXhxb3NldzdISWFCQVc5b0phckp2NzZTWkh0cWtFQWRRYWZCZGdJNnJoeHVxQ0d0dk8zRQ?oc=5"
+          "title": "November Auto Sales: Who Sold The Most Vehicles? Maruti, Tata, M&M, Bajaj Auto To Eicher Motors, Here's The List",
+          "source": "NDTV Profit",
+          "published": "02 Dec 2026, 08:47 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN3FXVXBBUmg4RDNURFlITDk5c1E0Q0hPSEpOVEVWUlhQTEtSVE54V0VxOGkwSmN6dXA1Y2JXeUtldmdNVnB6bFRPRlNDODRaTHlfbjVBMXo2ZmZLYU51VXVkQ25xUk10X0tSdWdWZDlTQTQ0eDkzZDFmbzJMQUdSODB6U3VQQ2h6cWdnS1IydHlaVFpHall5ZTZrMVZuNUp3WU1YcmE1Vkc2S3l3M3VObnN1bWRMQUJjMDNFTlhZRk9mcTBIOXNHZWlxcE1lelBQZ1J4RTl5Wi1DRlg4SnRXbGdlUVHSAewBQVVfeXFMTmJjR2k5bzZvRXJVY2hTUFVrSkpBYVNYZDlMTzFvRERMV3kwbklKWXI3VUVhcy10VndVNWNvZWNUbG9fMGgtSnZBOWI2aS1nUUFpRjJRaW5lVm1kcUhWbUgtNkFZTWVaNGlTRUtVcHh5LUxQRVdYdDZSQkgtYnpYam1lVjBUZ1lpaXZicjdWSFFkc2hpOG90V2lpMVZKdHFrcFJmaGNlN19RaVZ4TGl1bnA3amR2dkpEbW50Yldqbk1zSm1IMEZNaWRsUDdnMDk2ZWhpVjlKcUlzbTV4UjZmZjRsYy1LVGM0bkFkX2M?oc=5"
         }
       ],
       "announcements": [],
-      "weight_pct": 15.0
+      "weight_pct": 14.96
     },
     {
       "key": "ashok",
@@ -94,37 +100,55 @@
       "first_buy": "2026-10-19",
       "dividends_received_inr": 1000.0,
       "metrics": {
-        "close": 147.17,
+        "close": 147.37,
         "prev_close": 150.33,
-        "day_change_pct": -2.1,
+        "day_change_pct": -1.97,
         "open": 150.5,
         "high": 150.7,
         "low": 146.2,
         "intraday_range_pct": 2.99,
-        "volume": 12734393,
+        "volume": 14502421,
         "avg_volume_20d": 28557736,
-        "volume_vs_avg": 0.45,
-        "volatility_20d_annualised_pct": 49.82,
+        "volume_vs_avg": 0.51,
+        "volatility_20d_annualised_pct": 49.76,
         "high_52w": 211.92,
         "low_52w": 138.58,
         "shares": 1000,
         "base_price": 147.72,
-        "market_value": 147170.0,
-        "pnl_inr": -550.0,
-        "pnl_pct": -0.37
+        "market_value": 147370.0,
+        "pnl_inr": -350.01,
+        "pnl_pct": -0.24
       },
       "news": [
+        {
+          "title": "Egypt inaugurates Ashok Leyland diesel engine assembly line",
+          "source": "Egyptian Gazette",
+          "published": "03 Dec 2026, 06:45 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnZSWjJHRUtUNmlLWkxpOU13MGlFcDhGX2RiZUpHWEZiNDU5MVFZY3NhZVVLaGpuTWIteHNvMXdQNFZCSzdCdU9PRG55SENfSFBkZ25CWHB0am5tSjVNNHU1Zl9PejZDRkNqNEF2RU9nOXdrcGMwcVltRW5rMDQ1MjJ4UF9SaWQ4cDJBZ2c5bkp6VmNHTTN1Sk1pRQ?oc=5"
+        },
+        {
+          "title": "Ashok Leyland flags off India’s first 28-seater bullet and blast-protected armoured tactical vehicle",
+          "source": "BusinessLine",
+          "published": "01 Dec 2026, 04:00 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTlhbHJCZXFQZ1JUQnVEdUg4YmlHM0NjcnozRFFhbk50MURvYzQtdXFmSm5SeFhibTJwRnBvNGpWRUJOZGJKVWZONjJWa1h2N3ZSZFhreU1oYlFweHo5dHBYLW9pbnd3Z2pmTkpiY0l1eHZPN1dJVkxOR2hyX253cVlVTkt5S21xLU9JM3M0QnRKcUtSU2ZBX0Nib0l1dVVkYlRwLW1FS212aWRRVVFYb2pmZjZqdVlkcDdzUTBQYUJWNFZnWU1vblN0a2NQSGdESVVKZ0o3SmI1TjFvNWJGTjRUcnBKR2k2UmluVEwtbGx0TXPSAfoBQVVfeXFMT3dVMjEwVGk0LVhTU1NCRlNILTg4Vm5QUHFRb0RwWVhVYVhkTVg2eVRrQlZxeEFaRGZicGY1cVEyZzlpZ0RXRmJVWm02T1M2OWVRM25vaE1ibFpxbjgtaEZLV1ZwNG9vT2tKTG1pd0xWZTlkUXBLUEpxZ2FkUUdjT1h4NVVUTlJmMmoxdFVMOFhNSG5STFc2VjJuVGxjd3lOY2xaOHdCWjZXZUFwOU1FUlBfV2o4QkdJZ2NnWUNXVlpwVnlyQUtvV3dqY0Q5RTlrS196YkstcC0wNzNZdjN3NVhNS2kzdlBTaHpTRUtQc2dTZWVJQ2laRXpsUQ?oc=5"
+        },
+        {
+          "title": "Ashok Leyland secures order for 124 blast-protected tactical vehicles for counter-insurgency operations",
+          "source": "The Economic Times",
+          "published": "01 Dec 2026, 02:02 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNREFfbnJPTF9UV3gyaWN2LW1mT0lOLXotTE9LRmU3WWlRNW1vV0Frc0IzVnp4MFl5MFEzdkFEN25GMmFtZ2JCOEJ4MGRIQmxieHJqek9aZUx4aVMwOURzTXBhV0xVaGpxaTVjbGFCNUpjLVpsSEJiS3B0cHhOX3lRbEdZZ0tiMHppdUJweEl0MXdIMkhITWtHWThzQkdoTjEzS2xRSnJXcUZrRWZub2QwaE9qMVNrZFNlOEpHMEhQWG1pc0I0eGVsc2lJU0lRT2p3S1drSFZBZ2JVbHduSlJkLWdRMFRxZnc1UXQ5bm5aVFNwbmJHN2ZEc3B4a0o0aknSAYQCQVVfeXFMTmtfaTk0QUdfMVUxX1V1c3NWV1hfQ19Yay03bGlPMXlUWUZRSi05SlhiQ3pGYjJ2R0llYk5pRkN1YmxvcG1oYUI2eG9BQTJUR1Fvd2Z3dFR5bk41RThOSUhyaHBQMUFScHJCQWdHbk5kMDdUR2xESWVlcl9fT2xOX0VsblZSNHYxdHZUTmktU0E0V0UybVFWMWVZNi14WnVxQkR5TTMzTGYwZjRHcnZYWVVfTmhlNW1TYW80SG9WNGJSM3I1eEJEc2FsWE1VZ3pVVlRmY0Q4UkZ0UnNOaG82UWVwY1A1bFp6VlNaUkdpNUNUZndMQ1ZBR1IwYUs4WnNfblZwWUs?oc=5"
+        },
+        {
+          "title": "Ashok Leyland bags order for 124 blast-protected armoured vehicles",
+          "source": "Business Standard",
+          "published": "01 Dec 2026, 01:46 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNalpEdlBsZHkyamMzNWtWanRoSUlGcFlzOTJCbWQ1NEdxNFRIZHdmTFdaVTRydFZOVXVZekh1WXhJRmN5VF9GY2xqVktXRElVSWpvU1YwRDd1LU1jeS1QNC1iRFZMZEVFYmV5TE02OEVEQjNHMkRuU1hGbkVvMzdmWF8wa3l0OE1mVkVGWnNjYTAwb25URzFXU0pLa2xUTjJoRUR3WkRFVXozQnFXQTRfWUhvaTFVeEhQMU1jNXpST3VsUnFGWHlzUTM0elhnMVVl0gHWAUFVX3lxTFAwMnFGalVZbDZGVXFsTzFEeFEteHZGSm4wX1ZfVUp6NUdhU1VxOWZVeTV0UV9NYTUydk1Vd2JLaVBySEZDMXJUbzR0T250OXh1NUpVZEtpdmFWX0VvLXhFaDRHdi1Pc0lsUEw5amwzc09ldWxpV0p3YmgzU2VxNVVwVHR5SlFEUEJrMmJHc0g4SWFqQ1lLeVpadms2Y05nM3BlaHdWZkhVS2lGcmU0bWdHTElTaW43YTRCSjVOVC1naEVqamZXWlh3b183Z21MeUFnX1ZXSkE?oc=5"
+        },
         {
           "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur",
           "source": "Ashok Leyland (official newsroom)",
           "published": "23 Nov 2026",
           "link": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur"
-        },
-        {
-          "title": "Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics",
-          "source": "Ashok Leyland (official newsroom)",
-          "published": "17 Nov 2026",
-          "link": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics"
         }
       ],
       "announcements": [],
@@ -140,35 +164,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 8089.0,
+        "close": 8100.5,
         "prev_close": 8100.0,
-        "day_change_pct": -0.14,
+        "day_change_pct": 0.01,
         "open": 8160.0,
         "high": 8167.5,
         "low": 8055.0,
         "intraday_range_pct": 1.39,
-        "volume": 218784,
+        "volume": 248682,
         "avg_volume_20d": 728603,
-        "volume_vs_avg": 0.3,
-        "volatility_20d_annualised_pct": 28.84,
+        "volume_vs_avg": 0.34,
+        "volatility_20d_annualised_pct": 28.81,
         "high_52w": 8336.0,
         "low_52w": 6586.0,
         "shares": 1000,
         "base_price": 7266.0,
-        "market_value": 8089000.0,
-        "pnl_inr": 823000.0,
-        "pnl_pct": 11.33
+        "market_value": 8100500.0,
+        "pnl_inr": 834500.0,
+        "pnl_pct": 11.48
       },
-      "news": [
-        {
-          "title": "From selling seeds on a Royal Enfield to building a ₹3,500 crore company: Meet Kaveri Seeds founder G.V....",
-          "source": "Moneycontrol.com",
-          "published": "01 Dec 2026, 03:10 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZm01THhpUmo2WlZjaVZYY01ocE1rcnhRS1QtOHZpb1U3dDZQMlctTTBjVzAzcmNWcEVJdTY1NC1PcUVub2REUElFTGRXalN5UXB3eDZQMndkcFdrS0E0MWt4VGdNNHFPWlhlcnh5dkpzVGtGOU9JMHo3WVEtQlBzRjNKSVRZWFdfWDMxVjZwSW9rQkNwUDc0RkJDMU5vYkJ0ZlBUODhxREExWTBSTjRGeW1waXhfQUdFRlJ3UU1RUHdjTS0zSklndXQ3LW1OQUxFUllvT1d6c0doNURwSjZJd2p4TWtlTnBqZjI3aUFZSWJ3N2lsUk5TX25uanRzc3NRMHNCQdIBigJBVV95cUxOY0hzSnY0SDNSNmZxTkVsMnpmOVhRTzJzSFloU1FFV1Z1NmxBMmE1MHV3czNRdlU3T1FaVjdkZGlzVW9XMGRsWjB4Y1BBYjlMYUVtY0MtR2IyU0RhZzVpMGxVTlUwejR0WG5mSXhrY2FocXJ2N2gyRmxpcnVrMEJfdzBDZENSWFB4V0RQZFBjb1FOSml5cC1IMk1XLXpmMjc2SkxJSW9ZS1lWc1JrZ0JFcHg5YzhQalBHWUVxZHF0eEU4Z0U1YkpsRHdpVWlCUnYxV3FmV3Jtd05TVGkwNVZGNmVWcmYzZ1FvRTBfYjlVeDFac05HWE1sa0ZCTDZzSW5obmZHWjljSWhQUQ?oc=5"
-        }
-      ],
+      "news": [],
       "announcements": [],
-      "weight_pct": 30.91
+      "weight_pct": 30.94
     },
     {
       "key": "linde",
@@ -180,28 +197,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 6561.5,
+        "close": 6581.0,
         "prev_close": 6736.5,
-        "day_change_pct": -2.6,
+        "day_change_pct": -2.31,
         "open": 6650.0,
         "high": 6690.0,
         "low": 6521.5,
         "intraday_range_pct": 2.5,
-        "volume": 6788,
+        "volume": 7544,
         "avg_volume_20d": 58662,
-        "volume_vs_avg": 0.12,
-        "volatility_20d_annualised_pct": 53.81,
+        "volume_vs_avg": 0.13,
+        "volatility_20d_annualised_pct": 53.59,
         "high_52w": 7847.5,
         "low_52w": 5632.5,
         "shares": 500,
         "base_price": 5961.0,
-        "market_value": 3280750.0,
-        "pnl_inr": 300250.0,
-        "pnl_pct": 10.07
+        "market_value": 3290500.0,
+        "pnl_inr": 310000.0,
+        "pnl_pct": 10.4
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 12.54
+      "weight_pct": 12.57
     },
     {
       "key": "linc",
@@ -213,24 +230,24 @@
       "first_buy": "2026-10-22",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 86.74,
+        "close": 86.2,
         "prev_close": 86.86,
-        "day_change_pct": -0.14,
+        "day_change_pct": -0.76,
         "open": 86.0,
         "high": 87.05,
         "low": 84.71,
         "intraday_range_pct": 2.69,
-        "volume": 3246,
+        "volume": 3796,
         "avg_volume_20d": 12296,
-        "volume_vs_avg": 0.26,
-        "volatility_20d_annualised_pct": 32.16,
+        "volume_vs_avg": 0.31,
+        "volatility_20d_annualised_pct": 32.24,
         "high_52w": 122.12,
         "low_52w": 76.41,
         "shares": 1000,
         "base_price": 85.0,
-        "market_value": 86740.0,
-        "pnl_inr": 1740.0,
-        "pnl_pct": 2.05
+        "market_value": 86200.0,
+        "pnl_inr": 1200.0,
+        "pnl_pct": 1.41
       },
       "news": [],
       "announcements": [],
@@ -246,33 +263,26 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 1928.5,
+        "close": 1929.6,
         "prev_close": 1950.0,
-        "day_change_pct": -1.1,
+        "day_change_pct": -1.05,
         "open": 1978.0,
         "high": 1982.2,
         "low": 1925.2,
         "intraday_range_pct": 2.92,
-        "volume": 617675,
+        "volume": 741393,
         "avg_volume_20d": 2225220,
-        "volume_vs_avg": 0.28,
-        "volatility_20d_annualised_pct": 40.19,
+        "volume_vs_avg": 0.33,
+        "volatility_20d_annualised_pct": 40.16,
         "high_52w": 2002.8,
         "low_52w": 601.35,
         "shares": 1000,
         "base_price": 1677.2,
-        "market_value": 1928500.0,
-        "pnl_inr": 251300.0,
-        "pnl_pct": 14.98
+        "market_value": 1929599.98,
+        "pnl_inr": 252399.98,
+        "pnl_pct": 15.05
       },
-      "news": [
-        {
-          "title": "AU Small Finance Bank ties up with Ather Energy for electric scooter loans",
-          "source": "BusinessLine",
-          "published": "01 Dec 2026, 01:06 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQUpTSjJ5T3NBVThyZXVpLWtkZXJkUUFTSENtWXd1NWJ5amlTN2tqT2ZZOGJLZ3pVeHhmOXB3QkZna2ZjTE5DaHd2VjBsSHRRekVhTFA3UG5vY3lxZnN1LXZJVjhFaWJIOFNKQzM4X0lsalF5djJ3SkxycVVYTVY1d05Hc2diNmV2VFlEeHJPRGN1c295YVZSb3pnaFdyUkhzRGg5dUFIOTZscUhuQ0lKQ0loMzJuWUdiVFZqRVpNR2YzbHJuZTVfdU0zWnd0S1EwOG5sX2ROcXJpMHdvYWREYVptMzF3ZWg1alHSAeoBQVVfeXFMT0FKU0oyeU9zQVU4cmV1aS1rZGVyZFFBU0hDbVl3dTVieWppUzdrak9mWThiS2d6VXh4Zjlwd0JGZ2tmY0xOQ2h3dlYwbEh0UXpFYUxQN1Bub2N5cWZzdS12SVY4RWliSDhTSkMzOF9JbGpReXYyd0pMcnFVWE1WNXdOR3NnYjZldlRZRHhyT0RjdXNveWFWUm96Z2hXclJIc0RoOXVBSDk2bHFIbkNJSkNJaDMybllHYlRWakVaTUdmM2xybmU1X3VNM1p3dEtRMDhubF9kTnFyaTB3b2FkRGFabTMxd2VoNWpR?oc=5"
-        }
-      ],
+      "news": [],
       "announcements": [],
       "weight_pct": 7.37
     },
@@ -286,24 +296,24 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 168.0,
+        "close": 167.92,
         "prev_close": 160.98,
-        "day_change_pct": 4.36,
+        "day_change_pct": 4.31,
         "open": 161.0,
         "high": 169.28,
         "low": 160.3,
         "intraday_range_pct": 5.58,
-        "volume": 17607357,
+        "volume": 20427593,
         "avg_volume_20d": 12812187,
-        "volume_vs_avg": 1.37,
-        "volatility_20d_annualised_pct": 35.47,
+        "volume_vs_avg": 1.59,
+        "volatility_20d_annualised_pct": 35.41,
         "high_52w": 177.2,
         "low_52w": 126.32,
         "shares": 1000,
         "base_price": 131.33,
-        "market_value": 168000.0,
-        "pnl_inr": 36670.0,
-        "pnl_pct": 27.92
+        "market_value": 167920.0,
+        "pnl_inr": 36590.0,
+        "pnl_pct": 27.86
       },
       "news": [],
       "announcements": [],
@@ -319,137 +329,137 @@
       "first_buy": "2026-11-04",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 1401.8,
+        "close": 1401.0,
         "prev_close": 1403.0,
-        "day_change_pct": -0.09,
+        "day_change_pct": -0.14,
         "open": 1410.9,
         "high": 1428.0,
-        "low": 1399.8,
-        "intraday_range_pct": 2.01,
-        "volume": 6966931,
+        "low": 1396.3,
+        "intraday_range_pct": 2.26,
+        "volume": 7686176,
         "avg_volume_20d": 5244859,
-        "volume_vs_avg": 1.33,
+        "volume_vs_avg": 1.47,
         "volatility_20d_annualised_pct": 15.45,
         "high_52w": 1437.4,
         "low_52w": 1369.1,
         "shares": 1000,
         "base_price": 1439.2,
-        "market_value": 1401800.05,
-        "pnl_inr": -37399.95,
-        "pnl_pct": -2.6
+        "market_value": 1401000.0,
+        "pnl_inr": -38200.0,
+        "pnl_pct": -2.65
       },
       "news": [
         {
+          "title": "Wall Street banks see more upside in Jio Platforms after its bumper IPO",
+          "source": "Business Standard",
+          "published": "04 Dec 2026, 11:18 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGlZd1lTeGJIdUUybXlaTFFFVVBPRlN6R2NlYnNkaGFUMDAxajRYdXBZWXJxZXMwOW02VzJSNHZnZVFsUlJnaFlLcTYwZU9aYXozZ3RiX2lPbVJMN1lMMlk3ZVB4RS1YbERsd05SUFk2ZjU4QmVONjFucHVmdFdkU2x2M2RvbkFmN21GREx5V2x1NkhzZW5sZE5jVjFXbWhUM1NoZTFUWFExNmNneFJocEJFeHJTOVZyVjFpOXVBUkRSUkpaNnRKTGNfQTdZbEd0V1hXMHFyRktJdjZD0gHcAUFVX3lxTE5oaVl3WVN4Ykh1RTJteVpMUUVVUE9GU3pHY2Vic2RoYVQwMDFqNFh1cFlZcnFlczA5bTZXMlI0dmdlUWxSUmdoWUtxNjBlT1phejNndGJfaU9tUkw3WUwyWTdlUHhFLVhsRGx3TlJQWTZmNThCZU42MW5wdWZ0V2RTbHYzZG9uQWY3bUZETHlXbHU2SHNlbmxkTmNWMVdtaFQzU2hlMVRYUTE2Y2d4UmhwQkV4clM5VnJWMWk5dUFSRFJSSlo2dEpMY19BN1lsR3RXWFcwcXJGS0l2NkM?oc=5"
+        },
+        {
           "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-          "source": "Economic Times",
+          "source": "The Economic Times",
           "published": "04 Dec 2026, 11:15 AM IST",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms"
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSUM2V0dFQk5EUEgtQ214bTh4ejdGVzdmcmpfN2NpdzgtZmxnTWRjUDVkSkFuOHBOLVFqal9XOWY1V2pJaEN4bURtVGp5NThLS2NvcWtGSklEa3lPbkYzU2xiaVVyTjJkd1g4Vkk5Wk5YRWFubmdGY2QtU0taS2pNUFJMNjFEWWxwMmV2Nzh4c3ZQb3ItcTNJM2Fac0Fnd3hNY0R2R1Bwd2pIZFg0cXYyT1luMnZyRzlmYmVnRGg5LWVRaFZLbjZwNUxyQ2JSTW84NGxfb1NYU09Xa25HQktENjdic2RuNl9jOXhrNElWXzRzOWVnWEphWnNDMkdfRk5zZjk2YXI3bGwxZ9IBjwJBVV95cUxOV2ZoUjlKNURnMG5zQWRpRXcxVEV2OXZmU1NlNFl2bWV4MWM1Zm4wSlA1WWdhUy05VXhFa3ZBallydHIzX3lYQWZVOTduNmd3ejNTeTFoTlNmS2F1Q28xOEZneTJHTU5pVGFHeWlLd09ZM0lmUE0ydzFHUHpIS1hkeTFQc3NGTENQaUp5TEZmMDVNcGFNQzJaWHBPd1VUN3p1ZXh5V2tWUk1yUVlhMVZmZVRrTENIdE16dmtsUzR0MU1GVUpJMF9ZMEFoQUwyVTA0Nkp2d1JWTzJ5SlJfXzkwQ1J4am1WNmVPeFhQVm1VYmYxbzQ3Q1RxOXd0V0xuQWRLcUFSUzU1MEtpNzE5YlNN?oc=5"
+        },
+        {
+          "title": "Jio Platforms shares get fresh Buy calls from Jefferies, Morgan Stanley. Here’s why analysts are bullish",
+          "source": "The Economic Times",
+          "published": "04 Dec 2026, 09:15 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc2ZlbGpSQVdHdDlfNmFjOXNXcktVOUdLbjJxcC12VkhxQl9EeTBnNjg2SmZhc2hEcVczLVpzcERLTGtRSXpCemVpRTRqRmJ2MTVvNGxyRFpHQjBET3dueDBPS1E1cWNkOVRiRm9qVlFrZ256OFo0WWZxbTQwN1ItUmwxeDhkUTR6YlhzRDVYWE56RWNRS3ZHVXdaTFdZSVRDeXZIV1ZlUlVCV3owQUxreUFOWFZlS1NCSnFWaldsUWdZU2N4SXNJVFJmMmJ3eEhwaG5ZSlRwMDh2UEVSSWxBY1NEQ2ZjN21vZFQ2ZUdOUkRkNy1Db2RfUGp2aExSdXhuNV96TFRB0gGLAkFVX3lxTE1VcldBdnlaQXFucHBjcmRlQ0haTVlSUTY5MmY5bks1azRxWWhrbmVPQ1BmVURYZTVkSEdNTEVPRWpGbjJfc21ScF9kYkNrSzY3Qld5X0Y3Ny16a1F2alhUMmhFcFdNd2xsLXZEZFJaRW1Sd29oRG9kbEk4SmZHdGNaUmVoYUZyVDhGWVdra0JMcUh0eU53RVdnXzRrQVdmX0NSSWdER1haOWJlRDFTRE81Z2EzOU9HUDZOSkd6a29zWWplY1JnTWs2MEh4bTBZbGg2ZFFSaHg5M2tHeENON2luTjZsTVdfaGlaNmNtR0hZYzdubU1fcFBnUFA3c0xCdWcwbWNneU83VEw5Yw?oc=5"
+        },
+        {
+          "title": "Jio Platforms Stock: Seven Of Eight Brokerages Initiate Coverage With 'Buy'. But Why Is UBS Sitting Out Despite Growth Prospects?",
+          "source": "NDTV Profit",
+          "published": "04 Dec 2026, 08:00 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOHlOY1hRc3ZuZXpZNFN5dWlsQXYySTVCUFN2OXdJbXFsZUsxV2haUmxtdURFZmJKdExCZXNndzJBS1FnOUpkNTNjdHdtNHNxcGRpYWRveDBPQmFudU5saElFMk1VWEdDTERBWUFrd0VvWXdvOGttQ1JGTmhWWm1KRDc2VlduU2xkemhZS3hpbTE1NmF6Um42Rm5YSEVIQktYRGN2TU03b2lFNWtfbmhUWHVKRDhPZFRITE1fNWNLa3dRQUgzRnBsMHMtaG9FUExRcWp0cGM4U3JrSjVWdDk0Tms2LXo2eGJRbGR3enhWaUpDZ3FyaVlRSTMzODJfT0NRem83aTN2OEF3blppdy16X0ZJTdIBmwJBVV95cUxQaTZkV1JTQ1lva2YzRE1PQmxoWmNiWDlPX0NkSFgyZzhpaUtZWWs5YTZscXlSa3RlMUlKdEJZRUNLSDhaa0ZrcjhYMjBmdFd6ZEotMkZQdFd1NjktZDdaWmFuODBsbmtnQ0hSVnByVTBwUmRaQ3JkNWZLOGZEYUI4QmczYXZMS1E3c1d2WlZSd2VWTTBXa2d5T0E5RjZYekJZR0F2ZlBqSUJ1MGxTWk1HRDZGaDhsaUtyb3BLLUZiZnJ1QUxJcnVSWFRabGpnSkJzZy1qanhrV3E1T3ZPVGgyakdFdmg2Q2tSQ04zdTRLSDlORlNHTHBFRm5xd0g2VFBabDFLNGJZMnR5Mll0ZlhjclowekRfYV9HanBF?oc=5"
         },
         {
           "title": "Jio Financial Services Share Price Live Updates: Jio Financial Services Stock Price History",
           "source": "Economic Times",
           "published": "03 Dec 2026, 12:20 PM IST",
           "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jio-financial-services-share-price-today-live-03-dec-2026/liveblog/136405739.cms"
-        },
-        {
-          "title": "Jio Platforms shares gain 2% on Accenture JV announcement; Motilal Oswal sees $12-18 billion value...",
-          "source": "Moneycontrol.com",
-          "published": "03 Dec 2026, 11:40 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNlM4azdWSGtBRklqRUVEek40ZFEtTkY5aC1SUGZnZXpITWtXcVMtWnpfRFVMd3RMV3cyb0dtUF9ZMkdqOFhEeUZzT0k0aWxMa1F4OHh0cGtnc1NhSWNMQTJ0em15OERLTml3ZjczUF9GclRnZnRWVFdKZkR5MEtjSlBnYjVsSFQ5OENrUVNMTXgzbkZRbzJSeGQ4LUxpNDc3MmFOMGtORjYzc2c0RXQzNjdPRFpBTk9nNUFfMjJ5allnMVJ3ZS1GZUx5VHhHaU5xUnlEcHhYUmlBOWwxRDNJYlBkbXR1NTR3NC1WTXpSNTZpR21VLUMwcnplVG5selnSAYQCQVVfeXFMTmpScHFYVkk1dFF1cVAxckhXbzlZQWRGVk9WYU9LQ1MycFVRbjM0OHU1REtsUDJXN3F0T0plakhqMkY2T2M5ZkF6WXB0NG5UZldGRU9GRFVFWWYySzVqQS1KNzBKMjJoMW9GNDZTZ2VFWDl5RWlkaXozRmN0bzFYcjRFSFJJVEhPYnhNVktmWHRnTGlxblppZ0kxTmF5S21BRkZqNV9oeFgwTE01LVlVaUxvenkyeGlVNl9ZY0tyNlVKUEE5Mk05TTZvUEkwVjBtaFpLX3VURlFZa1JwMDBkVzhCaVJDVzdMc3hSalRYQmFVQXBSeU94ZHc1bnVRN0p5RjBtcTE?oc=5"
-        },
-        {
-          "title": "Jio Platforms-Accenture joint venture could unlock $12-18 billion valuation: Motilal Oswal",
-          "source": "Moneycontrol.com",
-          "published": "03 Dec 2026, 11:12 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmMyZm03eEZ5WU1uNlNxbU53ZFJhRG9lSTZlT0hvTUFia1d1cWx5SU9BSmYyQ20xUFdvQ2tqYWJta1VScjB0bTJJcDBWRXZLT3JMQTljeDk5emZWTnhaT0pfXzdWdzNobVl2azlISE5rV0FmZXpsVk05S0NXVjZDSWx0U25SZGlXMFdyV3lzQUNfY1VYLVktTDVjcFR0MmhZNGNzaXNvOGVhQTVqNnF6dWFvckttWV9OZDAwMEpGcDRNaTBDWmJGNERVcWhzVmt2dkNneXV2a0RTbnFB0gHiAUFVX3lxTE45bzh1UmNTNDZoYWFPZlN2RUU3RnRoaVFtcmE3TWRrODdIV1pGVjRacmtBemk5c0xwZ0NsWDZwY0hvT0RWOGVzMnh3OE5vQlpfaU5KeUZEVm9PcmZmWUh4azJuM3BNWllkQ3FfWVZDNUJsa2EtcXlFenNFMkhMczdGdkNqc0ZsZV85Z3gxd3ZpbEJQNEZfdnNEd2NJNGNqZmpjTFptZVVxYXdkSzF5R1FuRTZRMTNoT2pYTTVPMWZJZUI2WDVjTVBWMTRsS1BvTjF6a3JLQzQ3MFVCa0c4ZzU1T0E?oc=5"
-        },
-        {
-          "title": "Buy Jio Platforms; target of Rs 1515: Motilal Oswal",
-          "source": "Moneycontrol.com",
-          "published": "03 Dec 2026, 10:43 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVElnbVYwS3ZHZ3BMWGhPQndoMkVGNERob2h3NjhwNks4cU5tN1dIczluZ3lyRkMzanhQejZobFdHNkRsRmlwdndGVHJvdDA1a21lVVBSSVRSOFR5YlFxeVB2Q1d3MXdId0RsWVItM3kzQ0EtaDlHTlFOZkZwLWt6VzJwVHF4Vzk3NnQtTUFQN011bzlfZWZfc2t0cUZDNWJEeFdVVDhsMFJYUEFwejFJaXZfalVNZ9IBuwFBVV95cUxNcHNDRkpmTERRd2RscWZ4M3pqLUMtcVRFRC00NEtWSHZjS0tRMXhDcjU4SHlNMm5WcHYydUlJb2VETlAwNUR5RFRkUXBXMlU2Y01WLUJOdG1yU2xPSDJpTjdqUnU4bEpSbTVGaldGdlpBQ2hiU0hneUFjTURwcGRlRGZPVHFOeVpERUxnd0ExUlI5QUlDNUdIX3ZYRW5XWHBIRjFDUVN4M0NwYmM5SUMtWk1haW9UamtWbDFV?oc=5"
         }
       ],
       "announcements": [],
-      "weight_pct": 5.36
+      "weight_pct": 5.35
     }
   ],
   "allocation_by_sector": [
     {
       "sector": "Automobiles",
-      "value": 14091270.0,
-      "weight_pct": 53.84
+      "value": 14095659.98,
+      "weight_pct": 53.83
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.29
+      "weight_pct": 27.28
     },
     {
       "sector": "Industrial Gases",
-      "value": 3280750.0,
-      "weight_pct": 12.54
+      "value": 3290500.0,
+      "weight_pct": 12.57
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1401800.05,
-      "weight_pct": 5.36
+      "value": 1401000.0,
+      "weight_pct": 5.35
     },
     {
       "sector": "Financials",
-      "value": 168000.0,
+      "value": 167920.0,
       "weight_pct": 0.64
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 86740.0,
+      "value": 86200.0,
       "weight_pct": 0.33
     }
   ],
   "sectors": [
     {
       "sector": "Automobiles",
-      "value": 14091270.0,
-      "weight_pct": 53.84
+      "value": 14095659.98,
+      "weight_pct": 53.83
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.29
+      "weight_pct": 27.28
     },
     {
       "sector": "Industrial Gases",
-      "value": 3280750.0,
-      "weight_pct": 12.54
+      "value": 3290500.0,
+      "weight_pct": 12.57
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1401800.05,
-      "weight_pct": 5.36
+      "value": 1401000.0,
+      "weight_pct": 5.35
     },
     {
       "sector": "Financials",
-      "value": 168000.0,
+      "value": 167920.0,
       "weight_pct": 0.64
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 86740.0,
+      "value": 86200.0,
       "weight_pct": 0.33
     }
   ],
   "performers": {
     "best_since_buy": {
       "name": "Bank of India",
-      "pct": 27.92
+      "pct": 27.86
     },
     "worst_since_buy": {
       "name": "Jio Platforms",
-      "pct": -2.6
+      "pct": -2.65
     },
     "top_mover_today": {
       "name": "Bank of India",
-      "pct": 4.36
+      "pct": 4.31
     }
   },
   "transactions": [
