@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "07 Dec 2026, 05:26 PM IST",
+  "generated_at_ist": "07 Dec 2026, 08:14 PM IST",
   "as_of": "2026-12-07",
-  "snapshot_type": "End-of-day final snapshot",
+  "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -57,12 +57,6 @@
       },
       "news": [
         {
-          "title": "Maruti Suzuki Swift, Dzire December 2026 offers: How much year-end discount can you get on India's popular",
-          "source": "The Economic Times",
-          "published": "07 Dec 2026, 10:20 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSjJoMzRhOVdqZ2wtMUFnOFNzYjlUN0s1a1pnZ2lienpib0YwMDFfbTRhb2dYakctNUlCWVpLRnlnUmhwTzNJSFhYeGRXX0xGQUJHbVpmREZDaE5iaEFwSEQwS1doSjRmV216Q0dDWTFLejVNZTJKeWJSZmNSTmRPR1MwS1NkR283eGFTcGNId2xlWnk4QUNpVVp3Mnd4RENpY21rYTU3TjBZd0xmbE1DWWZIRWRMVE1IbnZENXd1M0xJLWREaVdoaGpJOGtyZHhreHFRYXE1UEV5MjhSWkMxS1NySlZwd2FudE54bHYtcjJzVW44Q282Q1ppNjYwQ2R0SlNiampUTDkyM0dMQnNpa0NKcV8xeUhpVFgteWJMY9IBpAJBVV95cUxPd1ExWkhJa1NxTWxOWHFraUxPbXRNenhuTnlxLW5sd3JGNFF2R2xORktTZVFJc01EUlQ1OTc0akJtRjhTRlJZOEJvMHcwc2puZlhTcnJWbnFGQ0pTV2F5OFZrcVdOck52dlBpTklrQmc0dXZJNUxTV0F4MVFpdUdNbzVmVHJFLWN0RXlWSGhiN0taY0dNSkZGUjRtNi1wNzlrNFVaV3pUaEZWNzd2alJlb04wY25RcVNSbzFYNXBud3JoLUlHUDRGRXgteDlJdVpMd1g2VG9TQ2dGZ2xBQ0pRY2xqWEluQVlzaTNNQ2p6RWxsT2xraml0bHpBY1lZUWlQMEE5VjZWdGxRQ0stTDhDRzBWV0s1aWY2Yi1aOG1EVmZyWXlh?oc=5"
-        },
-        {
           "title": "Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November",
           "source": "BusinessLine",
           "published": "07 Dec 2026, 09:29 AM IST",
@@ -112,13 +106,13 @@
           "title": "Ashok Leyland to raise commercial vehicle prices by 2.5% from January",
           "source": "The Financial Express",
           "published": "07 Dec 2026, 05:19 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmk2SkQxaGxhSWdXeTlJaVdNTmpIY1RVREFQVU14cXdQcFRkOXNxaGM4NzY5X1ZQV1FfMjRuQll4ZThtRzF4Nm03a1M2ZjNSZWg5VnlYWTMzLXBVSjNZTllPcmhUSVdxNFB2YUtLZlJ4WGxXaDdleWZiRTljNGRKWVExbXh3MEQ0NDdRTjJNeVBhNDM3dE5feGNQUHpJb202M3M4ZEVHemM4ZnZqRnJ4SzRUSU9aRWFaU2xuNtIBwwFBVV95cUxNU3JvUVhBUnhWcWMwc1huRDBaNHA2XzhqczZrZWRRZ1B0WGdKQ25tT1I2SEFZalZSb2EzdGFBSGVMSHNZWGZaZjE4MzUzR3Rvc1lDbG9JaWtRVTZtMmVSQXNma2tzbFZzTElFaTJISkNsa0lKQ3pSbHNfQWNqZjBPcUFiYTZWUVBveHhrUXRDaHZ3ZnRsdGlfRUhmdW1UdjNsWlhPeVdrUFVoYndMLVdYVXJjMlNQaGctamRUZkxlR0xZZEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3JvUVhBUnhWcWMwc1huRDBaNHA2XzhqczZrZWRRZ1B0WGdKQ25tT1I2SEFZalZSb2EzdGFBSGVMSHNZWGZaZjE4MzUzR3Rvc1lDbG9JaWtRVTZtMmVSQXNma2tzbFZzTElFaTJISkNsa0lKQ3pSbHNfQWNqZjBPcUFiYTZWUVBveHhrUXRDaHZ3ZnRsdGlfRUhmdW1UdjNsWlhPeVdrUFVoYndMLVdYVXJjMlNQaGctamRUZkxlR0xZZEHSAcMBQVVfeXFMTVNyb1FYQVJ4VnFjMHNYbkQwWjRwNl84anM2a2VkUWdQdFhnSkNubU9SNkhBWWpWUm9hM3RhQUhlTEhzWVhmWmYxODM1M0d0b3NZQ2xvSWlrUVU2bTJlUkFzZmtrc2xWc0xJRWkySEpDbGtJSkN6UmxzX0FjamYwT3FBYmE2VlFQb3h4a1F0Q2h2d2Z0bHRpX0VIZnVtVHYzbFpYT3lXa1BVaGJ3TC1XWFVyYzJTUGhnLWpkVGZMZUdMWWRB?oc=5"
         },
         {
           "title": "Ashok Leyland to hike commercial vehicle prices by up to 2.5% from January 2027: Here’s how much you will pay",
           "source": "Livemint",
           "published": "07 Dec 2026, 04:34 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTnluRGlSMkgyMXB1am9GV3JaclhpUG9SMGhtYUh2TGVkdExtWTNjLUozeEVEX2dfcmp5Z0V1MjJkT1BBXzFwTmFtb09kX1hURDh2N0lrUDdhMmNGMkQtd0pkN2pnUzV2LV9oTzMwQi1iTFB2Y2FnWVhmaVFOdnZzTkUyMm50Y2U2NTUtV2lFRGZGQV91bURQNTRrV2RjUVZDUUc4UlFGOGZhZVUwNWtIWnBHWXNrNG1yV0xhcHEwZ2pqb1BfNE41RTNfXzBQdnRkNk9lTDgzbkNVOFBrTXpDVDlBOUhYWjF4RTVTV0k0c19LQ0kzcWM0NzlRV0ZXV2xt0gGAAkFVX3lxTFBOeW5EaVIySDIxcHVqb0ZXclpyWGlQb1IwaG1hSHZMZWR0TG1ZM2MtSjN4RURfZ19yanlnRXUyMmRPUEFfMXBOYW1vT2RfWFREOHY3SWtQN2EyY0YyRC13SmQ3amdTNXYtX2hPMzBCLWJMUHZjYWdZWGZpUU52dnNORTIybnRjZTY1NS1XaUVEZkZBX3VtRFA1NGtXZGNRVkNRRzhSUUY4ZmFlVTA1a0hacEdZc2s0bXJXTGFwcTBnampvUF80TjVFM19fMFB2dGQ2T2VMODNuQ1U4UGtNekNUOUE5SFhaMXhFNVNXSTRzX0tDSTNxYzQ3OVFXRldXbG0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPU1gwczd5Wjg5MXV5SU1jMnVjZ25Xci0yNmYyQmMxQ2FKYkRkRlFUcGFzR2wtVEc4aGVHUkdlbmZ6bEdmTC1EaVpLOVdpYk5zb1Y5Z2lmcTgzN0p4RmVseFNOY3hCV0Ytdm9wSkk1M0lKRi0xVkxObXFEbzFUSXUwMEE5Y090a3hzZllTb3pKUzJ5NmtiUXNGTUhWUVVHaUZjbk41UlBTQU1uYTZ2b3Z5eVhxMzA1YTRMcmsyQlV1Z3pRLXk2eDBTMEpRYjR1MDdTVzJoMDdQcWZHWDBrTWVSSkl5T3NPaXZlNmZ5Smg3Z1I4MU5HbFpNTTNSd9IBgAJBVV95cUxQTnluRGlSMkgyMXB1am9GV3JaclhpUG9SMGhtYUh2TGVkdExtWTNjLUozeEVEX2dfcmp5Z0V1MjJkT1BBXzFwTmFtb09kX1hURDh2N0lrUDdhMmNGMkQtd0pkN2pnUzV2LV9oTzMwQi1iTFB2Y2FnWVhmaVFOdnZzTkUyMm50Y2U2NTUtV2lFRGZGQV91bURQNTRrV2RjUVZDUUc4UlFGOGZhZVUwNWtIWnBHWXNrNG1yV0xhcHEwZ2pqb1BfNE41RTNfXzBQdnRkNk9lTDgzbkNVOFBrTXpDVDlBOUhYWjF4RTVTV0k0c19LQ0kzcWM0NzlRV0ZXV2xt?oc=5"
         },
         {
           "title": "Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years",
@@ -176,7 +170,7 @@
           "title": "Royal Enfield opens third edition of ‘Journeying Across the Himalayas’ in Delhi",
           "source": "The Financial Express",
           "published": "05 Dec 2026, 10:43 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc1RmMmZQRVVyVnh3XzZlWHBhdGVLdk1tLS04dDVDbWZ2bjNHRVZTWTl4Yll5dDVQOFNQY2REU0dEWTZfRks0eXZQMG5PTmZUYUJSZ2ZWOC1WRzJqNEpZMjJxZVBRb01BWlBXdmJwTzhaWDRVNVdQT21SbmRndVJIRExvZ1FEeU05WVpzeTdmRkNJTm12NEtyUGtxNGZpNkJBWnRGVC0wbW5UUElyNTFIbkNhRl9xYnVjTS0tT3RwQXl6MXFlbVRLa0ktN3htNGfSAdYBQVVfeXFMTS05TDRFN0FvdzRLSUVkRnEyREkxVk9ZcU04d2x5WWN5UWRqdEl4d1lwVHd2RVlXRDVyVGRpUFVqNE1ETEEyWGR0eHNNMklqek83dldpVmkxMHEzNVd4N3N5XzluaTM0Z2tDanJwbFNfWG5aUHJEdjgwcHhuTEVJM3poVjVXU1BUbVZRQ2thLW00QldsMWN0eHgtaDZLZ21ULXlJZkVrcE5haHdrTFJGeTh3TC12cVBNam9Eb29qMUUwcjFqbTRja2pTMDNzWTE2UzhrRXZTdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLTlMNEU3QW93NEtJRWRGcTJESTFWT1lxTTh3bHlZY3lRZGp0SXh3WXBUd3ZFWVdENXJUZGlQVWo0TURMQTJYZHR4c00ySWp6Tzd2V2lWaTEwcTM1V3g3c3lfOW5pMzRna0NqcnBsU19YblpQckR2ODBweG5MRUkzemhWNVdTUFRtVlFDa2EtbTRCV2wxY3R4eC1oNktnbVQteUlmRWtwTmFod2tMUkZ5OHdMLXZxUE1qb0Rvb2oxRTByMWptNGNralMwM3NZMTZTOGtFdlN30gHWAUFVX3lxTE0tOUw0RTdBb3c0S0lFZEZxMkRJMVZPWXFNOHdseVljeVFkanRJeHdZcFR3dkVZV0Q1clRkaVBVajRNRExBMlhkdHhzTTJJanpPN3ZXaVZpMTBxMzVXeDdzeV85bmkzNGdrQ2pycGxTX1huWlByRHY4MHB4bkxFSTN6aFY1V1NQVG1WUUNrYS1tNEJXbDFjdHh4LWg2S2dtVC15SWZFa3BOYWh3a0xSRnk4d0wtdnFQTWpvRG9vajFFMHIxam00Y2tqUzAzc1kxNlM4a0V2U3c?oc=5"
         },
         {
           "title": "A 1926 Royal Enfield, wartime Jeeps and a 1959 Impala bring motoring history alive in Hyderabad ahead of Global Summit",
@@ -283,26 +277,7 @@
         "pnl_inr": 259499.95,
         "pnl_pct": 15.47
       },
-      "news": [
-        {
-          "title": "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...",
-          "source": "Moneycontrol.com",
-          "published": "07 Dec 2026, 09:48 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXZoZ3ZCa05RbVRQalhidmtjLWx5UXZ0LUR0MFhyUkFWRFJfaE82UzdUM2xVMW5HVmJ3Q0prUlpBMFlydnczUzktRFVGbUJFLWZZMGl0aGxCLWNPXzFHTndlTERkMVU4TS1rU2s5dFpYLWNJSjcyMFpfZ0ZiSUtiYmJNaHhNQmsweXBKRWpZanlPc0plMzBQMmRkZTl2Z1c4cklCdGFEWVhyRW04T21jeEthWUFycnJnOUMzLVN4b1dmUjlWV2ItdzZTWWVHUDJvalotYkNVLVBtelMwQUNFcEtPQ1FEa3kwZHVMMnFTcUNodG9YcER2MtIB_gFBVV95cUxOaHQ4aWRtV0RZUEV0MVVaRlduajA5by1CS1RMdFZ3Y3hRZGtDX2VOTnc4NEtTLUh3X2dsYWF3cXl0UzNGME85OEdFc3h1NVVzenJwN3RHZHZxb0t0UUw1a1p6SUF6d2RQRXFmYmpsNUNVUnRYcEFXVDJlSXprRC1zZ1Q5S3ljdXd0UG9RcnNxNXAtMlpUZFcyeDg0WFdIMmZfTFI4ajBybFhxcENJR3h6dlJzLTF2cjVpY3ptT2YxenU2Rmg3SHc2UGRnVzUwZGZFaHhULXV4UU42YjllR2RnUXNmYUJJZFVzWWRheUs1emJaTXRHak1GMFVMdmpzUQ?oc=5"
-        },
-        {
-          "title": "Ather sees global electric two-wheeler opportunity as Japan weighs transition",
-          "source": "BusinessLine",
-          "published": "06 Dec 2026, 09:09 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbl82YWNwb0ZQWnRER3dPSVcybmdZV3RuRmZOdVd0a3pFeU1tV3VIek5JUl9nc3VBT1V4RVV6N1NHQ21uUDdaeVAzdldHcFdZWGhtM05JWHQxXzF3OXpMeVpkdTJzb3ZaZXBPczFiaFFvUERFejhtNGF4YUJ0N1pBTDhvaEJNRGRzelpYenNqQ3NTTXZOUDlELVZxYVI1a3UyVDVTZFoxc0JoVE1rd0dHd2kxbU9mUS1HUnA4N3ZMbF85Q1N6SUp4UmZBSHBVTl9rWUpOS3BiVmNONExp0gHjAUFVX3lxTFBCcWhIYkl6a3dtSmZVcW85YU1YOGJVT3RSTUxmQlR3NWVaZWY3OHRWZDItRUw5NUpBV0xrVDB6clczczRZbmJMVm14alpPQzdtblVxQ0pTOE1QZmUtQWI2U01VR2dLQ2xtOERCTDRxcGltLW1QZVhJVnA3QkFUYWs0UzhITksxZmJFblVGSlFCYVNYUmJGZWtJUTVFNk93T1hoZjdEOWl4Y25MYTMxcVpudmMtWnpjNTB1MGh0N1N1MDNCY0U2N0NJajEtY21yMElJVG1SOE9Md0dYUWJXcDBDMFZR?oc=5"
-        },
-        {
-          "title": "Bullion Cues: Recovery gathers pace",
-          "source": "BusinessLine",
-          "published": "05 Dec 2026, 09:48 PM IST",
-          "link": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-recovery-gathers-pace/article71780299.ece"
-        }
-      ],
+      "news": [],
       "announcements": [],
       "weight_pct": 7.38
     },
@@ -335,26 +310,7 @@
         "pnl_inr": 43959.99,
         "pnl_pct": 33.47
       },
-      "news": [
-        {
-          "title": "Bank of India Flexi Cap Fund: Making the most of flexibility",
-          "source": "BusinessLine",
-          "published": "05 Dec 2026, 09:39 PM IST",
-          "link": "https://www.thehindubusinessline.com/portfolio/mutual-funds/bank-of-india-flexi-cap-fund-review-returns-sip-performance-portfolio/article71770381.ece"
-        },
-        {
-          "title": "Bank of India Flexi Cap Fund Review: Returns, SIP and Portfolio",
-          "source": "BusinessLine",
-          "published": "05 Dec 2026, 09:37 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZG8yZGhSS2FXVllLcGRrcGRSNS1GNVhhM3k1RUUxQVFfUVd3cUVUTTZFeDJJRVdkd2pxdWs1emlQNjRvSGJlWlBJSDl2RHRDU2ZPRWZ3WGRVcFhZdmNDTlRuZkRFZGFTcXMtN3hCYlJTZjVPVGtXa25wVjlVaE9yaEJPdFJRY05VbmxuUGVrcVJCVUhkazBTRGJJd3Jqei1xSnhsMUFTcDI3TmFXMmVhbU4yV1cxYzRabFl1bGg4dUpQMlV2LTF3RHZGNDI0SjZQMVJBT1I5dnBibm5qZmxxUjJqQdIB6gFBVV95cUxQM0RxdldWOGJpem1FR3pmYXl2ZTlrMkdua3RnUG1sQ2dmdUNubWs1WXg3Tm9jNkZHdjZXVU5tVDJFZkh5U1hfRXZXSEFwZUtqNzBQd1dVRVpPbUx3TVN4Wmx0T01xS2VpanhkN1dYTEtzNElXVGl1SVdkVGlyX3ZFZ3hFcndwbTI0aXEzYk5KU2Yxdnk1Rm9XY3VtZU9qbHAySlg0X2tWS1p6d0haaVR6cUVZbDdVVUpaR2N6dXRnRUZfanhtS1F5RnY3enN6aHBDOE9YTHdQbUdhQl9WR1NuZU5GbXNRVU1iWEE?oc=5"
-        },
-        {
-          "title": "Reserve Bank of India to allow banks to raise funds via general-purpose bonds",
-          "source": "BusinessLine",
-          "published": "04 Dec 2026, 08:23 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWWIxaHQ3dTc1Uzhlbkk4MmliaGtPelBhRW1lcHRYS21WbmFnT2tvZEJUT0RMeHNwaFlJNkZ2NFFtYUluWjFFNzNiSnZZelZjVHpLeGw3M0p0MkNIUmRaSHNlbXYtVzBPUkh5cUt1SW9ROFhkN1h2ajF0ZV9RZUlvZVVucE5oY0xidC10WkVBZ0xXM2RYS0JPWkxxMF9ZUmlfWlJENW45clM1ZzJDUDBxSUdpMnRJd1pfcUxOUmh1SHlwWHoxLURVdHJXbUItOU11WGxJZEc3MThNOWl3UWI0V005T0xtRU3SAe4BQVVfeXFMTmZ1UUhhRnlNSHdta01wa09uXzRHcVhyaWZDME5nRlJvdzBMREFLZ2VYbGZiT2hFMVlTTnduaEphU2hFdGRfWkJUdmJWU1ZaWmJNcGVrbWNicnMtYzB0aWg5V0wzRW1Gb0ktSkNacnVyV3lKN2stazZGWXdnamt0VUU1X0ROdmNRem9qNHVuMU8tNi1KTkZLVUR4bnJLUEJLcTNpV2xna0pCUDRaRnNrT3BnVnk1VmtvWnpIdUZrRkRHc25qWjh1NFZCMXp3WGliSXZnQ3RXdGd5WFRTZzBVN3RCelZ1V3BoaHdrdV9XUQ?oc=5"
-        }
-      ],
+      "news": [],
       "announcements": [],
       "weight_pct": 0.67
     },
