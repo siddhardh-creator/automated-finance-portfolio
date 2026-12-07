@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 07 Dec 2026, 03:32 PM IST  |  **Market data as of:** 2026-12-07  |  **Start date:** 2026-10-16
+**Last updated:** 07 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-07  |  **Start date:** 2026-10-16
 
 **Snapshot type:** End-of-day final snapshot
 
@@ -12,14 +12,14 @@
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,62,29,482** |
-| Total P&L | **₹16,30,752 (+6.63%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹20,28,240 |
+| Current value | **₹2,62,31,392** |
+| Total P&L | **₹16,32,662 (+6.64%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹20,30,150 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | ₹20,780 (+0.08%) |
-| Nifty 50 since start (same money invested) | +12.32% |
-| Outperformance vs Nifty 50 | -5.69% |
+| Today's change | ₹22,690 (+0.09%) |
+| Nifty 50 since start (same money invested) | +12.64% |
+| Outperformance vs Nifty 50 | -6.00% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -31,16 +31,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,635.00 | ₹13,635.00 | ₹13,521.00 | +0.84% | ₹39,54,150 | 15.1% | ₹6,22,340 | +18.68% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹150.31 | ₹150.31 | ₹148.48 | +1.23% | ₹1,50,310 | 0.6% | ₹2,590 | +1.75% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,100.00 | ₹8,100.00 | ₹8,100.00 | +0.00% | ₹81,00,000 | 30.9% | ₹8,34,000 | +11.48% |
-| Linde India | 500 | ₹5,961.00 | ₹6,575.50 | ₹6,575.50 | ₹6,588.50 | -0.20% | ₹32,87,750 | 12.5% | ₹3,07,250 | +10.31% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹86.20 | ₹86.20 | ₹86.01 | +0.22% | ₹86,200 | 0.3% | ₹1,200 | +1.41% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹1,931.00 | ₹1,931.00 | ₹1,947.00 | -0.82% | ₹19,31,000 | 7.4% | ₹2,53,800 | +15.13% |
-| Bank of India | 1,000 | ₹131.33 | ₹175.09 | ₹175.09 | ₹168.59 | +3.86% | ₹1,75,090 | 0.7% | ₹43,760 | +33.32% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,402.50 | ₹1,402.50 | ₹1,400.80 | +0.12% | ₹14,02,500 | 5.3% | -₹36,700 | -2.55% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,591.00 | ₹13,591.00 | ₹13,521.00 | +0.52% | ₹39,41,390 | 15.0% | ₹6,09,580 | +18.30% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹150.20 | ₹150.20 | ₹148.48 | +1.16% | ₹1,50,200 | 0.6% | ₹2,480 | +1.68% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,110.00 | ₹8,110.00 | ₹8,100.00 | +0.12% | ₹81,10,000 | 30.9% | ₹8,44,000 | +11.62% |
+| Linde India | 500 | ₹5,961.00 | ₹6,573.50 | ₹6,573.50 | ₹6,588.50 | -0.23% | ₹32,86,750 | 12.5% | ₹3,06,250 | +10.28% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹86.48 | ₹86.48 | ₹86.01 | +0.55% | ₹86,480 | 0.3% | ₹1,480 | +1.74% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹1,936.70 | ₹1,936.70 | ₹1,947.00 | -0.53% | ₹19,36,700 | 7.4% | ₹2,59,500 | +15.47% |
+| Bank of India | 1,000 | ₹131.33 | ₹175.29 | ₹175.29 | ₹168.59 | +3.97% | ₹1,75,290 | 0.7% | ₹43,960 | +33.47% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,402.10 | ₹1,402.10 | ₹1,400.80 | +0.09% | ₹14,02,100 | 5.3% | -₹37,100 | -2.58% |
 
-**Best since buy:** Bank of India (+33.32%)  ·  **Worst since buy:** Jio Platforms (-2.55%)  ·  **Biggest mover today:** Bank of India (+3.86%)
+**Best since buy:** Bank of India (+33.47%)  ·  **Worst since buy:** Jio Platforms (-2.58%)  ·  **Biggest mover today:** Bank of India (+3.97%)
 
 ## Allocation
 
@@ -48,16 +48,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,41,35,460 | 53.9% |
+| Automobiles | ₹1,41,38,290 | 53.9% |
 | Cash | ₹71,42,482 | 27.2% |
-| Industrial Gases | ₹32,87,750 | 12.5% |
-| Telecom & Digital Services | ₹14,02,500 | 5.3% |
-| Financials | ₹1,75,090 | 0.7% |
-| Stationery & Writing Instruments | ₹86,200 | 0.3% |
+| Industrial Gases | ₹32,86,750 | 12.5% |
+| Telecom & Digital Services | ₹14,02,100 | 5.3% |
+| Financials | ₹1,75,290 | 0.7% |
+| Stationery & Writing Instruments | ₹86,480 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 07 Dec 2026, 03:32 PM IST)
+## Performance (as on 07 Dec 2026, 05:26 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -118,7 +118,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,635.00 | +0.84% | ₹13,447.00 - ₹13,698.00 | 227,665 | 736,220 | 0.31x | 34.80% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,591.00 | +0.52% | ₹13,447.00 - ₹13,698.00 | 243,544 | 736,220 | 0.33x | 34.76% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -149,7 +149,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹150.31 | +1.23% | ₹146.82 - ₹151.01 | 28,595,435 | 28,899,550 | 0.99x | 30.21% | ₹138.58 - ₹211.92 |
+| ₹150.20 | +1.16% | ₹146.82 - ₹151.01 | 28,854,539 | 28,899,550 | 1.0x | 30.15% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -164,11 +164,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Ashok Leyland to raise commercial vehicle prices by 2.5% from January](https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmk2SkQxaGxhSWdXeTlJaVdNTmpIY1RVREFQVU14cXdQcFRkOXNxaGM4NzY5X1ZQV1FfMjRuQll4ZThtRzF4Nm03a1M2ZjNSZWg5VnlYWTMzLXBVSjNZTllPcmhUSVdxNFB2YUtLZlJ4WGxXaDdleWZiRTljNGRKWVExbXh3MEQ0NDdRTjJNeVBhNDM3dE5feGNQUHpJb202M3M4ZEVHemM4ZnZqRnJ4SzRUSU9aRWFaU2xuNtIBwwFBVV95cUxNU3JvUVhBUnhWcWMwc1huRDBaNHA2XzhqczZrZWRRZ1B0WGdKQ25tT1I2SEFZalZSb2EzdGFBSGVMSHNZWGZaZjE4MzUzR3Rvc1lDbG9JaWtRVTZtMmVSQXNma2tzbFZzTElFaTJISkNsa0lKQ3pSbHNfQWNqZjBPcUFiYTZWUVBveHhrUXRDaHZ3ZnRsdGlfRUhmdW1UdjNsWlhPeVdrUFVoYndMLVdYVXJjMlNQaGctamRUZkxlR0xZZEE?oc=5) - _The Financial Express, 07 Dec 2026, 05:19 PM IST_
+- [Ashok Leyland to hike commercial vehicle prices by up to 2.5% from January 2027: Here’s how much you will pay](https://news.google.com/rss/articles/CBMigAJBVV95cUxQTnluRGlSMkgyMXB1am9GV3JaclhpUG9SMGhtYUh2TGVkdExtWTNjLUozeEVEX2dfcmp5Z0V1MjJkT1BBXzFwTmFtb09kX1hURDh2N0lrUDdhMmNGMkQtd0pkN2pnUzV2LV9oTzMwQi1iTFB2Y2FnWVhmaVFOdnZzTkUyMm50Y2U2NTUtV2lFRGZGQV91bURQNTRrV2RjUVZDUUc4UlFGOGZhZVUwNWtIWnBHWXNrNG1yV0xhcHEwZ2pqb1BfNE41RTNfXzBQdnRkNk9lTDgzbkNVOFBrTXpDVDlBOUhYWjF4RTVTV0k0c19LQ0kzcWM0NzlRV0ZXV2xt0gGAAkFVX3lxTFBOeW5EaVIySDIxcHVqb0ZXclpyWGlQb1IwaG1hSHZMZWR0TG1ZM2MtSjN4RURfZ19yanlnRXUyMmRPUEFfMXBOYW1vT2RfWFREOHY3SWtQN2EyY0YyRC13SmQ3amdTNXYtX2hPMzBCLWJMUHZjYWdZWGZpUU52dnNORTIybnRjZTY1NS1XaUVEZkZBX3VtRFA1NGtXZGNRVkNRRzhSUUY4ZmFlVTA1a0hacEdZc2s0bXJXTGFwcTBnampvUF80TjVFM19fMFB2dGQ2T2VMODNuQ1U4UGtNekNUOUE5SFhaMXhFNVNXSTRzX0tDSTNxYzQ3OVFXRldXbG0?oc=5) - _Livemint, 07 Dec 2026, 04:34 PM IST_
 - [Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years](https://news.google.com/rss/articles/CBMihwJBVV95cUxNNWZIdFJkV1hhTkJBWmRxREtUeVhmOUZGSDZZbmJFRE0yY1Ywd09DVTJFWlh5RXl1LV9XeWdhYkRmZ1RVWHdaUEtSV0Rsb2tEREMydXUwNXhfQk5DakhaU1FIMEF2NUpjaTZJcERKSGV4eXI2RThkN3FsUUxpaGQzN1Z5WTFPNkRURUZWWlFwckRuMnZpS3JDb0k3dVBsbkxwSU9fZzVTbVdWZWEtaVg2YjN1UE5UNFVuVVNobFltMW9jTC1CcGs3RFUyVzdKSHZPOUREZE10Q0hTN00yMDlrZ09jSUJneGNsS0s2Qi1tRnBfYmd6dzJ6MTQ5b20xNWZtZVIyemI5SQ?oc=5) - _The Economic Times, 07 Dec 2026, 11:35 AM IST_
 - [Ashok Leyland announces price increase across its MHCV and LCV range effective January 2027](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUFJuaTdmYkZnTlJUcEdQM1hWdDRrVFY4aXNWR0V2cmRqRlhNTWUyT21xN0JUekJuUktIdlE3ZE1lU2c1MW10STBPUElxTzZ5OG9URF9Gd2dRQklyeDZoWlJWdUNJX2FLeDZjUngzWF9NcjI1RlVISmQ3aVZfZFJBQnl2V3NwUW5ZOVJZUTdzc0RkdGNQTkhITno0MkluS1NmN2xiNEdobDVOQzVsSXdPSFNhWVZaMGl4X1BQNUVIak02TUNQXzA1bEE4ZU0wRmVwOXAwX09CZVZxVzFEX0NEd05oU1lWSUVEY0Z5VkpmVdIB9gFBVV95cUxNWk5BQUhyZU1mejJyd1o2LXJ3VzlId01IWk04cXlNWENBRU5zdnhuT0pBQ2x3MHlPaHpoZHRXeXU2OHIxYkc0M0NzZXJXcFd4eEl6bEE3RnVTVl85WEZXcnhiMHptQVVMc3BmTGlaNWVkbDg0dTNMSXVxNXViTjNjdjN0b0toS0YyNm5nWEpmWFlRLUZMRldyYTZVaDJXWkpaSXlvRXR2U2ZmaG10SHpJSTQzV05aaHhYTWVVR3BIblNxREZsTzN3bVdtNWxSRThDS0dWTEhJbU1LRVRteTd5YUFPaThoOFRjd2h6bEQ0Y08zX3FhQ2c?oc=5) - _BusinessLine, 07 Dec 2026, 11:31 AM IST_
-- [Ashok Leyland to hike commercial vehicle prices by up to 2.5% from January](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYkJGTXZrV21ya2l2ZzQ0NndIYlN2aE43TVludWo0ZUgtd05tS2hwVWlxaHpRc1FxRXlsVWVSTjNUdy0xM25lOFI1VVZFVks5bS1BbW5NRnpMZHBXX201MVA1ZnRTbUJCSWs1TnZIS2FxNTRJSVhyNllnX1JCNTZITzd2aFFPWXFsVFYzdEwyMFpSeVJEX2VBUmtLanl0dDA5Rzg2SXhfdGVZcTZIcERIZDdKSU1QWFNyazQ3TEl1RjFhX1dPRS1CcXpHa1BpX3dmYkNKWF9YTk54WjQ5aHZNV1NvcHZvd9IB6wFBVV95cUxPZEd4bEJIWW1rSGpMMHA1aHVJaUtubmJxTE1MMjdjN09VQmVVbktfNUdJcDIzOG82Wm5peFRLdzhKZEkzV2RxS2ZuYU1HSzJsMEE1c2J3OUx1UmdnLUZkMF9HdEJXRFZucVNpcW1mMWRYZnRZVEFPVDVxeVozTkxyWlFoSndpcUU2eHVMdjcwdVBtMGpsN1NQRC03R1hMcFJFZExicDNiNTFld2tIQzBIVGxfZUtjdmVlQXUzRVJLRlBQUHJkeTB1b0F6YkxybTJQX3k2N1VLd3lfXzVtRFJoWnJtZk5zOWVySGhz?oc=5) - _The Economic Times, 07 Dec 2026, 11:24 AM IST_
 - [Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur) - _Ashok Leyland (official newsroom), 23 Nov 2026_
-- [Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni Transport and Logistics](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics) - _Ashok Leyland (official newsroom), 17 Nov 2026_
 
 </details>
 
@@ -182,7 +182,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,100.00 | +0.00% | ₹8,040.00 - ₹8,220.00 | 384,749 | 718,481 | 0.54x | 26.02% | ₹6,586.00 - ₹8,336.00 |
+| ₹8,110.00 | +0.12% | ₹8,040.00 - ₹8,220.00 | 408,948 | 718,481 | 0.57x | 26.01% | ₹6,586.00 - ₹8,336.00 |
 
 **Research reports**
 
@@ -212,7 +212,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,575.50 | -0.20% | ₹6,555.50 - ₹6,626.50 | 11,409 | 48,501 | 0.24x | 42.37% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,573.50 | -0.23% | ₹6,555.50 - ₹6,626.50 | 11,407 | 48,501 | 0.24x | 42.38% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -240,7 +240,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹86.20 | +0.22% | ₹84.93 - ₹87.73 | 8,064 | 11,175 | 0.72x | 26.10% | ₹76.41 - ₹122.12 |
+| ₹86.48 | +0.55% | ₹84.93 - ₹87.73 | 8,060 | 11,175 | 0.72x | 26.23% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -268,7 +268,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,931.00 | -0.82% | ₹1,916.50 - ₹1,949.50 | 792,856 | 2,122,589 | 0.37x | 37.76% | ₹601.35 - ₹2,002.80 |
+| ₹1,936.70 | -0.53% | ₹1,916.50 - ₹1,949.50 | 802,417 | 2,122,589 | 0.38x | 37.64% | ₹601.35 - ₹2,002.80 |
 
 **Research reports**
 
@@ -298,7 +298,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹175.09 | +3.86% | ₹167.80 - ₹175.33 | 23,021,044 | 13,942,684 | 1.65x | 35.97% | ₹126.32 - ₹177.20 |
+| ₹175.29 | +3.97% | ₹167.80 - ₹175.33 | 23,174,264 | 13,942,684 | 1.66x | 36.09% | ₹126.32 - ₹177.20 |
 
 **Research reports**
 
@@ -328,7 +328,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,402.50 | +0.12% | ₹1,396.20 - ₹1,412.00 | 1,973,023 | 5,299,542 | 0.37x | 15.44% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,402.10 | +0.09% | ₹1,396.20 - ₹1,412.00 | 1,973,022 | 5,299,542 | 0.37x | 15.44% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
