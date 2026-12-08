@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 08 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-08  |  **Start date:** 2026-10-16
+**Last updated:** 08 Dec 2026, 08:43 PM IST  |  **Market data as of:** 2026-12-08  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,625.00 | ₹13,625.00 | ₹13,591.00 | +0.25% | ₹39,51,250 | 15.0% | ₹6,19,440 | +18.59% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹151.79 | ₹151.79 | ₹150.20 | +1.06% | ₹1,51,790 | 0.6% | ₹4,070 | +2.76% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,246.00 | ₹8,246.00 | ₹8,110.00 | +1.68% | ₹82,46,000 | 31.2% | ₹9,80,000 | +13.49% |
-| Linde India | 500 | ₹5,961.00 | ₹6,404.50 | ₹6,404.50 | ₹6,573.50 | -2.57% | ₹32,02,250 | 12.1% | ₹2,21,750 | +7.44% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹85.82 | ₹85.82 | ₹86.48 | -0.76% | ₹85,820 | 0.3% | ₹820 | +0.96% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,032.90 | ₹2,032.90 | ₹1,936.70 | +4.97% | ₹20,32,900 | 7.7% | ₹3,55,700 | +21.21% |
-| Bank of India | 1,000 | ₹131.33 | ₹176.07 | ₹176.07 | ₹175.29 | +0.44% | ₹1,76,070 | 0.7% | ₹44,740 | +34.07% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,403.10 | ₹1,403.10 | ₹1,402.10 | +0.07% | ₹14,03,100 | 5.3% | -₹36,100 | -2.51% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,625.00 | - | ₹13,591.00 | +0.25% | ₹39,51,250 | 15.0% | ₹6,19,440 | +18.59% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹151.79 | - | ₹150.20 | +1.06% | ₹1,51,790 | 0.6% | ₹4,070 | +2.76% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,246.00 | - | ₹8,110.00 | +1.68% | ₹82,46,000 | 31.2% | ₹9,80,000 | +13.49% |
+| Linde India | 500 | ₹5,961.00 | ₹6,404.50 | - | ₹6,573.50 | -2.57% | ₹32,02,250 | 12.1% | ₹2,21,750 | +7.44% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹85.82 | - | ₹86.48 | -0.76% | ₹85,820 | 0.3% | ₹820 | +0.96% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,032.90 | - | ₹1,936.70 | +4.97% | ₹20,32,900 | 7.7% | ₹3,55,700 | +21.21% |
+| Bank of India | 1,000 | ₹131.33 | ₹176.07 | - | ₹175.29 | +0.44% | ₹1,76,070 | 0.7% | ₹44,740 | +34.07% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,403.10 | - | ₹1,402.10 | +0.07% | ₹14,03,100 | 5.3% | -₹36,100 | -2.51% |
 
 **Best since buy:** Bank of India (+34.07%)  ·  **Worst since buy:** Jio Platforms (-2.51%)  ·  **Biggest mover today:** Ather Energy (+4.97%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 08 Dec 2026, 05:26 PM IST)
+## Performance (as on 08 Dec 2026, 08:43 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -284,7 +286,7 @@ _Research report coming soon._
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
 - [India’s blue-chip comeback may gather pace after RBI rate hike](https://www.thehindubusinessline.com/markets/indias-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike/article71789884.ece) - _BusinessLine, 08 Dec 2026, 09:22 AM IST_
-- [EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXZoZ3ZCa05RbVRQalhidmtjLWx5UXZ0LUR0MFhyUkFWRFJfaE82UzdUM2xVMW5HVmJ3Q0prUlpBMFlydnczUzktRFVGbUJFLWZZMGl0aGxCLWNPXzFHTndlTERkMVU4TS1rU2s5dFpYLWNJSjcyMFpfZ0ZiSUtiYmJNaHhNQmsweXBKRWpZanlPc0plMzBQMmRkZTl2Z1c4cklCdGFEWVhyRW04T21jeEthWUFycnJnOUMzLVN4b1dmUjlWV2ItdzZTWWVHUDJvalotYkNVLVBtelMwQUNFcEtPQ1FEa3kwZHVMMnFTcUNodG9YcER2MtIB_gFBVV95cUxOaHQ4aWRtV0RZUEV0MVVaRlduajA5by1CS1RMdFZ3Y3hRZGtDX2VOTnc4NEtTLUh3X2dsYWF3cXl0UzNGME85OEdFc3h1NVVzenJwN3RHZHZxb0t0UUw1a1p6SUF6d2RQRXFmYmpsNUNVUnRYcEFXVDJlSXprRC1zZ1Q5S3ljdXd0UG9RcnNxNXAtMlpUZFcyeDg0WFdIMmZfTFI4ajBybFhxcENJR3h6dlJzLTF2cjVpY3ptT2YxenU2Rmg3SHc2UGRnVzUwZGZFaHhULXV4UU42YjllR2RnUXNmYUJJZFVzWWRheUs1emJaTXRHak1GMFVMdmpzUQ?oc=5) - _Moneycontrol.com, 07 Dec 2026, 09:48 AM IST_
+- [EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target prices](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXZoZ3ZCa05RbVRQalhidmtjLWx5UXZ0LUR0MFhyUkFWRFJfaE82UzdUM2xVMW5HVmJ3Q0prUlpBMFlydnczUzktRFVGbUJFLWZZMGl0aGxCLWNPXzFHTndlTERkMVU4TS1rU2s5dFpYLWNJSjcyMFpfZ0ZiSUtiYmJNaHhNQmsweXBKRWpZanlPc0plMzBQMmRkZTl2Z1c4cklCdGFEWVhyRW04T21jeEthWUFycnJnOUMzLVN4b1dmUjlWV2ItdzZTWWVHUDJvalotYkNVLVBtelMwQUNFcEtPQ1FEa3kwZHVMMnFTcUNodG9YcER2Mg?oc=5) - _Moneycontrol.com, 07 Dec 2026, 09:48 AM IST_
 - [Ather sees global electric two-wheeler opportunity as Japan weighs transition](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbl82YWNwb0ZQWnRER3dPSVcybmdZV3RuRmZOdVd0a3pFeU1tV3VIek5JUl9nc3VBT1V4RVV6N1NHQ21uUDdaeVAzdldHcFdZWGhtM05JWHQxXzF3OXpMeVpkdTJzb3ZaZXBPczFiaFFvUERFejhtNGF4YUJ0N1pBTDhvaEJNRGRzelpYenNqQ3NTTXZOUDlELVZxYVI1a3UyVDVTZFoxc0JoVE1rd0dHd2kxbU9mUS1HUnA4N3ZMbF85Q1N6SUp4UmZBSHBVTl9rWUpOS3BiVmNONExp0gHjAUFVX3lxTFBCcWhIYkl6a3dtSmZVcW85YU1YOGJVT3RSTUxmQlR3NWVaZWY3OHRWZDItRUw5NUpBV0xrVDB6clczczRZbmJMVm14alpPQzdtblVxQ0pTOE1QZmUtQWI2U01VR2dLQ2xtOERCTDRxcGltLW1QZVhJVnA3QkFUYWs0UzhITksxZmJFblVGSlFCYVNYUmJGZWtJUTVFNk93T1hoZjdEOWl4Y25MYTMxcVpudmMtWnpjNTB1MGh0N1N1MDNCY0U2N0NJajEtY21yMElJVG1SOE9Md0dYUWJXcDBDMFZR?oc=5) - _BusinessLine, 06 Dec 2026, 09:09 PM IST_
 
 </details>
