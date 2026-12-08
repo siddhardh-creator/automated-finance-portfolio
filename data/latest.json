@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "08 Dec 2026, 01:32 PM IST",
+  "generated_at_ist": "08 Dec 2026, 02:32 PM IST",
   "as_of": "2026-12-08",
   "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
@@ -7,23 +7,23 @@
     "capital": 24598730.0,
     "initial_capital": 10000000,
     "invested": 17058760.0,
-    "holdings_value": 19290230.07,
+    "holdings_value": 19276350.02,
     "cash": 7142481.89,
-    "value": 26432711.96,
-    "pnl_inr": 1833981.96,
-    "pnl_pct": 7.46,
-    "unrealised_pnl_inr": 2231470.07,
+    "value": 26418831.91,
+    "pnl_inr": 1820101.91,
+    "pnl_pct": 7.4,
+    "unrealised_pnl_inr": 2217590.02,
     "realised_pnl_inr": -398488.11,
     "dividends_received_inr": 1000.0,
-    "day_pnl_inr": 204290.16,
-    "day_pnl_pct": 0.78,
+    "day_pnl_inr": 187440.11,
+    "day_pnl_pct": 0.71,
     "open_positions": 8
   },
   "benchmark": {
     "name": "Nifty 50",
-    "close": 25997.5,
-    "return_pct": 12.97,
-    "day_change_pct": 0.29
+    "close": 25988.75,
+    "return_pct": 12.93,
+    "day_change_pct": 0.26
   },
   "stocks": [
     {
@@ -36,24 +36,24 @@
       "first_buy": "2026-10-16",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 13763.0,
+        "close": 13760.0,
         "prev_close": 13591.0,
-        "day_change_pct": 1.27,
+        "day_change_pct": 1.24,
         "open": 13591.0,
         "high": 13847.0,
         "low": 13591.0,
         "intraday_range_pct": 1.88,
-        "volume": 223750,
+        "volume": 247605,
         "avg_volume_20d": 687822,
-        "volume_vs_avg": 0.33,
-        "volatility_20d_annualised_pct": 34.88,
+        "volume_vs_avg": 0.36,
+        "volatility_20d_annualised_pct": 34.87,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
         "shares": 290,
         "base_price": 11489.0,
-        "market_value": 3991270.0,
-        "pnl_inr": 659460.0,
-        "pnl_pct": 19.79
+        "market_value": 3990400.0,
+        "pnl_inr": 658590.0,
+        "pnl_pct": 19.77
       },
       "news": [
         {
@@ -82,24 +82,24 @@
       "first_buy": "2026-10-19",
       "dividends_received_inr": 1000.0,
       "metrics": {
-        "close": 151.16,
+        "close": 151.88,
         "prev_close": 150.2,
-        "day_change_pct": 0.64,
+        "day_change_pct": 1.12,
         "open": 151.2,
         "high": 152.47,
         "low": 150.74,
         "intraday_range_pct": 1.15,
-        "volume": 9215718,
+        "volume": 10806586,
         "avg_volume_20d": 25382682,
-        "volume_vs_avg": 0.36,
-        "volatility_20d_annualised_pct": 29.85,
+        "volume_vs_avg": 0.43,
+        "volatility_20d_annualised_pct": 30.16,
         "high_52w": 211.92,
         "low_52w": 138.58,
         "shares": 1000,
         "base_price": 147.72,
-        "market_value": 151160.0,
-        "pnl_inr": 3440.0,
-        "pnl_pct": 2.33
+        "market_value": 151880.0,
+        "pnl_inr": 4160.0,
+        "pnl_pct": 2.82
       },
       "news": [
         {
@@ -146,24 +146,24 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 8220.0,
-        "prev_close": 8100.0,
-        "day_change_pct": 1.48,
+        "close": 8235.0,
+        "prev_close": 8110.0,
+        "day_change_pct": 1.54,
         "open": 8180.0,
         "high": 8285.0,
         "low": 8160.0,
         "intraday_range_pct": 1.54,
-        "volume": 301613,
-        "avg_volume_20d": 718481,
-        "volume_vs_avg": 0.42,
-        "volatility_20d_annualised_pct": 26.35,
+        "volume": 333991,
+        "avg_volume_20d": 689637,
+        "volume_vs_avg": 0.48,
+        "volatility_20d_annualised_pct": 26.19,
         "high_52w": 8336.0,
         "low_52w": 6586.0,
         "shares": 1000,
         "base_price": 7266.0,
-        "market_value": 8220000.0,
-        "pnl_inr": 954000.0,
-        "pnl_pct": 13.13
+        "market_value": 8235000.0,
+        "pnl_inr": 969000.0,
+        "pnl_pct": 13.34
       },
       "news": [
         {
@@ -186,7 +186,7 @@
         }
       ],
       "announcements": [],
-      "weight_pct": 31.1
+      "weight_pct": 31.17
     },
     {
       "key": "linde",
@@ -198,28 +198,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 6477.5,
-        "prev_close": 6588.5,
-        "day_change_pct": -1.68,
+        "close": 6431.0,
+        "prev_close": 6573.5,
+        "day_change_pct": -2.17,
         "open": 6563.0,
         "high": 6610.0,
-        "low": 6440.5,
-        "intraday_range_pct": 2.57,
-        "volume": 18967,
-        "avg_volume_20d": 48501,
-        "volume_vs_avg": 0.39,
-        "volatility_20d_annualised_pct": 42.9,
+        "low": 6428.5,
+        "intraday_range_pct": 2.76,
+        "volume": 23699,
+        "avg_volume_20d": 47536,
+        "volume_vs_avg": 0.5,
+        "volatility_20d_annualised_pct": 28.92,
         "high_52w": 7847.5,
         "low_52w": 5632.5,
         "shares": 500,
         "base_price": 5961.0,
-        "market_value": 3238750.0,
-        "pnl_inr": 258250.0,
-        "pnl_pct": 8.66
+        "market_value": 3215500.0,
+        "pnl_inr": 235000.0,
+        "pnl_pct": 7.88
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 12.25
+      "weight_pct": 12.17
     },
     {
       "key": "linc",
@@ -231,24 +231,24 @@
       "first_buy": "2026-10-22",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 86.12,
-        "prev_close": 86.01,
-        "day_change_pct": 0.13,
+        "close": 86.5,
+        "prev_close": 86.48,
+        "day_change_pct": 0.02,
         "open": 87.0,
         "high": 87.0,
         "low": 85.31,
-        "intraday_range_pct": 1.96,
-        "volume": 2275,
-        "avg_volume_20d": 11175,
-        "volume_vs_avg": 0.2,
-        "volatility_20d_annualised_pct": 26.07,
+        "intraday_range_pct": 1.95,
+        "volume": 2675,
+        "avg_volume_20d": 10411,
+        "volume_vs_avg": 0.26,
+        "volatility_20d_annualised_pct": 17.72,
         "high_52w": 122.12,
         "low_52w": 76.41,
         "shares": 1000,
         "base_price": 85.0,
-        "market_value": 86120.0,
-        "pnl_inr": 1120.0,
-        "pnl_pct": 1.32
+        "market_value": 86500.0,
+        "pnl_inr": 1500.0,
+        "pnl_pct": 1.76
       },
       "news": [],
       "announcements": [],
@@ -264,24 +264,24 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 2026.8,
+        "close": 2017.9,
         "prev_close": 1936.7,
-        "day_change_pct": 4.65,
+        "day_change_pct": 4.19,
         "open": 1936.7,
         "high": 2040.0,
         "low": 1932.6,
         "intraday_range_pct": 5.55,
-        "volume": 2253288,
+        "volume": 2430243,
         "avg_volume_20d": 1846275,
-        "volume_vs_avg": 1.22,
-        "volatility_20d_annualised_pct": 39.95,
-        "high_52w": 2026.8,
+        "volume_vs_avg": 1.32,
+        "volatility_20d_annualised_pct": 39.36,
+        "high_52w": 2017.9,
         "low_52w": 601.35,
         "shares": 1000,
         "base_price": 1677.2,
-        "market_value": 2026800.05,
-        "pnl_inr": 349600.05,
-        "pnl_pct": 20.84
+        "market_value": 2017900.02,
+        "pnl_inr": 340700.02,
+        "pnl_pct": 20.31
       },
       "news": [
         {
@@ -289,10 +289,22 @@
           "source": "BusinessLine",
           "published": "08 Dec 2026, 09:22 AM IST",
           "link": "https://www.thehindubusinessline.com/markets/indias-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike/article71789884.ece"
+        },
+        {
+          "title": "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...",
+          "source": "Moneycontrol.com",
+          "published": "07 Dec 2026, 09:48 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXZoZ3ZCa05RbVRQalhidmtjLWx5UXZ0LUR0MFhyUkFWRFJfaE82UzdUM2xVMW5HVmJ3Q0prUlpBMFlydnczUzktRFVGbUJFLWZZMGl0aGxCLWNPXzFHTndlTERkMVU4TS1rU2s5dFpYLWNJSjcyMFpfZ0ZiSUtiYmJNaHhNQmsweXBKRWpZanlPc0plMzBQMmRkZTl2Z1c4cklCdGFEWVhyRW04T21jeEthWUFycnJnOUMzLVN4b1dmUjlWV2ItdzZTWWVHUDJvalotYkNVLVBtelMwQUNFcEtPQ1FEa3kwZHVMMnFTcUNodG9YcER2MtIB_gFBVV95cUxOaHQ4aWRtV0RZUEV0MVVaRlduajA5by1CS1RMdFZ3Y3hRZGtDX2VOTnc4NEtTLUh3X2dsYWF3cXl0UzNGME85OEdFc3h1NVVzenJwN3RHZHZxb0t0UUw1a1p6SUF6d2RQRXFmYmpsNUNVUnRYcEFXVDJlSXprRC1zZ1Q5S3ljdXd0UG9RcnNxNXAtMlpUZFcyeDg0WFdIMmZfTFI4ajBybFhxcENJR3h6dlJzLTF2cjVpY3ptT2YxenU2Rmg3SHc2UGRnVzUwZGZFaHhULXV4UU42YjllR2RnUXNmYUJJZFVzWWRheUs1emJaTXRHak1GMFVMdmpzUQ?oc=5"
+        },
+        {
+          "title": "Ather sees global electric two-wheeler opportunity as Japan weighs transition",
+          "source": "BusinessLine",
+          "published": "06 Dec 2026, 09:09 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbl82YWNwb0ZQWnRER3dPSVcybmdZV3RuRmZOdVd0a3pFeU1tV3VIek5JUl9nc3VBT1V4RVV6N1NHQ21uUDdaeVAzdldHcFdZWGhtM05JWHQxXzF3OXpMeVpkdTJzb3ZaZXBPczFiaFFvUERFejhtNGF4YUJ0N1pBTDhvaEJNRGRzelpYenNqQ3NTTXZOUDlELVZxYVI1a3UyVDVTZFoxc0JoVE1rd0dHd2kxbU9mUS1HUnA4N3ZMbF85Q1N6SUp4UmZBSHBVTl9rWUpOS3BiVmNONExp0gHjAUFVX3lxTFBCcWhIYkl6a3dtSmZVcW85YU1YOGJVT3RSTUxmQlR3NWVaZWY3OHRWZDItRUw5NUpBV0xrVDB6clczczRZbmJMVm14alpPQzdtblVxQ0pTOE1QZmUtQWI2U01VR2dLQ2xtOERCTDRxcGltLW1QZVhJVnA3QkFUYWs0UzhITksxZmJFblVGSlFCYVNYUmJGZWtJUTVFNk93T1hoZjdEOWl4Y25MYTMxcVpudmMtWnpjNTB1MGh0N1N1MDNCY0U2N0NJajEtY21yMElJVG1SOE9Md0dYUWJXcDBDMFZR?oc=5"
         }
       ],
       "announcements": [],
-      "weight_pct": 7.67
+      "weight_pct": 7.64
     },
     {
       "key": "boi",
@@ -304,28 +316,28 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 175.73,
+        "close": 176.67,
         "prev_close": 175.29,
-        "day_change_pct": 0.25,
+        "day_change_pct": 0.79,
         "open": 175.51,
         "high": 183.47,
         "low": 174.85,
         "intraday_range_pct": 4.92,
-        "volume": 23179729,
+        "volume": 24264468,
         "avg_volume_20d": 14753306,
-        "volume_vs_avg": 1.57,
-        "volatility_20d_annualised_pct": 35.84,
+        "volume_vs_avg": 1.64,
+        "volatility_20d_annualised_pct": 35.69,
         "high_52w": 177.2,
         "low_52w": 126.32,
         "shares": 1000,
         "base_price": 131.33,
-        "market_value": 175730.0,
-        "pnl_inr": 44400.0,
-        "pnl_pct": 33.81
+        "market_value": 176670.0,
+        "pnl_inr": 45340.0,
+        "pnl_pct": 34.52
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 0.66
+      "weight_pct": 0.67
     },
     {
       "key": "jpl",
@@ -337,106 +349,125 @@
       "first_buy": "2026-11-04",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 1400.4,
+        "close": 1402.5,
         "prev_close": 1402.1,
-        "day_change_pct": -0.12,
+        "day_change_pct": 0.03,
         "open": 1404.1,
         "high": 1407.0,
         "low": 1394.6,
         "intraday_range_pct": 0.88,
-        "volume": 1064083,
+        "volume": 1343363,
         "avg_volume_20d": 5212486,
-        "volume_vs_avg": 0.2,
-        "volatility_20d_annualised_pct": 15.19,
+        "volume_vs_avg": 0.26,
+        "volatility_20d_annualised_pct": 15.18,
         "high_52w": 1437.4,
         "low_52w": 1369.1,
         "shares": 1000,
         "base_price": 1439.2,
-        "market_value": 1400400.02,
-        "pnl_inr": -38799.98,
-        "pnl_pct": -2.7
+        "market_value": 1402500.0,
+        "pnl_inr": -36700.0,
+        "pnl_pct": -2.55
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail weakness",
+          "source": "Moneycontrol.com",
+          "published": "07 Dec 2026, 11:56 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW93NmR3ODNnSUthVnA0Zm1jMm5qMWdqa2RnbFJTT3diYmUwejZIT3NkT1FWWXhSX2dnYktmR09MV19Lc09hMW5weTJXeDZyZmRubllTWGIzYi1WVnJIQ0JVSDNIanVJVTF6SDBMS0lZcFRSQV9HdThTZ2tjR0FlN1d5ZGwzQmFod0xHa0s1Z0RtM1loMVpzUEVCa0hjamY2bERGbXhFc0UySGMteFBVZXAxWHQycy1nakdlODg1b3IzallQVThVZlpLNzc2a2ZHQ0VXQWdQVEhFMnY3ZlluQU55cGJTOHNBVVVWYTIySDgtRGZZUVl0SGRITGgzZw?oc=5"
+        },
+        {
+          "title": "Stock Picks Today: Eternal, Poonawalla Fincorp, Syrma, Jio Platforms, Adani Ports And More On Brokerages' Radar",
+          "source": "NDTV Profit",
+          "published": "07 Dec 2026, 06:44 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQSFJYdVRRV05lc1B1R0xDTWNGV29MR0I3bVlkc2t1aVlvNHpVMXFPRmFnNV9qSG5XMHJ6UDJqYlVWLXBYdUdhUzR4Q1pyU3VIUW1MaDNSOHFKNDFHeFB2bWNySnpaN2czVW5TdnM0bW5wcm8wZEV3aWtYbW51TUhEdUM1dUZqVFc2eUFsVlJqbDltUUJIbGNDSGlZQXNwNEM0b19WZi1Wdy1LanZDZVlDaEZfamFBMHhxQ3gzMlFJc1lrc3VCZDlVeFU3X2NjNnlpWTFkT0pLSWlSZWVWSU1ROXlJc05xc3FabWZ6LXpEZ3hKV2JfOHUxaXVjV1pOaHJvcm9NMXhkcFgyN3p6WUdYb0VyOEV0Sl8xQzdZNFNUb9IBpwJBVV95cUxNOENueDFwTEVUYWlPTjJSQTAxZGF1cVl4VXdDYnFETVBFMDltMVk3RVdYRTYtYXVxY1A4Zkd4cUFIN1NDTENTcDdKcTBzS09PYTJ0b1VMZ29DWXltaktzRkxqaWNCTjZ6bm1lUU5Vb0JCOFhrWXZqSnctUldNelJTZ3JBRWVCSWhmV3AwdldRQnhfalBwZW9zcFE4eG9DMGxOTWNWMnNPMkd2T0JtTEUyc1ozUmRieXZ2OExFZ0piMVo2VkoxZGd4ZVNPOXlnc1IwZzlnS3oxS2RNc1JFbWppQU12MExIZFJCSWJVelF3Zi1ENlRPZ1dNS1BoaEVZUUZlOEpnT09oTWo1OUdHaERENjBVUjAyZUtHUlM5SGNBV1BfamZDRkJB?oc=5"
+        },
+        {
+          "title": "Jio Platforms share price target: Jefferies, Morgan Stanley: Mukesh Ambani stock gets buy calls, up 25% from IPO price",
+          "source": "Livemint",
+          "published": "05 Dec 2026, 04:10 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRVBuWFh5OVo5SDlGZXZ2LVZyM3JnSmNlV3dRLTBfTXplZDVyUS1Kd0EweUFfZzZwOEYtU0VidlotcFpsR0VfVklUUktKS0NpTDl1MlhsdElQZW9xTTRkc1ItWjhEbkxkVnBLOW1abTFibXhta0lOdFNrSENBd2xuSmpGZm1UV2JJU3dvZzhkVi0tcERsWi0wQmlMaFBzc1Fvai0tSk11Wm94eHhDN0QtOXJfMVNPMG95cC1ZU19WanA5SFpLZEpRdFJJX0h3dlNJOG42cUozajZQbmEzbUdlS2VwR2VXYmZtTUdoY2MwUVN4THFCdlNlbHdaY0cySUxVSnJnNldhNE1hUjZNQ1hXT9IBlgJBVV95cUxQbzh0clBwWEFSQ2NaTGozTDB0RDlyXzF0QUNhRTd6akViUTBuWG1tODB4dGtUb2xuUXBEN19mZVJfdWJXZk1jclRIZHg5cmlQMG1GcXpRekxvdUx4eENndXg2M3NpNjBSdE44bE1ZbjVXUmROR0E0aEJ0dGhfVTA2bmxRZmI0Wm0wNUlnTG1xVzZaUUxWV3Rac3R3NzdVbWJqWDdZeWZWOUctRXZPNTFmamlTWElGRFllQnJYYVR0SFlkY1BVRzduTG9RU25ZQWlHOWFxcWNJWGVINk5NcnRNbDA5VGN1NlA3bVFlenNxN2hjdTZ5MjYwRHNUMDdNZWpEenhwUDRELTg0dWEzNGV6X0U1dEZ5Zw?oc=5"
+        }
+      ],
       "announcements": [],
-      "weight_pct": 5.3
+      "weight_pct": 5.31
     }
   ],
   "allocation_by_sector": [
     {
       "sector": "Automobiles",
-      "value": 14389230.05,
-      "weight_pct": 54.44
+      "value": 14395180.02,
+      "weight_pct": 54.49
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.02
+      "weight_pct": 27.04
     },
     {
       "sector": "Industrial Gases",
-      "value": 3238750.0,
-      "weight_pct": 12.25
+      "value": 3215500.0,
+      "weight_pct": 12.17
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1400400.02,
-      "weight_pct": 5.3
+      "value": 1402500.0,
+      "weight_pct": 5.31
     },
     {
       "sector": "Financials",
-      "value": 175730.0,
-      "weight_pct": 0.66
+      "value": 176670.0,
+      "weight_pct": 0.67
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 86120.0,
+      "value": 86500.0,
       "weight_pct": 0.33
     }
   ],
   "sectors": [
     {
       "sector": "Automobiles",
-      "value": 14389230.05,
-      "weight_pct": 54.44
+      "value": 14395180.02,
+      "weight_pct": 54.49
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.02
+      "weight_pct": 27.04
     },
     {
       "sector": "Industrial Gases",
-      "value": 3238750.0,
-      "weight_pct": 12.25
+      "value": 3215500.0,
+      "weight_pct": 12.17
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1400400.02,
-      "weight_pct": 5.3
+      "value": 1402500.0,
+      "weight_pct": 5.31
     },
     {
       "sector": "Financials",
-      "value": 175730.0,
-      "weight_pct": 0.66
+      "value": 176670.0,
+      "weight_pct": 0.67
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 86120.0,
+      "value": 86500.0,
       "weight_pct": 0.33
     }
   ],
   "performers": {
     "best_since_buy": {
       "name": "Bank of India",
-      "pct": 33.81
+      "pct": 34.52
     },
     "worst_since_buy": {
       "name": "Jio Platforms",
-      "pct": -2.7
+      "pct": -2.55
     },
     "top_mover_today": {
       "name": "Ather Energy",
-      "pct": 4.65
+      "pct": 4.19
     }
   },
   "transactions": [
