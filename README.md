@@ -2,11 +2,9 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 09 Dec 2026, 02:32 PM IST  |  **Market data as of:** 2026-12-09  |  **Start date:** 2026-10-16
+**Last updated:** 09 Dec 2026, 03:32 PM IST  |  **Market data as of:** 2026-12-09  |  **Start date:** 2026-10-16
 
-**Snapshot type:** Live intraday snapshot
-
-_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
+**Snapshot type:** End-of-day final snapshot
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -14,14 +12,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,62,66,112** |
-| Total P&L | **₹16,67,382 (+6.78%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹20,64,870 |
+| Current value | **₹2,62,70,812** |
+| Total P&L | **₹16,72,082 (+6.80%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹20,69,570 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | -₹1,25,550 (-0.48%) |
-| Nifty 50 since start (same money invested) | +12.56% |
-| Outperformance vs Nifty 50 | -5.78% |
+| Today's change | -₹1,20,850 (-0.46%) |
+| Nifty 50 since start (same money invested) | +12.60% |
+| Outperformance vs Nifty 50 | -5.80% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +31,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,520.00 | - | ₹13,625.00 | -0.77% | ₹39,20,800 | 14.9% | ₹5,88,990 | +17.68% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹150.36 | - | ₹151.79 | -0.94% | ₹1,50,360 | 0.6% | ₹2,640 | +1.79% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,207.00 | - | ₹8,246.00 | -0.47% | ₹82,07,000 | 31.2% | ₹9,41,000 | +12.95% |
-| Linde India | 500 | ₹5,961.00 | ₹6,352.00 | - | ₹6,404.50 | -0.82% | ₹31,76,000 | 12.1% | ₹1,95,500 | +6.56% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹85.25 | - | ₹85.82 | -0.66% | ₹85,250 | 0.3% | ₹250 | +0.29% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,008.50 | - | ₹2,032.90 | -1.20% | ₹20,08,500 | 7.7% | ₹3,31,300 | +19.75% |
-| Bank of India | 1,000 | ₹131.33 | ₹180.72 | - | ₹176.07 | +2.64% | ₹1,80,720 | 0.7% | ₹49,390 | +37.61% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,395.00 | - | ₹1,403.10 | -0.58% | ₹13,95,000 | 5.3% | -₹44,200 | -3.07% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,542.00 | ₹13,542.00 | ₹13,625.00 | -0.61% | ₹39,27,180 | 14.9% | ₹5,95,370 | +17.87% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹150.17 | ₹150.17 | ₹151.79 | -1.07% | ₹1,50,170 | 0.6% | ₹2,450 | +1.66% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,207.00 | ₹8,207.00 | ₹8,246.00 | -0.47% | ₹82,07,000 | 31.2% | ₹9,41,000 | +12.95% |
+| Linde India | 500 | ₹5,961.00 | ₹6,355.00 | ₹6,355.00 | ₹6,404.50 | -0.77% | ₹31,77,500 | 12.1% | ₹1,97,000 | +6.61% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹86.01 | ₹86.01 | ₹85.82 | +0.22% | ₹86,010 | 0.3% | ₹1,010 | +1.19% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,007.70 | ₹2,007.70 | ₹2,032.90 | -1.24% | ₹20,07,700 | 7.6% | ₹3,30,500 | +19.71% |
+| Bank of India | 1,000 | ₹131.33 | ₹180.77 | ₹180.77 | ₹176.07 | +2.67% | ₹1,80,770 | 0.7% | ₹49,440 | +37.65% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,392.00 | ₹1,392.00 | ₹1,403.10 | -0.79% | ₹13,92,000 | 5.3% | -₹47,200 | -3.28% |
 
-**Best since buy:** Bank of India (+37.61%)  ·  **Worst since buy:** Jio Platforms (-3.07%)  ·  **Biggest mover today:** Bank of India (+2.64%)
+**Best since buy:** Bank of India (+37.65%)  ·  **Worst since buy:** Jio Platforms (-3.28%)  ·  **Biggest mover today:** Bank of India (+2.67%)
 
 ## Allocation
 
@@ -50,16 +48,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,42,86,660 | 54.4% |
+| Automobiles | ₹1,42,92,050 | 54.4% |
 | Cash | ₹71,42,482 | 27.2% |
-| Industrial Gases | ₹31,76,000 | 12.1% |
-| Telecom & Digital Services | ₹13,95,000 | 5.3% |
-| Financials | ₹1,80,720 | 0.7% |
-| Stationery & Writing Instruments | ₹85,250 | 0.3% |
+| Industrial Gases | ₹31,77,500 | 12.1% |
+| Telecom & Digital Services | ₹13,92,000 | 5.3% |
+| Financials | ₹1,80,770 | 0.7% |
+| Stationery & Writing Instruments | ₹86,010 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 09 Dec 2026, 02:32 PM IST)
+## Performance (as on 09 Dec 2026, 03:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +118,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,520.00 | -0.77% | ₹13,484.00 - ₹13,659.00 | 201,205 | 659,665 | 0.31x | 34.72% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,542.00 | -0.61% | ₹13,484.00 - ₹13,659.00 | 293,666 | 659,665 | 0.45x | 34.66% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -149,7 +147,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹150.36 | -0.94% | ₹150.13 - ₹151.74 | 8,249,974 | 24,636,984 | 0.33x | 28.97% | ₹138.58 - ₹211.92 |
+| ₹150.17 | -1.07% | ₹149.90 - ₹151.74 | 11,854,404 | 24,636,984 | 0.48x | 28.98% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -182,7 +180,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,207.00 | -0.47% | ₹8,110.00 - ₹8,244.00 | 335,418 | 690,976 | 0.49x | 26.25% | ₹6,586.00 - ₹8,336.00 |
+| ₹8,207.00 | -0.47% | ₹8,110.00 - ₹8,244.00 | 404,347 | 690,976 | 0.59x | 26.25% | ₹6,586.00 - ₹8,336.00 |
 
 **Research reports**
 
@@ -212,7 +210,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,352.00 | -0.82% | ₹6,345.50 - ₹6,452.00 | 13,518 | 34,088 | 0.4x | 29.27% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,355.00 | -0.77% | ₹6,345.50 - ₹6,452.00 | 16,619 | 34,088 | 0.49x | 29.26% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -240,7 +238,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹85.25 | -0.66% | ₹85.25 - ₹86.55 | 1,720 | 8,502 | 0.2x | 17.43% | ₹76.41 - ₹122.12 |
+| ₹86.01 | +0.22% | ₹85.25 - ₹86.55 | 2,301 | 8,502 | 0.27x | 17.37% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -268,7 +266,36 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,008.50 | -1.20% | ₹1,988.50 - ₹2,063.60 | 1,664,166 | 1,874,059 | 0.89x | 40.45% | ₹601.35 - ₹2,032.90 |
+| ₹2,007.70 | -1.24% | ₹1,988.50 - ₹2,063.60 | 2,034,440 | 1,874,059 | 1.09x | 40.47% | ₹601.35 - ₹2,032.90 |
+
+**Research reports**
+
+_Research report coming soon._
+
+<details><summary><b>Official company announcements (BSE)</b></summary>
+
+- No recent filings fetched; see the link above for the full list.
+
+</details>
+
+<details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
+
+- [EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXZoZ3ZCa05RbVRQalhidmtjLWx5UXZ0LUR0MFhyUkFWRFJfaE82UzdUM2xVMW5HVmJ3Q0prUlpBMFlydnczUzktRFVGbUJFLWZZMGl0aGxCLWNPXzFHTndlTERkMVU4TS1rU2s5dFpYLWNJSjcyMFpfZ0ZiSUtiYmJNaHhNQmsweXBKRWpZanlPc0plMzBQMmRkZTl2Z1c4cklCdGFEWVhyRW04T21jeEthWUFycnJnOUMzLVN4b1dmUjlWV2ItdzZTWWVHUDJvalotYkNVLVBtelMwQUNFcEtPQ1FEa3kwZHVMMnFTcUNodG9YcER2MtIB_gFBVV95cUxOaHQ4aWRtV0RZUEV0MVVaRlduajA5by1CS1RMdFZ3Y3hRZGtDX2VOTnc4NEtTLUh3X2dsYWF3cXl0UzNGME85OEdFc3h1NVVzenJwN3RHZHZxb0t0UUw1a1p6SUF6d2RQRXFmYmpsNUNVUnRYcEFXVDJlSXprRC1zZ1Q5S3ljdXd0UG9RcnNxNXAtMlpUZFcyeDg0WFdIMmZfTFI4ajBybFhxcENJR3h6dlJzLTF2cjVpY3ptT2YxenU2Rmg3SHc2UGRnVzUwZGZFaHhULXV4UU42YjllR2RnUXNmYUJJZFVzWWRheUs1emJaTXRHak1GMFVMdmpzUQ?oc=5) - _Moneycontrol.com, 07 Dec 2026, 09:48 AM IST_
+- [Ather sees global electric two-wheeler opportunity as Japan weighs transition](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbl82YWNwb0ZQWnRER3dPSVcybmdZV3RuRmZOdVd0a3pFeU1tV3VIek5JUl9nc3VBT1V4RVV6N1NHQ21uUDdaeVAzdldHcFdZWGhtM05JWHQxXzF3OXpMeVpkdTJzb3ZaZXBPczFiaFFvUERFejhtNGF4YUJ0N1pBTDhvaEJNRGRzelpYenNqQ3NTTXZOUDlELVZxYVI1a3UyVDVTZFoxc0JoVE1rd0dHd2kxbU9mUS1HUnA4N3ZMbF85Q1N6SUp4UmZBSHBVTl9rWUpOS3BiVmNONExp0gHjAUFVX3lxTFBCcWhIYkl6a3dtSmZVcW85YU1YOGJVT3RSTUxmQlR3NWVaZWY3OHRWZDItRUw5NUpBV0xrVDB6clczczRZbmJMVm14alpPQzdtblVxQ0pTOE1QZmUtQWI2U01VR2dLQ2xtOERCTDRxcGltLW1QZVhJVnA3QkFUYWs0UzhITksxZmJFblVGSlFCYVNYUmJGZWtJUTVFNk93T1hoZjdEOWl4Y25MYTMxcVpudmMtWnpjNTB1MGh0N1N1MDNCY0U2N0NJajEtY21yMElJVG1SOE9Md0dYUWJXcDBDMFZR?oc=5) - _BusinessLine, 06 Dec 2026, 09:09 PM IST_
+
+</details>
+
+---
+
+### Bank of India  _(Financials)_
+
+![Bank of India chart](charts/boi.png)
+
+[Google Finance](https://www.google.com/finance/quote/BANKINDIA:NSE) · [All BSE announcements](https://www.bseindia.com/corporates/ann.html?scrip=532149)
+
+| Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| ₹180.77 | +2.67% | ₹176.31 - ₹184.00 | 17,541,988 | 15,855,300 | 1.11x | 33.92% | ₹126.32 - ₹180.77 |
 
 **Research reports**
 
@@ -288,34 +315,6 @@ _Research report coming soon._
 
 ---
 
-### Bank of India  _(Financials)_
-
-![Bank of India chart](charts/boi.png)
-
-[Google Finance](https://www.google.com/finance/quote/BANKINDIA:NSE) · [All BSE announcements](https://www.bseindia.com/corporates/ann.html?scrip=532149)
-
-| Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
-|---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹180.72 | +2.64% | ₹176.31 - ₹184.00 | 15,099,502 | 15,855,300 | 0.95x | 33.90% | ₹126.32 - ₹180.72 |
-
-**Research reports**
-
-_Research report coming soon._
-
-<details><summary><b>Official company announcements (BSE)</b></summary>
-
-- No recent filings fetched; see the link above for the full list.
-
-</details>
-
-<details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
-
-- [Union Bank of India ordered to pay man ₹2.15 lakh for failing to return property papers after loan closure](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbExjV0gtSmRhUmYxeGlvSlNoeWphM0NMOWREOVMyRjNYcF9rZDhRMGVuRTMtSlRtc2ZZdTFvRGQ0bDd3ZTZNWXZnMXhmUGRqUGVCai14VlROUEdPMzlvN1dzNTNqbWpaT1hZTjBRV0F4RmkyZkhVdUFvVE43WkhVT2txT01Ea3hMVnRTbXhjdjIyRXVpMWp6UXpkTk1KN0VFaTUtRzQzMVlaODdMVjJqWkQxd1BXOTh2b2doamNnWlBDck1fczg5TzA3ZEhuLVR4aHZJNWR3TWI2UndsTWRFcERNXy3SAeoBQVVfeXFMTUhRNFltZjVVbE5nQkszVUp1eEpiS1NNV1JoQlJiSGh4ZUNzZlVXN0pIYnNFeE5VT3gyZHlodEdFUVBRQ0c1dkdJQ3k3TnhlOE1LS3l0R1pDYzZicWZzdmZCRWE0Y1R0em1fSXkybXBvUEp0YTA4Y1JwWERCQWQ4S200OFBWQ0Z4SGYyOFpwUmxZUEpLZ3VVaTlTcXVwRWkyT09lZEg2LUdxLXVVXzhybzh4R0xYUEkxRkkzaWNJT29UVTBWWUhqNldUWEFNaHEydjNCWlgzZThFVTJoSHFjUERKMVJUaFNBSFh3?oc=5) - _Livemint, 08 Dec 2026, 06:32 PM IST_
-
-</details>
-
----
-
 ### Jio Platforms  _(Telecom & Digital Services)_
 
 ![Jio Platforms chart](charts/jpl.png)
@@ -324,7 +323,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,395.00 | -0.58% | ₹1,392.00 - ₹1,406.70 | 2,099,690 | 5,061,543 | 0.41x | 15.21% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,392.00 | -0.79% | ₹1,392.00 - ₹1,406.70 | 3,162,770 | 5,061,543 | 0.62x | 15.33% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
