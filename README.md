@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 09 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-09  |  **Start date:** 2026-10-16
+**Last updated:** 09 Dec 2026, 11:11 PM IST  |  **Market data as of:** 2026-12-09  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,500.00 | ₹13,500.00 | ₹13,625.00 | -0.92% | ₹39,15,000 | 14.9% | ₹5,83,190 | +17.50% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹149.92 | ₹149.92 | ₹151.79 | -1.23% | ₹1,49,920 | 0.6% | ₹2,200 | +1.49% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,229.00 | ₹8,229.00 | ₹8,246.00 | -0.21% | ₹82,29,000 | 31.3% | ₹9,63,000 | +13.25% |
-| Linde India | 500 | ₹5,961.00 | ₹6,357.00 | ₹6,357.00 | ₹6,404.50 | -0.74% | ₹31,78,500 | 12.1% | ₹1,98,000 | +6.64% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹85.76 | ₹85.76 | ₹85.82 | -0.07% | ₹85,760 | 0.3% | ₹760 | +0.89% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,006.00 | ₹2,006.00 | ₹2,032.90 | -1.32% | ₹20,06,000 | 7.6% | ₹3,28,800 | +19.60% |
-| Bank of India | 1,000 | ₹131.33 | ₹181.57 | ₹181.57 | ₹176.07 | +3.12% | ₹1,81,570 | 0.7% | ₹50,240 | +38.25% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,395.00 | ₹1,395.00 | ₹1,403.10 | -0.58% | ₹13,95,000 | 5.3% | -₹44,200 | -3.07% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,500.00 | - | ₹13,625.00 | -0.92% | ₹39,15,000 | 14.9% | ₹5,83,190 | +17.50% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹149.92 | - | ₹151.79 | -1.23% | ₹1,49,920 | 0.6% | ₹2,200 | +1.49% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,229.00 | - | ₹8,246.00 | -0.21% | ₹82,29,000 | 31.3% | ₹9,63,000 | +13.25% |
+| Linde India | 500 | ₹5,961.00 | ₹6,357.00 | - | ₹6,404.50 | -0.74% | ₹31,78,500 | 12.1% | ₹1,98,000 | +6.64% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹85.76 | - | ₹85.82 | -0.07% | ₹85,760 | 0.3% | ₹760 | +0.89% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,006.00 | - | ₹2,032.90 | -1.32% | ₹20,06,000 | 7.6% | ₹3,28,800 | +19.60% |
+| Bank of India | 1,000 | ₹131.33 | ₹181.57 | - | ₹176.07 | +3.12% | ₹1,81,570 | 0.7% | ₹50,240 | +38.25% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,395.00 | - | ₹1,403.10 | -0.58% | ₹13,95,000 | 5.3% | -₹44,200 | -3.07% |
 
 **Best since buy:** Bank of India (+38.25%)  ·  **Worst since buy:** Jio Platforms (-3.07%)  ·  **Biggest mover today:** Bank of India (+3.12%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 09 Dec 2026, 05:26 PM IST)
+## Performance (as on 09 Dec 2026, 11:11 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -133,6 +135,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Hyundai to set up R&D centre in Telangana, India’s second largest by any OEM, after Maruti Suzuki](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWjY5eWp3ZEpBa0FsVkg4RFlqdXhjdWZtU2hidEtfblZnWDd2UV91SHVzeHBaOEZZamEwREhjT2RkRUhEVFh4dnU3cTZvN3VFMk0wdkFhNzN5Z25qbzZhd1MydUJlLUNfNGRSLTYzYUpEeWpqVWY3c1phVkJac0I0YVpwUnh2Q210Zl9kNy1ORnJBZjRseW15Nk1lWW1wT1ZDTFRFZF8ySzNjMWgtZUZlT0hnMmo2Nlg0OU5udmxmMTYtOGNlN2lGUXp0QUQ0b25QcXFhTkxaMlFSNnc0cDFlQnUzNHZQY1JDTE01VFc5ZTBYZ9IB-AFBVV95cUxOc1MwRTd6NHFzSEthSVpvbmFrNXlhcTc3Xy1pRVgtS0RmSmlRZHdOS21KOE8yZGJDcFdqdTEwNUlfUTRTZmJTVWhiRm9OcS1QcUNETFp4T2ZzcEExb051Vnc4YUNtYVBHOF9saHEwS2wwRlhGSmhETUdYN2RKWmVQdmttNXJhRUdaYUhZZ1RLcDdGZ3htR2c0U3RzQUw0NUdtTzdaMVBoU3lPazRYVXVKSEdjcmdJY0JoS0x2dlVRV05mMUJpU1RqOTRlWjZDX1pmWWNCMXJpUXpLVkczbzRHc1dUNmt0bmMxV2tYTEUtd0hzX3dybXB0ZQ?oc=5) - _BusinessLine, 09 Dec 2026, 09:02 PM IST_
 - [Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November](https://news.google.com/rss/articles/CBMi4gFBVV95cUxONnh5NlRsd0UzMDJVZFp1T3kzMUxRYkkwaVMtMlR5RGI0WGhTaldLamtjRWltTnB6cmQ3eXZCVnVyb2dxcEJZcG9feWU2YXM5ZEloZWYzVDAyWkhoTHBnNDVNT2pTTmt0VEhEcDJpVFlJeUtRSkZ0R05nQjJ1QWFZYkttQWN3eHJkMjl5MjlvdF9OcWU2alFRWm5wTUV0RlNiQkFSeVBfc3F0NHRaNHctTWcyekhtcko5ZnJ4eE0tQ041RW5PX2pJWG9fT3JCbkVUMGF2R09yTVdubFpfdmhsNDlR0gHoAUFVX3lxTE9mZDhUZWVlZkpPUzAyd0xGakhDVlJkZWpHNVdDY1Y3U3k5MTItTmR5T2Q0enRQT1Y3c1RQYVI3V1NVaElmMnp0TGx5WjlMSldxVmNYNFIzYWlza0FjMEJYaUlFTk1Gb0dJWExheS1ScUFOZ0VldENqWEloTVpoN18yQ1ZXWVNFNVM1ZVVtMTdTU1VDRFkxMjgxSkY1OE1WcDVma1RWajR0a2FVa0hmUHh1Y1l3d2pUbW8tUVExLV85MEVHanBHeUNrcWl1c19nWE4wYjM1ZE03TEkxYlRpdk4xSkI1OV83N24?oc=5) - _BusinessLine, 07 Dec 2026, 09:29 AM IST_
 
 </details>
@@ -162,11 +165,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Ashok Leyland partners MobiLane to expand EV truck charging network](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGpETWhOWDUwdFk0WUtYWUlPQ05KRFFCazJYOXdZaHZ6LWhZcjY3aHRMT2o3ckNFaXhRSkpXUFVtTjFoNV9meFd5WUYtaFdmTlBJbDRiWDZUX19mV2ltWWVGVXd6NktwRkdyYWl2TnJqbE5qMXUyV3dFNjlFN2ZBQkZaaFhPdDZVZmNyRFY1RU5qV09QN1pfMVIwYTFMSXctdmVDVjB5ODhsOGdlUWJfcl9qTVVFODR5M3V0OW9IUUJueGdUTzlSRFRvWC1oT0HSAdYBQVVfeXFMTWdoSjFHS21sXy1pcU1NR195ZlFwcTh5ZVI1OThNT1RTQnY4REhCYms0blBKdkl0WWs4YnQteFFIRlhoSEhQenhpLXNzYU9Bck44NUM5UHQwTVYwbjhZODJpRHhvMFFKT0J5bS11RkwxTENtTF9TQmVGdXdmUzA3WlZydzdOMXVsVldjYlp5SDhrVi1MclBRSjJOVkhZTFJiVVIyNnpqYVlVQVBhTTNlOFhlSlY0aW1qQ0ViZmpyWUg3cU1lZUh1X1ZlQUdPLW1pZ1RWalcxUQ?oc=5) - _BusinessLine, 09 Dec 2026, 08:01 PM IST_
+- [Ashok Leyland, MobiLane partner to build electric truck charging network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNDJ4amJfZ3lqVWczMXBUZ2J3X2Y5RXBJYjNyUWJpaDNmRlJWMXVOaUhEd0ZxM3A5bmh2aUVNM1VXRzRicHB1VFdCZk0wMmhhY2NDWW5XclpOZjI0OFJ6S0VMd3B2NGo5azlQeGVBQkNnUDJ4NlN0c2pkSFlXamJxMGYxN2JmMFJ0YjQwUVV4WEsyZkUwaGxXNjVEOTR5bHFiTUlVdm5STGFFMUFqS3RZVEpoeDhVQ1YyS3kydl9pRTZ4UTluYVk2YzZiQ0RqMDTSAdYBQVVfeXFMTlZEY0JJSG5jUjBuLWZaZ0NGOGxEX2hKZWNaUDVYS211S195VDVNWWQyTlRVNGZibnVhNXllOUZURG1tR2RKWnRSMktZSUpRdDJmdlZvUDBFMktWT3l3a1JxaDlsQ254RUw0dVNNSWdxR0hOdVlTc0xzN0JMOVlBc1puUHN1SkUwc3JkeWhGcXlyaG1Kd0p2cVF2UGxjVDllTGRjMno4bUhhNmtqZTFXM2FxWkVSSEszNFliVU5vWnlUbTVPa3NGUDBaUUc0Y0R5azZxUl85QQ?oc=5) - _The Hindu, 09 Dec 2026, 07:53 PM IST_
 - [Ashok Leyland to raise commercial vehicle prices by 2.5% from January](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3JvUVhBUnhWcWMwc1huRDBaNHA2XzhqczZrZWRRZ1B0WGdKQ25tT1I2SEFZalZSb2EzdGFBSGVMSHNZWGZaZjE4MzUzR3Rvc1lDbG9JaWtRVTZtMmVSQXNma2tzbFZzTElFaTJISkNsa0lKQ3pSbHNfQWNqZjBPcUFiYTZWUVBveHhrUXRDaHZ3ZnRsdGlfRUhmdW1UdjNsWlhPeVdrUFVoYndMLVdYVXJjMlNQaGctamRUZkxlR0xZZEHSAcMBQVVfeXFMTVNyb1FYQVJ4VnFjMHNYbkQwWjRwNl84anM2a2VkUWdQdFhnSkNubU9SNkhBWWpWUm9hM3RhQUhlTEhzWVhmWmYxODM1M0d0b3NZQ2xvSWlrUVU2bTJlUkFzZmtrc2xWc0xJRWkySEpDbGtJSkN6UmxzX0FjamYwT3FBYmE2VlFQb3h4a1F0Q2h2d2Z0bHRpX0VIZnVtVHYzbFpYT3lXa1BVaGJ3TC1XWFVyYzJTUGhnLWpkVGZMZUdMWWRB?oc=5) - _The Financial Express, 07 Dec 2026, 05:19 PM IST_
 - [Ashok Leyland to hike commercial vehicle prices by up to 2.5% from January 2027: Here’s how much you will pay](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPU1gwczd5Wjg5MXV5SU1jMnVjZ25Xci0yNmYyQmMxQ2FKYkRkRlFUcGFzR2wtVEc4aGVHUkdlbmZ6bEdmTC1EaVpLOVdpYk5zb1Y5Z2lmcTgzN0p4RmVseFNOY3hCV0Ytdm9wSkk1M0lKRi0xVkxObXFEbzFUSXUwMEE5Y090a3hzZllTb3pKUzJ5NmtiUXNGTUhWUVVHaUZjbk41UlBTQU1uYTZ2b3Z5eVhxMzA1YTRMcmsyQlV1Z3pRLXk2eDBTMEpRYjR1MDdTVzJoMDdQcWZHWDBrTWVSSkl5T3NPaXZlNmZ5Smg3Z1I4MU5HbFpNTTNSd9IBgAJBVV95cUxQTnluRGlSMkgyMXB1am9GV3JaclhpUG9SMGhtYUh2TGVkdExtWTNjLUozeEVEX2dfcmp5Z0V1MjJkT1BBXzFwTmFtb09kX1hURDh2N0lrUDdhMmNGMkQtd0pkN2pnUzV2LV9oTzMwQi1iTFB2Y2FnWVhmaVFOdnZzTkUyMm50Y2U2NTUtV2lFRGZGQV91bURQNTRrV2RjUVZDUUc4UlFGOGZhZVUwNWtIWnBHWXNrNG1yV0xhcHEwZ2pqb1BfNE41RTNfXzBQdnRkNk9lTDgzbkNVOFBrTXpDVDlBOUhYWjF4RTVTV0k0c19LQ0kzcWM0NzlRV0ZXV2xt?oc=5) - _Livemint, 07 Dec 2026, 04:34 PM IST_
 - [Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years](https://news.google.com/rss/articles/CBMihwJBVV95cUxNNWZIdFJkV1hhTkJBWmRxREtUeVhmOUZGSDZZbmJFRE0yY1Ywd09DVTJFWlh5RXl1LV9XeWdhYkRmZ1RVWHdaUEtSV0Rsb2tEREMydXUwNXhfQk5DakhaU1FIMEF2NUpjaTZJcERKSGV4eXI2RThkN3FsUUxpaGQzN1Z5WTFPNkRURUZWWlFwckRuMnZpS3JDb0k3dVBsbkxwSU9fZzVTbVdWZWEtaVg2YjN1UE5UNFVuVVNobFltMW9jTC1CcGs3RFUyVzdKSHZPOUREZE10Q0hTN00yMDlrZ09jSUJneGNsS0s2Qi1tRnBfYmd6dzJ6MTQ5b20xNWZtZVIyemI5SQ?oc=5) - _The Economic Times, 07 Dec 2026, 11:35 AM IST_
-- [Ashok Leyland announces price increase across its MHCV and LCV range effective January 2027](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUFJuaTdmYkZnTlJUcEdQM1hWdDRrVFY4aXNWR0V2cmRqRlhNTWUyT21xN0JUekJuUktIdlE3ZE1lU2c1MW10STBPUElxTzZ5OG9URF9Gd2dRQklyeDZoWlJWdUNJX2FLeDZjUngzWF9NcjI1RlVISmQ3aVZfZFJBQnl2V3NwUW5ZOVJZUTdzc0RkdGNQTkhITno0MkluS1NmN2xiNEdobDVOQzVsSXdPSFNhWVZaMGl4X1BQNUVIak02TUNQXzA1bEE4ZU0wRmVwOXAwX09CZVZxVzFEX0NEd05oU1lWSUVEY0Z5VkpmVdIB9gFBVV95cUxNWk5BQUhyZU1mejJyd1o2LXJ3VzlId01IWk04cXlNWENBRU5zdnhuT0pBQ2x3MHlPaHpoZHRXeXU2OHIxYkc0M0NzZXJXcFd4eEl6bEE3RnVTVl85WEZXcnhiMHptQVVMc3BmTGlaNWVkbDg0dTNMSXVxNXViTjNjdjN0b0toS0YyNm5nWEpmWFlRLUZMRldyYTZVaDJXWkpaSXlvRXR2U2ZmaG10SHpJSTQzV05aaHhYTWVVR3BIblNxREZsTzN3bVdtNWxSRThDS0dWTEhJbU1LRVRteTd5YUFPaThoOFRjd2h6bEQ0Y08zX3FhQ2c?oc=5) - _BusinessLine, 07 Dec 2026, 11:31 AM IST_
-- [Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur) - _Ashok Leyland (official newsroom), 23 Nov 2026_
 
 </details>
 
@@ -195,6 +198,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Royal Enfield conducts referee training programme ahead of ice hockey season](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcjltaWlvMUNmazEyWS1EMkFJRzRGd1BXdXFDanlEOFZaYmVQTlR5dmIzazVNRUhWc0c4cXdhWUNYdzRVa1BzY3I0RHpIOFJVQVlPeUpsQ1ZXdDlsNlZRTjJhdlRjVVFsZllUaVdVMWQydzdEM05TVnFmRnM2X3RueHBJeHJNT0hDTnMtYVlXS1hYNXBSSVpGSEExMW40U2hJTDcyLUFPcVJwWlo0Z0ZaOGlHYUhZcVEtaHJmdDU4eWFlWGNWMVdUZGpycGtSMkXSAdQBQVVfeXFMT25VVGpyTEdFUWpiNU4wU3Fwak9LaFNOXzBGN0tseG9Qekt6eHU4UFMwYTdLRERXZGotMDF3QklpSlQ3WWlyNW1LVElodTFwalVMQkJhdFlyN3MwWkNvWThFUHhZVXFXNXplbmRmM2JmSTFiZ2JlUEszbkd3Qy11RjI1dGhGN2hKOUZmSGZVSF95RHJhdG51WU12X29kenpWS3ctNUxzYkZtWHdwcHZEYjNLSGxVMGNIU1NDclFaZWVvNmFlclYwLWJvTmJSUmdpRm56RWI?oc=5) - _Moneycontrol.com, 09 Dec 2026, 08:42 PM IST_
 - [Eicher Motors Target Price Hiked For Second Time In 10 Days Amid Royal Enfield's 250cc Bike, Export Push](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZExGZ0g2cVVGYU0tMnB3UjNacnluZFYyZjAxUmktdEo2R0RGSW1rMFpJcEM1NWpkdVRmc2hQLXl0NVVRVWhtc2Q5TV94V0h6eUNucWUzVXVMWUdfY1FWQTdHdTRoRlhiZkI4QThWQl9VaWp4aEZaaEFWRDlJM0FQRVhJNUp2SFJGVVJSOWlQMVVmVFNneF9Xc3BMQllYc1hEeXFmTHBhbjRsOFFxM1hJLTFBQWNUN2djNUZLM2ltV3ZtWGk3cGxVOWtoa3lkWTlydW5j0gHbAUFVX3lxTE5ERTV1cGRGdXNtbDF0Ykh5SXl6OFdEa2dDMDFvdWlxVWxlSEN6Rk9UOS1MOTVXcHZFbUU1Um92aFI4MTNFeER3WVBNNjVfbjF5UVNGemVOYjRPU2JWdnR1RWJURUtGVHZDMEZmTXdxVUJYSERhUTVFUURKV0laVWpsZUJUVXFrZVdXbjY4dUdvZDl0S0ZKa19OWGZud21Zc2hlblhtaFJRRE1GUV9JaGdDVHVOMHlvWnZvRXVuWUg3eERxXzF3OGFmUVlKSzRoUGF2ZUlpaThLby1Kdw?oc=5) - _NDTV Profit, 08 Dec 2026, 07:48 AM IST_
 - [Royal Enfield bets on Brazil plant to step up global play](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbHBXTmVDVnEyOFJ5Z2RZQUZ1bkU3eFZLdGx3a1dqUEtzbWhiOEw5Z1l3LTQ4cmtmUXdDR3BSeklEZjlxR21zY0wweEFzMW15eEQ4QS1lRmhPb1ZzbDZzbC1vcUJkNDRpVElPb2RlT214a2lWOEozbEhOUUVuNmo1dUxXQk50VWV5N0p4a0p3MHlvTW1DSDY5YXI4TGIxVHNpYTVOTWZBM3ROaGluRWxlVmpYNzdpWW1kZjlkZDhjQnh2MUU2cHkzV1lwMNIB0AFBVV95cUxPOWlpV3UzWERlSDREUzF5LXN6VzYxQU9rTV9sYk1aRXNPZlVKMGtQT1BTaW1FdjZLVm1IbTZCRzNuVHhoU2x1am9VVTllXzM0aXoySXphM1lGNE5pM2pLQmE5MkdTdl9Za1o3MEJVZnVXalFmX1VvNFJzWnZXQmVUdFNOMWhDbDZiemhqWWJWRVhsa3c2UmtwNGZLX3JXNktrMlBBVXZpRTVVVzZvbVJKTzctTmV3RDFGTE83ZkJfc29QaDI3SzFubnlqYWp1RzJf?oc=5) - _The Economic Times, 08 Dec 2026, 07:26 AM IST_
 
@@ -281,7 +285,6 @@ _Research report coming soon._
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
 - [EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXZoZ3ZCa05RbVRQalhidmtjLWx5UXZ0LUR0MFhyUkFWRFJfaE82UzdUM2xVMW5HVmJ3Q0prUlpBMFlydnczUzktRFVGbUJFLWZZMGl0aGxCLWNPXzFHTndlTERkMVU4TS1rU2s5dFpYLWNJSjcyMFpfZ0ZiSUtiYmJNaHhNQmsweXBKRWpZanlPc0plMzBQMmRkZTl2Z1c4cklCdGFEWVhyRW04T21jeEthWUFycnJnOUMzLVN4b1dmUjlWV2ItdzZTWWVHUDJvalotYkNVLVBtelMwQUNFcEtPQ1FEa3kwZHVMMnFTcUNodG9YcER2MtIB_gFBVV95cUxOaHQ4aWRtV0RZUEV0MVVaRlduajA5by1CS1RMdFZ3Y3hRZGtDX2VOTnc4NEtTLUh3X2dsYWF3cXl0UzNGME85OEdFc3h1NVVzenJwN3RHZHZxb0t0UUw1a1p6SUF6d2RQRXFmYmpsNUNVUnRYcEFXVDJlSXprRC1zZ1Q5S3ljdXd0UG9RcnNxNXAtMlpUZFcyeDg0WFdIMmZfTFI4ajBybFhxcENJR3h6dlJzLTF2cjVpY3ptT2YxenU2Rmg3SHc2UGRnVzUwZGZFaHhULXV4UU42YjllR2RnUXNmYUJJZFVzWWRheUs1emJaTXRHak1GMFVMdmpzUQ?oc=5) - _Moneycontrol.com, 07 Dec 2026, 09:48 AM IST_
-- [Ather sees global electric two-wheeler opportunity as Japan weighs transition](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbl82YWNwb0ZQWnRER3dPSVcybmdZV3RuRmZOdVd0a3pFeU1tV3VIek5JUl9nc3VBT1V4RVV6N1NHQ21uUDdaeVAzdldHcFdZWGhtM05JWHQxXzF3OXpMeVpkdTJzb3ZaZXBPczFiaFFvUERFejhtNGF4YUJ0N1pBTDhvaEJNRGRzelpYenNqQ3NTTXZOUDlELVZxYVI1a3UyVDVTZFoxc0JoVE1rd0dHd2kxbU9mUS1HUnA4N3ZMbF85Q1N6SUp4UmZBSHBVTl9rWUpOS3BiVmNONExp0gHjAUFVX3lxTFBCcWhIYkl6a3dtSmZVcW85YU1YOGJVT3RSTUxmQlR3NWVaZWY3OHRWZDItRUw5NUpBV0xrVDB6clczczRZbmJMVm14alpPQzdtblVxQ0pTOE1QZmUtQWI2U01VR2dLQ2xtOERCTDRxcGltLW1QZVhJVnA3QkFUYWs0UzhITksxZmJFblVGSlFCYVNYUmJGZWtJUTVFNk93T1hoZjdEOWl4Y25MYTMxcVpudmMtWnpjNTB1MGh0N1N1MDNCY0U2N0NJajEtY21yMElJVG1SOE9Md0dYUWJXcDBDMFZR?oc=5) - _BusinessLine, 06 Dec 2026, 09:09 PM IST_
 
 </details>
 
@@ -309,6 +312,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month](https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms) - _Economic Times, 09 Dec 2026, 05:43 PM IST_
 - [Union Bank of India ordered to pay man ₹2.15 lakh for failing to return property papers after loan closure](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbExjV0gtSmRhUmYxeGlvSlNoeWphM0NMOWREOVMyRjNYcF9rZDhRMGVuRTMtSlRtc2ZZdTFvRGQ0bDd3ZTZNWXZnMXhmUGRqUGVCai14VlROUEdPMzlvN1dzNTNqbWpaT1hZTjBRV0F4RmkyZkhVdUFvVE43WkhVT2txT01Ea3hMVnRTbXhjdjIyRXVpMWp6UXpkTk1KN0VFaTUtRzQzMVlaODdMVjJqWkQxd1BXOTh2b2doamNnWlBDck1fczg5TzA3ZEhuLVR4aHZJNWR3TWI2UndsTWRFcERNXy3SAeoBQVVfeXFMTUhRNFltZjVVbE5nQkszVUp1eEpiS1NNV1JoQlJiSGh4ZUNzZlVXN0pIYnNFeE5VT3gyZHlodEdFUVBRQ0c1dkdJQ3k3TnhlOE1LS3l0R1pDYzZicWZzdmZCRWE0Y1R0em1fSXkybXBvUEp0YTA4Y1JwWERCQWQ4S200OFBWQ0Z4SGYyOFpwUmxZUEpLZ3VVaTlTcXVwRWkyT09lZEg2LUdxLXVVXzhybzh4R0xYUEkxRkkzaWNJT29UVTBWWUhqNldUWEFNaHEydjNCWlgzZThFVTJoSHFjUERKMVJUaFNBSFh3?oc=5) - _Livemint, 08 Dec 2026, 06:32 PM IST_
 
 </details>
