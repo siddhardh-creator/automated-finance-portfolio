@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 11 Dec 2026, 09:31 AM IST  |  **Market data as of:** 2026-12-11  |  **Start date:** 2026-10-16
+**Last updated:** 11 Dec 2026, 10:32 AM IST  |  **Market data as of:** 2026-12-11  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,65,17,492** |
-| Total P&L | **₹19,18,762 (+7.80%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹23,16,250 |
+| Current value | **₹2,64,43,122** |
+| Total P&L | **₹18,44,392 (+7.50%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹22,41,880 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | ₹1,42,940 (+0.54%) |
-| Nifty 50 since start (same money invested) | +11.72% |
-| Outperformance vs Nifty 50 | -3.92% |
+| Today's change | ₹68,570 (+0.26%) |
+| Nifty 50 since start (same money invested) | +11.61% |
+| Outperformance vs Nifty 50 | -4.11% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,739.00 | - | ₹13,659.00 | +0.59% | ₹39,84,310 | 15.0% | ₹6,52,500 | +19.58% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹149.57 | - | ₹148.85 | +0.48% | ₹1,49,570 | 0.6% | ₹1,850 | +1.25% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,325.00 | - | ₹8,252.00 | +0.88% | ₹83,25,000 | 31.4% | ₹10,59,000 | +14.57% |
-| Linde India | 500 | ₹5,961.00 | ₹6,436.50 | - | ₹6,357.00 | +1.25% | ₹32,18,250 | 12.1% | ₹2,37,750 | +7.98% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹85.89 | - | ₹85.76 | +0.15% | ₹85,890 | 0.3% | ₹890 | +1.05% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,037.00 | - | ₹2,035.00 | +0.10% | ₹20,37,000 | 7.7% | ₹3,59,800 | +21.45% |
-| Bank of India | 1,000 | ₹131.33 | ₹177.99 | - | ₹178.45 | -0.26% | ₹1,77,990 | 0.7% | ₹46,660 | +35.53% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,397.00 | - | ₹1,392.40 | +0.33% | ₹13,97,000 | 5.3% | -₹42,200 | -2.93% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,674.00 | - | ₹13,659.00 | +0.11% | ₹39,65,460 | 15.0% | ₹6,33,650 | +19.02% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹148.85 | - | ₹148.85 | +0.00% | ₹1,48,850 | 0.6% | ₹1,130 | +0.76% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,320.00 | - | ₹8,252.00 | +0.82% | ₹83,20,000 | 31.5% | ₹10,54,000 | +14.51% |
+| Linde India | 500 | ₹5,961.00 | ₹6,395.00 | - | ₹6,357.00 | +0.60% | ₹31,97,500 | 12.1% | ₹2,17,000 | +7.28% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹83.62 | - | ₹85.76 | -2.50% | ₹83,620 | 0.3% | -₹1,380 | -1.62% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,013.40 | - | ₹2,035.00 | -1.06% | ₹20,13,400 | 7.6% | ₹3,36,200 | +20.05% |
+| Bank of India | 1,000 | ₹131.33 | ₹177.11 | - | ₹178.45 | -0.75% | ₹1,77,110 | 0.7% | ₹45,780 | +34.86% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,394.70 | - | ₹1,392.40 | +0.17% | ₹13,94,700 | 5.3% | -₹44,500 | -3.09% |
 
-**Best since buy:** Bank of India (+35.53%)  ·  **Worst since buy:** Jio Platforms (-2.93%)  ·  **Biggest mover today:** Linde India (+1.25%)
+**Best since buy:** Bank of India (+34.86%)  ·  **Worst since buy:** Jio Platforms (-3.09%)  ·  **Biggest mover today:** Linc Ltd (-2.50%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,44,95,880 | 54.7% |
-| Cash | ₹71,42,482 | 26.9% |
-| Industrial Gases | ₹32,18,250 | 12.1% |
-| Telecom & Digital Services | ₹13,97,000 | 5.3% |
-| Financials | ₹1,77,990 | 0.7% |
-| Stationery & Writing Instruments | ₹85,890 | 0.3% |
+| Automobiles | ₹1,44,47,710 | 54.6% |
+| Cash | ₹71,42,482 | 27.0% |
+| Industrial Gases | ₹31,97,500 | 12.1% |
+| Telecom & Digital Services | ₹13,94,700 | 5.3% |
+| Financials | ₹1,77,110 | 0.7% |
+| Stationery & Writing Instruments | ₹83,620 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 11 Dec 2026, 09:31 AM IST)
+## Performance (as on 11 Dec 2026, 10:32 AM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,739.00 | +0.59% | ₹13,495.00 - ₹13,749.00 | 25,438 | 618,128 | 0.04x | 33.96% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,674.00 | +0.11% | ₹13,495.00 - ₹13,797.00 | 93,369 | 618,128 | 0.15x | 33.95% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -151,7 +151,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹149.57 | +0.48% | ₹147.40 - ₹149.60 | 1,545,960 | 23,759,731 | 0.07x | 29.21% | ₹138.58 - ₹211.92 |
+| ₹148.85 | +0.00% | ₹147.40 - ₹149.86 | 3,558,304 | 23,759,731 | 0.15x | 28.99% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -183,7 +183,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,325.00 | +0.88% | ₹8,190.00 - ₹8,331.00 | 63,894 | 670,289 | 0.1x | 25.72% | ₹6,586.00 - ₹8,336.00 |
+| ₹8,320.00 | +0.82% | ₹8,190.00 - ₹8,400.00 | 173,699 | 670,289 | 0.26x | 25.71% | ₹6,586.00 - ₹8,336.00 |
 
 **Research reports**
 
@@ -213,7 +213,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,436.50 | +1.25% | ₹6,374.00 - ₹6,466.50 | 1,741 | 32,850 | 0.05x | 29.68% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,395.00 | +0.60% | ₹6,374.00 - ₹6,466.50 | 3,913 | 32,850 | 0.12x | 29.32% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -241,7 +241,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹85.89 | +0.15% | ₹84.51 - ₹85.89 | 386 | 8,207 | 0.05x | 15.21% | ₹76.41 - ₹122.12 |
+| ₹83.62 | -2.50% | ₹83.31 - ₹85.89 | 8,811 | 8,207 | 1.07x | 17.13% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -269,7 +269,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,037.00 | +0.10% | ₹2,007.10 - ₹2,037.20 | 168,004 | 1,851,821 | 0.09x | 39.63% | ₹601.35 - ₹2,037.00 |
+| ₹2,013.40 | -1.06% | ₹2,000.50 - ₹2,042.20 | 486,691 | 1,851,821 | 0.26x | 39.93% | ₹601.35 - ₹2,035.00 |
 
 **Research reports**
 
@@ -284,6 +284,8 @@ _Research report coming soon._
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
 - [Man’s Atherton Steps Up Japan AI Bets as Fear Drives Others Out](https://www.livemint.com/market/mans-atherton-steps-up-japan-ai-bets-as-fear-drives-others-out-11796946820595.html) - _Mint, 11 Dec 2026, 05:23 AM IST_
+- [Six Stocks To Buy Today, December 11: Ather Energy, Urban Company, GAIL, Zydus Life, And More](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSmVCZGR4OUFWYTIyVEZfa0RHMUxQLWZUenh6T0d0WWVsNVJNMmZKeUVIRC0ycFZVaTZybU1DUktQTU04WDhvSWZVQUV4MFZfdDNxM25SUnBzWEpTdzlOam14aFpMOTVZTDJ2LWU1ei1ROV9KWWZMNUNTU0tQaTRaZ25vbFpUTnFmVS1QaTVEdG1mV1prWFpXZ3g1bXlPcUdJME5BLXhTQmdXNWRHelBQOU9PdkN6Sl8yUVdVTFhJVFpfYllUYkNBNFhfb0V3ek96cEE5WnJjMGzSAeABQVVfeXFMTy1kV0dsaXBSRUwtRjN6T0NuYXd4ZzB0VkYyc3RQcnpnT29Hd3hmeUdsQThqa1dpWl92Rk5iOGp2X0FZNUVFMC1VX3hBRXI2d0VhTk8zZTB6ejg4dkYyZnpaQXlDNUg5Ui1pblZiQmt5SGg1X3ZBNFZKV003SlhZaGhrTU5WZVJicTNxSklFUVBZWWVOV05IM0ljYWRYQWJtNjlHUEdVbENnY0ZvaG1Nd3k4ODRzbWFNcG5RWHNjS3B1SjZUSy03UFRQMDBqOW5IcElHNmhrN3NLUW1vY29qVTQ?oc=5) - _NDTV Profit, 11 Dec 2026, 05:20 AM IST_
+- [From losses to profits: 14 stocks stage earnings turnaround; Ather, Tata Motors among them](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOVZHdENma2c5aldYNU15clpKVjhEMVYxNXhSQkJJOC1FTTl5QWlWV3p0NlJUT1ZnNkNlSV9HbUltbUxkSlAwN3NaRlNZQ2ROdlRCV01hVlZOamlBOUs2c1gwR3ZPV1NrdkhtNVdSSFpULWlMSEVSZnRZNzZ3M2RvRFdVOU1HT0pzRHFlc3JYcXZXakRySUJoY3RmbS02cl9tR3RCa2V4ZERlZEdlMGdGaWttT25iT2N2Yy0zcEVUTEpveDZkcVlSSEV2WjRfUVpoR25MUmtpdkFiZFpGN2hSOVdiU0ZnYknSAewBQVVfeXFMTzBwaVFWcWR2S3Y5NWhBOWdoelEwS2JIY1BJTFZMd3BMd0ViNUFWZURSdVBWMEpBSzNKbVBGRTBwOW9fVkc3MHZCTEVibE5pSWZUU0F3WmJ6LWdkQV9ja0RFRlRrNjN2bHdwMmR1LS1HczlzRF95RnJGX0xXV2FtaHBFOV9HVVpPcmdNbm9yUE50WlE2Q0JpMU13OUgyeThnSmRUOEg5b2pjYVBzV29YSk1qYVY2VEZaRzlpamJia29XUnRIOEsyZ2NYRmZ3R3pqRmZvamFnR09wSU5feWlqODVDRjduRllEeFY0WFc?oc=5) - _Moneycontrol.com, 10 Dec 2026, 09:22 AM IST_
 
 </details>
 
@@ -297,7 +299,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹177.99 | -0.26% | ₹177.32 - ₹180.00 | 2,530,526 | 15,430,417 | 0.16x | 34.32% | ₹126.32 - ₹181.57 |
+| ₹177.11 | -0.75% | ₹176.66 - ₹180.00 | 4,198,343 | 15,430,417 | 0.27x | 34.57% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -329,7 +331,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,397.00 | +0.33% | ₹1,388.30 - ₹1,398.40 | 199,973 | 5,157,091 | 0.04x | 14.99% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,394.70 | +0.17% | ₹1,388.30 - ₹1,400.10 | 503,550 | 5,157,091 | 0.1x | 14.95% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
