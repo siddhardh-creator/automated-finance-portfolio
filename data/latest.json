@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "11 Dec 2026, 11:32 AM IST",
+  "generated_at_ist": "11 Dec 2026, 12:32 PM IST",
   "as_of": "2026-12-11",
   "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
@@ -7,23 +7,23 @@
     "capital": 24598730.0,
     "initial_capital": 10000000,
     "invested": 17058760.0,
-    "holdings_value": 19331399.96,
+    "holdings_value": 19353059.99,
     "cash": 7142481.89,
-    "value": 26473881.84,
-    "pnl_inr": 1875151.84,
-    "pnl_pct": 7.62,
-    "unrealised_pnl_inr": 2272639.96,
+    "value": 26495541.87,
+    "pnl_inr": 1896811.87,
+    "pnl_pct": 7.71,
+    "unrealised_pnl_inr": 2294299.98,
     "realised_pnl_inr": -398488.11,
     "dividends_received_inr": 1000.0,
-    "day_pnl_inr": 99329.92,
-    "day_pnl_pct": 0.38,
+    "day_pnl_inr": 120989.95,
+    "day_pnl_pct": 0.46,
     "open_positions": 8
   },
   "benchmark": {
     "name": "Nifty 50",
-    "close": 25669.35,
-    "return_pct": 11.54,
-    "day_change_pct": -0.19
+    "close": 25780.95,
+    "return_pct": 12.03,
+    "day_change_pct": 0.24
   },
   "stocks": [
     {
@@ -36,28 +36,47 @@
       "first_buy": "2026-10-16",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 13664.0,
+        "close": 13732.0,
         "prev_close": 13659.0,
-        "day_change_pct": 0.04,
+        "day_change_pct": 0.53,
         "open": 13590.0,
         "high": 13797.0,
         "low": 13495.0,
         "intraday_range_pct": 2.21,
-        "volume": 128943,
+        "volume": 208644,
         "avg_volume_20d": 618128,
-        "volume_vs_avg": 0.21,
+        "volume_vs_avg": 0.34,
         "volatility_20d_annualised_pct": 33.96,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
         "shares": 290,
         "base_price": 11489.0,
-        "market_value": 3962560.0,
-        "pnl_inr": 630750.0,
-        "pnl_pct": 18.93
+        "market_value": 3982280.0,
+        "pnl_inr": 650470.0,
+        "pnl_pct": 19.52
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Buy Maruti Suzuki; target of Rs 16,200: Motilal Oswal",
+          "source": "Moneycontrol.com",
+          "published": "10 Dec 2026, 02:00 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXlET3BFYnJNOFZTV0xFSWdVZXJmb0FmTDZNeEJXcHlwY1hObm43SjNtcnhlVF9LV0psamFVQVZiU2ZCeVV0YjhNS2JyQjJORzdWNGwwLVJNVGh0RWRCbmhydTlKQmxMZUQ2eEFDMkZac2RBcXBkazdiYTBfMDhjSEh5X1F6N3h1WlZpcU1VM2NVUHNUT0Z4R1BXMUQ2LVZsT3pabmY4SzI5Wkw1UXNPaEI4elhQZ9IBuwFBVV95cUxPcHR1Q09EZ1lTU0lHNzN4ekpsWEJ3bWp6TXZrelpLNkN3bzk5MXRkY0FrX29xRWdHbEI4cFdZVWo3VFJGbmNGQjdZa0dWM1IwcnlkLVVOUEM5Yk96RkFIOUdJSVpXYXQzcmZzbWV6NmVvZTRiNHBObjFhR0RLVkYwQlQzRU9PN0dCU29ZTm5TaG1zcGNpZE9JeDdVMUxZUTZrQXAtQ3QyODlSV3RoOUhMZ1pHRmRXWmVpck1z?oc=5"
+        },
+        {
+          "title": "Maruti Suzuki: Market Share Recovery To New Launches, Key Reasons Behind Motilal Oswal's 'Buy' Call",
+          "source": "NDTV Profit",
+          "published": "10 Dec 2026, 09:05 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDBMM0h1WVlGamczWE5RVHpnemVsVGtLLTdSUUVNYmNSWEZtb2NjMGstSEZnYWJwRG83Y3hnVlZOdjRXd0pxU25PZVlxNTBoMUpEV2tIQkRvUHhEbkY3dmRCV0hCMk54SXZtYkM1OFRvR18xcVJ1SUUxXzRuT2JrSmt0Wm1Fd1RPbm5hZ3M5bXJMeGQxYk44MS1HeGlVMk5hdnNybElub2EtOUtqQi1Qcko1cU9oelRpZlBIRTAyQTlLMkY0SWlLbnBjT2FpdDdp?oc=5"
+        },
+        {
+          "title": "Hyundai to set up R&D centre in Telangana, India’s second largest by any OEM, after Maruti Suzuki",
+          "source": "BusinessLine",
+          "published": "09 Dec 2026, 09:02 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWjY5eWp3ZEpBa0FsVkg4RFlqdXhjdWZtU2hidEtfblZnWDd2UV91SHVzeHBaOEZZamEwREhjT2RkRUhEVFh4dnU3cTZvN3VFMk0wdkFhNzN5Z25qbzZhd1MydUJlLUNfNGRSLTYzYUpEeWpqVWY3c1phVkJac0I0YVpwUnh2Q210Zl9kNy1ORnJBZjRseW15Nk1lWW1wT1ZDTFRFZF8ySzNjMWgtZUZlT0hnMmo2Nlg0OU5udmxmMTYtOGNlN2lGUXp0QUQ0b25QcXFhTkxaMlFSNnc0cDFlQnUzNHZQY1JDTE01VFc5ZTBYZ9IB-AFBVV95cUxOc1MwRTd6NHFzSEthSVpvbmFrNXlhcTc3Xy1pRVgtS0RmSmlRZHdOS21KOE8yZGJDcFdqdTEwNUlfUTRTZmJTVWhiRm9OcS1QcUNETFp4T2ZzcEExb051Vnc4YUNtYVBHOF9saHEwS2wwRlhGSmhETUdYN2RKWmVQdmttNXJhRUdaYUhZZ1RLcDdGZ3htR2c0U3RzQUw0NUdtTzdaMVBoU3lPazRYVXVKSEdjcmdJY0JoS0x2dlVRV05mMUJpU1RqOTRlWjZDX1pmWWNCMXJpUXpLVkczbzRHc1dUNmt0bmMxV2tYTEUtd0hzX3dybXB0ZQ?oc=5"
+        }
+      ],
       "announcements": [],
-      "weight_pct": 14.97
+      "weight_pct": 15.03
     },
     {
       "key": "ashok",
@@ -69,26 +88,38 @@
       "first_buy": "2026-10-19",
       "dividends_received_inr": 1000.0,
       "metrics": {
-        "close": 149.11,
+        "close": 151.85,
         "prev_close": 148.85,
-        "day_change_pct": 0.17,
+        "day_change_pct": 2.02,
         "open": 148.0,
-        "high": 149.86,
+        "high": 152.23,
         "low": 147.4,
-        "intraday_range_pct": 1.65,
-        "volume": 4769084,
+        "intraday_range_pct": 3.24,
+        "volume": 11895525,
         "avg_volume_20d": 23759731,
-        "volume_vs_avg": 0.2,
-        "volatility_20d_annualised_pct": 29.06,
+        "volume_vs_avg": 0.5,
+        "volatility_20d_annualised_pct": 30.54,
         "high_52w": 211.92,
         "low_52w": 138.58,
         "shares": 1000,
         "base_price": 147.72,
-        "market_value": 149110.0,
-        "pnl_inr": 1390.0,
-        "pnl_pct": 0.94
+        "market_value": 151850.01,
+        "pnl_inr": 4130.0,
+        "pnl_pct": 2.8
       },
       "news": [
+        {
+          "title": "Ashok Leyland partners MobiLane to expand EV truck charging network",
+          "source": "BusinessLine",
+          "published": "09 Dec 2026, 08:01 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbGpETWhOWDUwdFk0WUtYWUlPQ05KRFFCazJYOXdZaHZ6LWhZcjY3aHRMT2o3ckNFaXhRSkpXUFVtTjFoNV9meFd5WUYtaFdmTlBJbDRiWDZUX19mV2ltWWVGVXd6NktwRkdyYWl2TnJqbE5qMXUyV3dFNjlFN2ZBQkZaaFhPdDZVZmNyRFY1RU5qV09QN1pfMVIwYTFMSXctdmVDVjB5ODhsOGdlUWJfcl9qTVVFODR5M3V0OW9IUUJueGdUTzlSRFRvWC1oT0HSAdYBQVVfeXFMTWdoSjFHS21sXy1pcU1NR195ZlFwcTh5ZVI1OThNT1RTQnY4REhCYms0blBKdkl0WWs4YnQteFFIRlhoSEhQenhpLXNzYU9Bck44NUM5UHQwTVYwbjhZODJpRHhvMFFKT0J5bS11RkwxTENtTF9TQmVGdXdmUzA3WlZydzdOMXVsVldjYlp5SDhrVi1MclBRSjJOVkhZTFJiVVIyNnpqYVlVQVBhTTNlOFhlSlY0aW1qQ0ViZmpyWUg3cU1lZUh1X1ZlQUdPLW1pZ1RWalcxUQ?oc=5"
+        },
+        {
+          "title": "Ashok Leyland, MobiLane partner to build electric truck charging network",
+          "source": "The Hindu",
+          "published": "09 Dec 2026, 07:53 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNDJ4amJfZ3lqVWczMXBUZ2J3X2Y5RXBJYjNyUWJpaDNmRlJWMXVOaUhEd0ZxM3A5bmh2aUVNM1VXRzRicHB1VFdCZk0wMmhhY2NDWW5XclpOZjI0OFJ6S0VMd3B2NGo5azlQeGVBQkNnUDJ4NlN0c2pkSFlXamJxMGYxN2JmMFJ0YjQwUVV4WEsyZkUwaGxXNjVEOTR5bHFiTUlVdm5STGFFMUFqS3RZVEpoeDhVQ1YyS3kydl9pRTZ4UTluYVk2YzZiQ0RqMDTSAdYBQVVfeXFMTlZEY0JJSG5jUjBuLWZaZ0NGOGxEX2hKZWNaUDVYS211S195VDVNWWQyTlRVNGZibnVhNXllOUZURG1tR2RKWnRSMktZSUpRdDJmdlZvUDBFMktWT3l3a1JxaDlsQ254RUw0dVNNSWdxR0hOdVlTc0xzN0JMOVlBc1puUHN1SkUwc3JkeWhGcXlyaG1Kd0p2cVF2UGxjVDllTGRjMno4bUhhNmtqZTFXM2FxWkVSSEszNFliVU5vWnlUbTVPa3NGUDBaUUc0Y0R5azZxUl85QQ?oc=5"
+        },
         {
           "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur",
           "source": "Ashok Leyland (official newsroom)",
@@ -103,7 +134,7 @@
         }
       ],
       "announcements": [],
-      "weight_pct": 0.56
+      "weight_pct": 0.57
     },
     {
       "key": "eicher",
@@ -115,31 +146,31 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 8335.0,
+        "close": 8333.0,
         "prev_close": 8252.0,
-        "day_change_pct": 1.01,
+        "day_change_pct": 0.98,
         "open": 8240.0,
         "high": 8400.0,
         "low": 8190.0,
         "intraday_range_pct": 2.54,
-        "volume": 207603,
+        "volume": 227456,
         "avg_volume_20d": 670289,
-        "volume_vs_avg": 0.31,
+        "volume_vs_avg": 0.34,
         "volatility_20d_annualised_pct": 25.75,
         "high_52w": 8336.0,
         "low_52w": 6586.0,
         "shares": 1000,
         "base_price": 7266.0,
-        "market_value": 8335000.0,
-        "pnl_inr": 1069000.0,
-        "pnl_pct": 14.71
+        "market_value": 8333000.0,
+        "pnl_inr": 1067000.0,
+        "pnl_pct": 14.68
       },
       "news": [
         {
-          "title": "Auto stocks outperform; Eicher Motors hits new; Tata Motors PV, M&M gain 2%",
+          "title": "Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%",
           "source": "Business Standard",
           "published": "11 Dec 2026, 11:10 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXNRT0VRaGZ0UXFVZjlJc1VNT0p2VWJBNTV4TU15b2ZhQXowcXAxYjI3STc5S0JnMG9ULTdYTVdCQUk5eXVYQ2JPWW5RSUFnV1M4MzhkUlR3aHV5T2FqYWNBWktTQjREdll6Vl9GbmU2X0lzQWloZ0RxN3JuWXZobkltMi1FQXVMaVlPY1dXdEJWUjlacGlTaXdhUXAxLTVsXzVPQ056WnFkWThQMHB2OVVuYy10eXRZX0kxbnZ2azZXdEVUazRFVExJNWoxUUFKLXNvVtIB2gFBVV95cUxNTF9IRE5rZ1J3UFNPanY2VVREd0t6WmFCSllvcm9fNnY1MzNiLXpLQVRCN3RhYUdBV0J2a3JfeklDaWZwMFRqV2pvQzE5OE5SQnFjcFVpcktETS1JOXc1N2tYLXdLVWhXME9qNThQc3czZVlmNkltRktLbjlLeDB2RmpqUFZiemNRcUFLeGZQYndNRFcwc3VFR3E1NnNYWU5Mb3VvSkZqeW53bFhvNHRxQVRrMzh4a3M5MkN1alpya3I0S0FObXVmMUd1clNpQndHZnR1RldfU3VSQQ?oc=5"
+          "link": "https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html"
         },
         {
           "title": "Declared unfit, 27-yr-old Royal Enfield Bullet still starts a bidding war during Tamil Nadu police auction",
@@ -155,7 +186,7 @@
         }
       ],
       "announcements": [],
-      "weight_pct": 31.48
+      "weight_pct": 31.45
     },
     {
       "key": "linde",
@@ -167,28 +198,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 6414.0,
+        "close": 6407.0,
         "prev_close": 6357.0,
-        "day_change_pct": 0.9,
+        "day_change_pct": 0.79,
         "open": 6406.0,
         "high": 6466.5,
         "low": 6374.0,
         "intraday_range_pct": 1.46,
-        "volume": 5367,
+        "volume": 5810,
         "avg_volume_20d": 32850,
-        "volume_vs_avg": 0.16,
-        "volatility_20d_annualised_pct": 29.46,
+        "volume_vs_avg": 0.18,
+        "volatility_20d_annualised_pct": 29.4,
         "high_52w": 7847.5,
         "low_52w": 5632.5,
         "shares": 500,
         "base_price": 5961.0,
-        "market_value": 3207000.0,
-        "pnl_inr": 226500.0,
-        "pnl_pct": 7.6
+        "market_value": 3203500.0,
+        "pnl_inr": 223000.0,
+        "pnl_pct": 7.48
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 12.11
+      "weight_pct": 12.09
     },
     {
       "key": "linc",
@@ -200,24 +231,24 @@
       "first_buy": "2026-10-22",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 84.09,
+        "close": 84.05,
         "prev_close": 85.76,
-        "day_change_pct": -1.95,
+        "day_change_pct": -1.99,
         "open": 85.45,
         "high": 85.89,
         "low": 83.31,
         "intraday_range_pct": 3.01,
-        "volume": 9121,
+        "volume": 11669,
         "avg_volume_20d": 8207,
-        "volume_vs_avg": 1.11,
-        "volatility_20d_annualised_pct": 16.31,
+        "volume_vs_avg": 1.42,
+        "volatility_20d_annualised_pct": 16.38,
         "high_52w": 122.12,
         "low_52w": 76.41,
         "shares": 1000,
         "base_price": 85.0,
-        "market_value": 84090.0,
-        "pnl_inr": -910.0,
-        "pnl_pct": -1.07
+        "market_value": 84050.0,
+        "pnl_inr": -950.0,
+        "pnl_pct": -1.12
       },
       "news": [],
       "announcements": [],
@@ -233,24 +264,24 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 2022.6,
+        "close": 2026.0,
         "prev_close": 2035.0,
-        "day_change_pct": -0.61,
+        "day_change_pct": -0.44,
         "open": 2028.0,
         "high": 2042.2,
         "low": 2000.0,
         "intraday_range_pct": 2.07,
-        "volume": 601677,
+        "volume": 675856,
         "avg_volume_20d": 1851821,
-        "volume_vs_avg": 0.32,
-        "volatility_20d_annualised_pct": 39.76,
+        "volume_vs_avg": 0.36,
+        "volatility_20d_annualised_pct": 39.71,
         "high_52w": 2035.0,
         "low_52w": 601.35,
         "shares": 1000,
         "base_price": 1677.2,
-        "market_value": 2022599.98,
-        "pnl_inr": 345399.98,
-        "pnl_pct": 20.59
+        "market_value": 2026000.0,
+        "pnl_inr": 348800.0,
+        "pnl_pct": 20.8
       },
       "news": [
         {
@@ -258,10 +289,22 @@
           "source": "Mint",
           "published": "11 Dec 2026, 05:23 AM IST",
           "link": "https://www.livemint.com/market/mans-atherton-steps-up-japan-ai-bets-as-fear-drives-others-out-11796946820595.html"
+        },
+        {
+          "title": "Six Stocks To Buy Today, December 11: Ather Energy, Urban Company, GAIL, Zydus Life, And More",
+          "source": "NDTV Profit",
+          "published": "11 Dec 2026, 05:20 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSmVCZGR4OUFWYTIyVEZfa0RHMUxQLWZUenh6T0d0WWVsNVJNMmZKeUVIRC0ycFZVaTZybU1DUktQTU04WDhvSWZVQUV4MFZfdDNxM25SUnBzWEpTdzlOam14aFpMOTVZTDJ2LWU1ei1ROV9KWWZMNUNTU0tQaTRaZ25vbFpUTnFmVS1QaTVEdG1mV1prWFpXZ3g1bXlPcUdJME5BLXhTQmdXNWRHelBQOU9PdkN6Sl8yUVdVTFhJVFpfYllUYkNBNFhfb0V3ek96cEE5WnJjMGzSAeABQVVfeXFMTy1kV0dsaXBSRUwtRjN6T0NuYXd4ZzB0VkYyc3RQcnpnT29Hd3hmeUdsQThqa1dpWl92Rk5iOGp2X0FZNUVFMC1VX3hBRXI2d0VhTk8zZTB6ejg4dkYyZnpaQXlDNUg5Ui1pblZiQmt5SGg1X3ZBNFZKV003SlhZaGhrTU5WZVJicTNxSklFUVBZWWVOV05IM0ljYWRYQWJtNjlHUEdVbENnY0ZvaG1Nd3k4ODRzbWFNcG5RWHNjS3B1SjZUSy03UFRQMDBqOW5IcElHNmhrN3NLUW1vY29qVTQ?oc=5"
+        },
+        {
+          "title": "From losses to profits: 14 stocks stage earnings turnaround; Ather, Tata Motors among them",
+          "source": "Moneycontrol.com",
+          "published": "10 Dec 2026, 09:22 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOVZHdENma2c5aldYNU15clpKVjhEMVYxNXhSQkJJOC1FTTl5QWlWV3p0NlJUT1ZnNkNlSV9HbUltbUxkSlAwN3NaRlNZQ2ROdlRCV01hVlZOamlBOUs2c1gwR3ZPV1NrdkhtNVdSSFpULWlMSEVSZnRZNzZ3M2RvRFdVOU1HT0pzRHFlc3JYcXZXakRySUJoY3RmbS02cl9tR3RCa2V4ZERlZEdlMGdGaWttT25iT2N2Yy0zcEVUTEpveDZkcVlSSEV2WjRfUVpoR25MUmtpdkFiZFpGN2hSOVdiU0ZnYknSAewBQVVfeXFMTzBwaVFWcWR2S3Y5NWhBOWdoelEwS2JIY1BJTFZMd3BMd0ViNUFWZURSdVBWMEpBSzNKbVBGRTBwOW9fVkc3MHZCTEVibE5pSWZUU0F3WmJ6LWdkQV9ja0RFRlRrNjN2bHdwMmR1LS1HczlzRF95RnJGX0xXV2FtaHBFOV9HVVpPcmdNbm9yUE50WlE2Q0JpMU13OUgyeThnSmRUOEg5b2pjYVBzV29YSk1qYVY2VEZaRzlpamJia29XUnRIOEsyZ2NYRmZ3R3pqRmZvamFnR09wSU5feWlqODVDRjduRllEeFY0WFc?oc=5"
         }
       ],
       "announcements": [],
-      "weight_pct": 7.64
+      "weight_pct": 7.65
     },
     {
       "key": "boi",
@@ -273,31 +316,31 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 176.94,
+        "close": 177.28,
         "prev_close": 178.45,
-        "day_change_pct": -0.85,
+        "day_change_pct": -0.66,
         "open": 178.0,
         "high": 180.0,
-        "low": 176.55,
-        "intraday_range_pct": 1.93,
-        "volume": 5163747,
+        "low": 176.03,
+        "intraday_range_pct": 2.22,
+        "volume": 7351670,
         "avg_volume_20d": 15430417,
-        "volume_vs_avg": 0.33,
-        "volatility_20d_annualised_pct": 34.63,
+        "volume_vs_avg": 0.48,
+        "volatility_20d_annualised_pct": 34.52,
         "high_52w": 181.57,
         "low_52w": 126.32,
         "shares": 1000,
         "base_price": 131.33,
-        "market_value": 176940.0,
-        "pnl_inr": 45610.0,
-        "pnl_pct": 34.73
+        "market_value": 177280.0,
+        "pnl_inr": 45950.0,
+        "pnl_pct": 34.99
       },
       "news": [
         {
           "title": "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, stop loss, target price",
-          "source": "Mint",
+          "source": "Livemint",
           "published": "11 Dec 2026, 06:58 AM IST",
-          "link": "https://www.livemint.com/market/stock-market-news/laurus-labs-bank-of-india-shares-top-2-stocks-to-buy-on-11-dec-check-expected-returns-stop-loss-target-price-11796951586429.html"
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORm53bGcxRC1laHd4WGZ2Q0ZlblNhbGJRZzQ4UkVwclRreDlHWkQyckR4bDJIcHJlRWx6UEtTeUVVMnNxNHBId0hvajBNWWw5dzVpZ3p6NnJqZEZGRFFWYk81SERJZGNBLXNJUGEyYUZhdzJlYm5OSXlvWFpaWEl4TFhXdXZWcE1PWGVfMGFfZ19RRzA5YkRMSEo3RGkyQmMyV201azIzQ1UtVjZZSlFER2RRWllHUElqbWszZGsxb2ZRNW53N1REZTJzY19SQ2pIMDhLZEN1elpkY3UtTFZ2OURJVHdWQWNiQ2RxZ3c1bmk0R2tRSXg0UWl2aWlxREpvVEhLbDlPcHJSQdIBjwJBVV95cUxNNVRZV3dRWXlXNUJoa3JwNDJpRjVnZVdkbFdMekxlM1F4NldSdDZUc1BfdHFRQVhfcVZmLUNfTVlpRWxWZ21VWFlOcURiaUE3Wm8zaS0xZ1Q4dVE4dy1HMWw3MEhXeWpRQzhOZE1ETHM5OUlwTG9jMkQtMlJDeG9CQ09iZzBsd0hZRWQ0STJ1VHVRSzNyUFdIVDh0cy1MQ1hqTHJQV0hxbm5sd0tJZTFWMW8wOVpGME01Yzd6OVNUTzhOdHRFc1U5T2VtVndHWWZxeDRzc3hkRHc2am5sMXp2cGZLNEItSVRZdDlNazRDblpTYmFDQkNvZ1JFbGg5SGlTZGZHOHlXZy1JRkFPc1hF?oc=5"
         },
         {
           "title": "Stocks To Watch Today: SAIL, Hindustan Foods, M&M Financial, Union Bank of India and SML Mahindra",
@@ -312,16 +355,16 @@
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS2x0ZmhjdUtPTG0zRjFSbHVUQTRSZUV4a3RUeEdNaG1CemV5RzBzeUNwNHFrNHRlTVJRb2QzZHJ1TTFxN1hqdzlwemJCREdlTm10Ym5MWWx3ektOYUhKRXhZTWZvWl9DdUIzZDUwOWhXUURMSmxhWFhlZ2xpeng5QTFzdTRRbW5qZU9URWxoSDUwTFNNelVxdWxDeEEyTFFDekl1cVdaWDJvNVpCQlQ1a19HU19WczZ5dVB6RVhLTGpDWnk2a1ZQQmJoNDlZNlhMaEpxTEpkRGc3QdIB3wFBVV95cUxPZ0xkLWpzM1NhQTRXTS02eUw1Q1YyanJOU3VkQjBEUHdabXNsQlNFT2xBLWFCR0ZDT001WFhiWEVza2EtQVBxSVVrRUlsczEzSEZyY3p3SE1DbmJrYzZHR3NlM25CcW9fOE4xSFhKakRtWUNwbTctczdOTjJMUENYd2dIVTlLbVBXNlJ6SGUwZDdCcW5DaTVRWXRveXp1dDVlekJNeXlZbnZUYncySjI4YUpRUTlURkZzekdfa2U0SG5YdGVReFpaNk5tNzRhYm9JdW5UWGdwODVxT0ltem1j?oc=5"
         },
         {
+          "title": "SBI website hacked by pro-Pakistan hackers? State Bank of India responds with 'verify and share' message",
+          "source": "The Economic Times",
+          "published": "10 Dec 2026, 04:22 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUnpWMnZsaTlhcjZNYmVtQUZKWkZWR2JaSVZyaFJrbXQ5cjVxai1rcVFVVFZ1RllyTlE3Y29QQzFmSDlWUGRKSlhXZDRadGJKVFpVNGp5dnhseGlDY2RQRHFVUnJzV2JKODYwNHFNODVDUG5wc09QVno5U25CaTZXM3gyQUxCT1BYVjZqX3Y0Rm5TNmpabFBjTk5ndFZCR254Z3RSLU9UdGJ6TnhMTUt2R1NKQXFaX0tjRXRtZW05ZlZ0X0RXYmVLTFBYWmRvb0ZlS3JrWmxVZWZ5c1lxRTRVaWNpVFdWV0t3enR1WXU4MFg2UlFLVzlOVm96WTAyQmw2cjljM09UMXhIZHRBMG12TEdlbUdFbXYwTjhJb0RKZnhaaTNhMjR1dDJIZ3NlQWdtbFdCd0ZVQXVQQnN3bGd0TWdkX2zSAcoCQVVfeXFMTlJ5ZFd2TjBuLTZiRndSZEo5YzA5eDlxX1dsLTdOTk03WkRPWExkeGY3QlVDUFBIUWJ0UHJWT0dKWE1fcXA0ZVVWa0VkMFpqWW1Ndm5KRl9ic2p0N0hBMzdBckRWMHdvaWhWamxFRVg4c19NallvVVNyUGd4YklSd1lCUjlYZVd3SDgwdTNsQkh3NFVvMV9qaTJ5WWVaTVZ4SWt5Qy1RUThqY2F0Q0hkMEltN1ZGYjVVVURlLXAtb0g3YjRYZEF2Wl9PX1hYajNIdXBjQVZRMmR5MjlSd05lc2RNQjRVUlhLTkd2d2Q5THFzWkFjOGtZRktnOVJMZjMxZ1gzdFJLOVRBVDFKb1B3VWhRcXk1dGpQN1BXeEhwVVNrbG8tR2xxLUZWT0U0eGR0dDRiTVhucEliVTFndTJWbjdMVUNjNUxaT0ZB?oc=5"
+        },
+        {
           "title": "Paisabazaar Partners with Central Bank of India, to Offer Home Loans at 7.75% p.a.",
           "source": "Business Standard",
           "published": "10 Dec 2026, 03:40 PM IST",
           "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdU52S0lBWVJPSzJHNHV6QU4xRzJyQ2RtQlVVUkJ6b25qQ2RiakctRjFJRkgzS2JmV2VmUDlPOUIwcEd5Wl9YaUVOakt3NXZ5VE1vZksyU0QyN25kWUNOMGI3ZjNLQmFVY0NXcFdPcUtPd1k4MGQ1eWFzUXE5RkU3d1JfQ2hjRC16ZzZacFItRUprTXpxWFlKM211SjJDcVpoS3pzX0QzS1lvZElWNm00dllvdkZtQTNna0Q4d0tIWDJCZlE2T3pUV2kxZUZKOS04a2tQOUJBZWUxWkZycXlmTkpoYktOcXdQMlQ0cDRZVkc3Ty15MkN30gH3AUFVX3lxTE51TnZLSUFZUk9LMkc0dXpBTjFHMnJDZG1CVVVSQnpvbmpDZGJqRy1GMUlGSDNLYmZXZWZQOU85QjBwR3laX1hpRU5qS3c1dnlUTW9mSzJTRDI3bmRZQ04wYjdmM0tCYVVjQ1dwV09xS093WTgwZDV5YXNRcTlGRTd3Ul9DaGNELXpnNlpwUi1FSmtNenFYWUozbXVKMkNxWmhLenNfRDNLWW9kSVY2bTR2WW92Rm1BM2drRDh3S0hYMkJmUTZPelRXaTFlRko5LThra1A5QkFlZTFaRnJxeWZOSmhiS05xd1AyVDRwNFlWRzdPLXkyQ3c?oc=5"
-        },
-        {
-          "title": "Union Bank of India mops up ₹7,000 cr via long-term bonds for financing infra & affordable housing",
-          "source": "BusinessLine",
-          "published": "10 Dec 2026, 10:05 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQzdER0RKRXJQbTdNc2ZSeURLdi1QZk9zOUJPVlQ4R1p0cW9QX3lodDFEdU5LVE0yRkE5OVZiWm9KMTBrLTA5U3NCNnV2UkwxZll2N3NxZzc4TllHcWVkRHZGeDhkOG1wcWkzRk1YdDhWb2IzWUdsaEdJb0ZzbFlITjFkcm9MUDR4WEphWFM5anp6b1hkUlFXRjNXUGVSR0FhN1o5LTVMT1lQc25zWDhnYjZHOExMV1ZVSjZ4N1pZeGVPTFNzSzFucEFOaW9iNV9jWUlvSGJTREdPQWlvQmpURWtVR2p3QVR2T0JQMV96WDNpRFhLdEgxRk5sZVBzZ9IBhAJBVV95cUxPLVVYc2stMFAwSS1xTmV1SWtsd3pEc0lJc292MGlaRXFDdl9VZ2JCMTNRTzBhYjR6eXdqTU1fbnB5YVgtRDA0cUhYcHBpeHgyWlRORzY5Y0VQMFlNR3pkZy04U0paam5LWkRLX1hHNE9aVmxuTy1HWkNVeFI1cTc5Y3VGa2xHVmhLVTZsV1lRR012enVTdXF4TVpHT0RqcHJQWTJfMHotc3NuVkE4cVJKOXNsaTNkSlZOZjFxMS1QdkJIanVyMTZ4cFo2eTJjOUg5cUlYMzRRZlJxU2E4eGIteUVQVFpGd2FCMHNMQTZnaDZCdjVaeW8zSkpRTkp2S1c2VEQ3Mw?oc=5"
         }
       ],
       "announcements": [],
@@ -337,24 +380,24 @@
       "first_buy": "2026-11-04",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 1394.1,
+        "close": 1395.1,
         "prev_close": 1392.4,
-        "day_change_pct": 0.12,
+        "day_change_pct": 0.19,
         "open": 1390.0,
         "high": 1400.1,
         "low": 1388.3,
         "intraday_range_pct": 0.85,
-        "volume": 674325,
+        "volume": 808912,
         "avg_volume_20d": 5157091,
-        "volume_vs_avg": 0.13,
-        "volatility_20d_annualised_pct": 14.95,
+        "volume_vs_avg": 0.16,
+        "volatility_20d_annualised_pct": 14.96,
         "high_52w": 1437.4,
         "low_52w": 1369.1,
         "shares": 1000,
         "base_price": 1439.2,
-        "market_value": 1394099.98,
-        "pnl_inr": -45100.02,
-        "pnl_pct": -3.13
+        "market_value": 1395099.98,
+        "pnl_inr": -44100.02,
+        "pnl_pct": -3.06
       },
       "news": [
         {
@@ -383,79 +426,79 @@
   "allocation_by_sector": [
     {
       "sector": "Automobiles",
-      "value": 14469269.98,
-      "weight_pct": 54.65
+      "value": 14493130.01,
+      "weight_pct": 54.7
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 26.98
+      "weight_pct": 26.96
     },
     {
       "sector": "Industrial Gases",
-      "value": 3207000.0,
-      "weight_pct": 12.11
+      "value": 3203500.0,
+      "weight_pct": 12.09
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1394099.98,
+      "value": 1395099.98,
       "weight_pct": 5.27
     },
     {
       "sector": "Financials",
-      "value": 176940.0,
+      "value": 177280.0,
       "weight_pct": 0.67
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 84090.0,
+      "value": 84050.0,
       "weight_pct": 0.32
     }
   ],
   "sectors": [
     {
       "sector": "Automobiles",
-      "value": 14469269.98,
-      "weight_pct": 54.65
+      "value": 14493130.01,
+      "weight_pct": 54.7
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 26.98
+      "weight_pct": 26.96
     },
     {
       "sector": "Industrial Gases",
-      "value": 3207000.0,
-      "weight_pct": 12.11
+      "value": 3203500.0,
+      "weight_pct": 12.09
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1394099.98,
+      "value": 1395099.98,
       "weight_pct": 5.27
     },
     {
       "sector": "Financials",
-      "value": 176940.0,
+      "value": 177280.0,
       "weight_pct": 0.67
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 84090.0,
+      "value": 84050.0,
       "weight_pct": 0.32
     }
   ],
   "performers": {
     "best_since_buy": {
       "name": "Bank of India",
-      "pct": 34.73
+      "pct": 34.99
     },
     "worst_since_buy": {
       "name": "Jio Platforms",
-      "pct": -3.13
+      "pct": -3.06
     },
     "top_mover_today": {
-      "name": "Linc Ltd",
-      "pct": -1.95
+      "name": "Ashok Leyland",
+      "pct": 2.02
     }
   },
   "transactions": [
