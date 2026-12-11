@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 11 Dec 2026, 01:31 PM IST  |  **Market data as of:** 2026-12-11  |  **Start date:** 2026-10-16
+**Last updated:** 11 Dec 2026, 02:32 PM IST  |  **Market data as of:** 2026-12-11  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,64,96,252** |
-| Total P&L | **₹18,97,522 (+7.71%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹22,95,010 |
+| Current value | **₹2,64,68,702** |
+| Total P&L | **₹18,69,972 (+7.60%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹22,67,460 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | ₹1,21,700 (+0.46%) |
-| Nifty 50 since start (same money invested) | +12.53% |
-| Outperformance vs Nifty 50 | -4.82% |
+| Today's change | ₹60,310 (+0.23%) |
+| Nifty 50 since start (same money invested) | +12.52% |
+| Outperformance vs Nifty 50 | -4.92% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,747.00 | - | ₹13,659.00 | +0.64% | ₹39,86,630 | 15.1% | ₹6,54,820 | +19.65% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹152.15 | - | ₹148.85 | +2.22% | ₹1,52,150 | 0.6% | ₹4,430 | +3.00% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,329.00 | - | ₹8,252.00 | +0.93% | ₹83,29,000 | 31.4% | ₹10,63,000 | +14.63% |
-| Linde India | 500 | ₹5,961.00 | ₹6,415.00 | - | ₹6,357.00 | +0.91% | ₹32,07,500 | 12.1% | ₹2,27,000 | +7.62% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹84.24 | - | ₹85.76 | -1.77% | ₹84,240 | 0.3% | -₹760 | -0.89% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,020.70 | - | ₹2,035.00 | -0.70% | ₹20,20,700 | 7.6% | ₹3,43,500 | +20.48% |
-| Bank of India | 1,000 | ₹131.33 | ₹178.45 | - | ₹178.45 | +0.00% | ₹1,78,450 | 0.7% | ₹47,120 | +35.88% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,395.10 | - | ₹1,392.40 | +0.19% | ₹13,95,100 | 5.3% | -₹44,100 | -3.06% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,753.00 | - | ₹13,659.00 | +0.69% | ₹39,88,370 | 15.1% | ₹6,56,560 | +19.71% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹152.37 | - | ₹148.85 | +2.36% | ₹1,52,370 | 0.6% | ₹4,650 | +3.15% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,310.50 | - | ₹8,252.00 | +0.71% | ₹83,10,500 | 31.4% | ₹10,44,500 | +14.38% |
+| Linde India | 500 | ₹5,961.00 | ₹6,411.50 | - | ₹6,426.50 | -0.23% | ₹32,05,750 | 12.1% | ₹2,25,250 | +7.56% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹84.25 | - | ₹84.85 | -0.71% | ₹84,250 | 0.3% | -₹750 | -0.88% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,015.30 | - | ₹2,035.00 | -0.97% | ₹20,15,300 | 7.6% | ₹3,38,100 | +20.16% |
+| Bank of India | 1,000 | ₹131.33 | ₹179.28 | - | ₹178.45 | +0.47% | ₹1,79,280 | 0.7% | ₹47,950 | +36.51% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,390.40 | - | ₹1,392.40 | -0.14% | ₹13,90,400 | 5.2% | -₹48,800 | -3.39% |
 
-**Best since buy:** Bank of India (+35.88%)  ·  **Worst since buy:** Jio Platforms (-3.06%)  ·  **Biggest mover today:** Ashok Leyland (+2.22%)
+**Best since buy:** Bank of India (+36.51%)  ·  **Worst since buy:** Jio Platforms (-3.39%)  ·  **Biggest mover today:** Ashok Leyland (+2.36%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,44,88,480 | 54.7% |
+| Automobiles | ₹1,44,66,540 | 54.7% |
 | Cash | ₹71,42,482 | 27.0% |
-| Industrial Gases | ₹32,07,500 | 12.1% |
-| Telecom & Digital Services | ₹13,95,100 | 5.3% |
-| Financials | ₹1,78,450 | 0.7% |
-| Stationery & Writing Instruments | ₹84,240 | 0.3% |
+| Industrial Gases | ₹32,05,750 | 12.1% |
+| Telecom & Digital Services | ₹13,90,400 | 5.2% |
+| Financials | ₹1,79,280 | 0.7% |
+| Stationery & Writing Instruments | ₹84,250 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 11 Dec 2026, 01:31 PM IST)
+## Performance (as on 11 Dec 2026, 02:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,747.00 | +0.64% | ₹13,495.00 - ₹13,797.00 | 248,016 | 618,128 | 0.4x | 33.97% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,753.00 | +0.69% | ₹13,495.00 - ₹13,810.00 | 284,596 | 618,128 | 0.46x | 33.98% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -135,7 +135,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Maruti Suzuki year-end discounts: Up to ₹2.35 lakh benefits on Victoris; ₹60,000 on Swift | check details](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZEc5X0dGbUROZ3ZKYllxeXZiSXdiZmNNRVpkZXJNQU43ZHk1OUVzY0Q4eWJOUUNQNUp1Qlc0WTBLQ3B1a0pFMVlPNGEzaTNwUUozQW03bWp5UE04aFJOR0p4NUFKUHFzQmtZVUdWMkVXN2hWYjFWTHhMMk9ZSkdjR09Vck1pY09qNHV4YlVwWFdxbWFqYUxTS09NWGdTNi1SZFFDWjIyTEV6RTdWLTV5QzdXeVlrcVI0S2NKZ0NveE8wY2lDWUxrYTA4dXI5aGhuRW9aYlYzVnRZdGdfdWZqSXBRMl80S0tDWnfSAe8BQVVfeXFMTmh6ZHFzSnRfVUx2RDU5bHVLellWUzVWWHJORnpmc0E3ZmpQSk1JMXNtemFEUE0xSzE3R29PSUpDWFBLUlFGLThTQ3RiU2dhRWhwd2VMT3VUcWphZ01wMVR2eURWdWV2dWh6UE1QZzdmYjA1TXo4b0hUcW1HMHZMRTJPRWFGdGJiWnNkcW0tajUyQW9KN3ZGNVBTUnk1S1lEOC1yYkQ0NS1QZHFzSmdCaUZjdld5cmluWUFPajBMT0I3Mnl1eGExdEh2VVg1VVFyMk5IdHZlWjI1QUpBUlFUdEhyMExxTEcyQVVlMjZLZFE?oc=5) - _Livemint, 10 Dec 2026, 09:00 PM IST_
+- [Maruti Suzuki: Why Motilal sees 21% upside on Pay Commission & margin recovery hopes](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2Qwa0c2MWtleXVodWJCSGU3NGZGSlpjLVVnZzRleXd4N3Y5TUFtVUpjdXRoTVp5VDA3VWgzTmxnNmdVakYwVHIwZlV2VHppdjhnclpPbGt2ZmdXam1GSHBmWktCRERZbXpnVGpYTVVsZXdkMmY4ckw3akpMc2pPdHpfb1JQZDBmaDVZcS1YdnVxbTRkTW4tWXFlcHNaN2tsTW9WajF6TW5Ic2RiNUdOXzNGWDBlOTB2SDhFUFZ2dk10dm1SSFNBV3FhMzc2d9IB1AFBVV95cUxPdVNiS203aktDNkhpRW9PWU14blBJaGRuODRid25EVk93a3FySGpUMnBRUkZQWlh0STFEWnVwZ1h0Nkpua2pacGJSOWRCYldySGFjaElnT2pkdlVrd2s0dTc3amVTRjQxZEhackx4QVEtcURFM3NQWHFvbkJhb29rV3dXWmU4RkxvQTZoa3VDeENqSzllMXZCbTJDUk12d3B1bHN0STZzTTRFTHNBRmdnS3hmU3dzMVVKaVZLRHBBVEhaTHRzazREOVhPUGt0MlpnWWVoMw?oc=5) - _The Financial Express, 10 Dec 2026, 04:32 PM IST_
+- [Buy Maruti Suzuki; target of Rs 16,200: Motilal Oswal](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXlET3BFYnJNOFZTV0xFSWdVZXJmb0FmTDZNeEJXcHlwY1hObm43SjNtcnhlVF9LV0psamFVQVZiU2ZCeVV0YjhNS2JyQjJORzdWNGwwLVJNVGh0RWRCbmhydTlKQmxMZUQ2eEFDMkZac2RBcXBkazdiYTBfMDhjSEh5X1F6N3h1WlZpcU1VM2NVUHNUT0Z4R1BXMUQ2LVZsT3pabmY4SzI5Wkw1UXNPaEI4elhQZ9IBuwFBVV95cUxPcHR1Q09EZ1lTU0lHNzN4ekpsWEJ3bWp6TXZrelpLNkN3bzk5MXRkY0FrX29xRWdHbEI4cFdZVWo3VFJGbmNGQjdZa0dWM1IwcnlkLVVOUEM5Yk96RkFIOUdJSVpXYXQzcmZzbWV6NmVvZTRiNHBObjFhR0RLVkYwQlQzRU9PN0dCU29ZTm5TaG1zcGNpZE9JeDdVMUxZUTZrQXAtQ3QyODlSV3RoOUhMZ1pHRmRXWmVpck1z?oc=5) - _Moneycontrol.com, 10 Dec 2026, 02:00 PM IST_
+- [Maruti Suzuki: Market Share Recovery To New Launches, Key Reasons Behind Motilal Oswal's 'Buy' Call](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDBMM0h1WVlGamczWE5RVHpnemVsVGtLLTdSUUVNYmNSWEZtb2NjMGstSEZnYWJwRG83Y3hnVlZOdjRXd0pxU25PZVlxNTBoMUpEV2tIQkRvUHhEbkY3dmRCV0hCMk54SXZtYkM1OFRvR18xcVJ1SUUxXzRuT2JrSmt0Wm1Fd1RPbm5hZ3M5bXJMeGQxYk44MS1HeGlVMk5hdnNybElub2EtOUtqQi1Qcko1cU9oelRpZlBIRTAyQTlLMkY0SWlLbnBjT2FpdDdp?oc=5) - _NDTV Profit, 10 Dec 2026, 09:05 AM IST_
+- [Hyundai to set up R&D centre in Telangana, India’s second largest by any OEM, after Maruti Suzuki](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWjY5eWp3ZEpBa0FsVkg4RFlqdXhjdWZtU2hidEtfblZnWDd2UV91SHVzeHBaOEZZamEwREhjT2RkRUhEVFh4dnU3cTZvN3VFMk0wdkFhNzN5Z25qbzZhd1MydUJlLUNfNGRSLTYzYUpEeWpqVWY3c1phVkJac0I0YVpwUnh2Q210Zl9kNy1ORnJBZjRseW15Nk1lWW1wT1ZDTFRFZF8ySzNjMWgtZUZlT0hnMmo2Nlg0OU5udmxmMTYtOGNlN2lGUXp0QUQ0b25QcXFhTkxaMlFSNnc0cDFlQnUzNHZQY1JDTE01VFc5ZTBYZ9IB-AFBVV95cUxOc1MwRTd6NHFzSEthSVpvbmFrNXlhcTc3Xy1pRVgtS0RmSmlRZHdOS21KOE8yZGJDcFdqdTEwNUlfUTRTZmJTVWhiRm9OcS1QcUNETFp4T2ZzcEExb051Vnc4YUNtYVBHOF9saHEwS2wwRlhGSmhETUdYN2RKWmVQdmttNXJhRUdaYUhZZ1RLcDdGZ3htR2c0U3RzQUw0NUdtTzdaMVBoU3lPazRYVXVKSEdjcmdJY0JoS0x2dlVRV05mMUJpU1RqOTRlWjZDX1pmWWNCMXJpUXpLVkczbzRHc1dUNmt0bmMxV2tYTEUtd0hzX3dybXB0ZQ?oc=5) - _BusinessLine, 09 Dec 2026, 09:02 PM IST_
 
 </details>
 
@@ -149,7 +153,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹152.15 | +2.22% | ₹147.40 - ₹152.95 | 17,108,603 | 23,759,731 | 0.72x | 30.78% | ₹138.58 - ₹211.92 |
+| ₹152.37 | +2.36% | ₹147.40 - ₹152.95 | 20,148,250 | 23,759,731 | 0.85x | 30.96% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -181,7 +185,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,329.00 | +0.93% | ₹8,190.00 - ₹8,400.00 | 246,026 | 670,289 | 0.37x | 25.73% | ₹6,586.00 - ₹8,336.00 |
+| ₹8,310.50 | +0.71% | ₹8,190.00 - ₹8,400.00 | 275,053 | 670,289 | 0.41x | 25.70% | ₹6,586.00 - ₹8,336.00 |
 
 **Research reports**
 
@@ -196,7 +200,8 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%](https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html) - _Business Standard, 11 Dec 2026, 11:10 AM IST_
+- [Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXNRT0VRaGZ0UXFVZjlJc1VNT0p2VWJBNTV4TU15b2ZhQXowcXAxYjI3STc5S0JnMG9ULTdYTVdCQUk5eXVYQ2JPWW5RSUFnV1M4MzhkUlR3aHV5T2FqYWNBWktTQjREdll6Vl9GbmU2X0lzQWloZ0RxN3JuWXZobkltMi1FQXVMaVlPY1dXdEJWUjlacGlTaXdhUXAxLTVsXzVPQ056WnFkWThQMHB2OVVuYy10eXRZX0kxbnZ2azZXdEVUazRFVExJNWoxUUFKLXNvVtIB2gFBVV95cUxNTF9IRE5rZ1J3UFNPanY2VVREd0t6WmFCSllvcm9fNnY1MzNiLXpLQVRCN3RhYUdBV0J2a3JfeklDaWZwMFRqV2pvQzE5OE5SQnFjcFVpcktETS1JOXc1N2tYLXdLVWhXME9qNThQc3czZVlmNkltRktLbjlLeDB2RmpqUFZiemNRcUFLeGZQYndNRFcwc3VFR3E1NnNYWU5Mb3VvSkZqeW53bFhvNHRxQVRrMzh4a3M5MkN1alpya3I0S0FObXVmMUd1clNpQndHZnR1RldfU3VSQQ?oc=5) - _Business Standard, 11 Dec 2026, 11:10 AM IST_
+- [Declared unfit, 27-yr-old Royal Enfield Bullet still starts a bidding war during Tamil Nadu police auction](https://news.google.com/rss/articles/CBMi9AJBVV95cUxORkdpT1gtVUJ1bEY4X2ZIYlZ6cFBaWUwyb0x4OGhmdXc3U3RYNzFPTm5raG1TWFNkRUxaS1c2Y04zMEhCR3dKdEdpS2hrbG81b3lUT2hQcllxeTBiOXlfSFFtWWU2WnNDZG5TNElFekRVajNVa1B4NGVNSzhLaTZsZW5rVkxmd01uX0pZOTBpZllHSmFaNjNybnRZR2JrZ29UMmg1cTdqei1lWDBxS0k0YjBYTC1yR0F0TmhFVFpmN2xkbUt2OW9qMi1ENGxEU1Y3eE8wV1VCWVI2TXctb2JYR3dISEdpZ1owOHljeEVoQ2dybnJndk9JeGY1ZjRMdk9haDlUU0MwUEFJY1ZWZkRWSUFsYnBya050QlRTY04xYXB0NUdGNGkzRFdtbEgxMDFWM0pjN2E5bmN1TldYQTZLTTRhSVQtNElPVDI3aW1RX2p0eDQ4YW0xQU42QzU4X2E5ZFB5Q2lXT3ZCQ3RrQnVzUTg2bk_SAe4CQVVfeXFMT0FRT2lOams0MTVwM2RrYmVNV1M2QzBwS0o4MUNkekpxYkozTzc3b3RmQWdZVktJLW5pNG9VeE9ra05TRXVDRGhDQ0g3ZkdWVERkcEE0R0pXLXIyT1plSnhCZzlPeDhqRUdMeXZibzBGcERRZUZ3WWtaTjhqdENvT0RQNDlEdWJKTEZ4SXozc19MUVktX0JWdmllZUVHZEEtV2V4Xy1TV3NBTG41andUN25XN3RfMS1QdTc0ZldKckxfMzJvZ29Sc1BVVURkOXAwd1lIQXBUODI4NnF2UHV4Zk5RV2JVWVJqd29HMlBzWTRaY1J5eHphaVZHSjFudm9Lc19PZm92bndUdThyVzJHY1pSaElTWE5zdm5BYWVFTGE4SVNnZjBYTFJYMWlBQVJrbUYtYXRpU0c1WlFHQjU4VnJJclJXXzdfdG1FbzViZHNtVEd0ZTBNcjY1U3YyMzIwYjBRbWdMNkdsTGlReWFR?oc=5) - _The Economic Times, 11 Dec 2026, 12:38 AM IST_
 
 </details>
 
@@ -210,7 +215,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,415.00 | +0.91% | ₹6,374.00 - ₹6,466.50 | 7,168 | 32,850 | 0.22x | 29.47% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,411.50 | -0.23% | ₹6,374.00 - ₹6,466.50 | 9,936 | 33,362 | 0.3x | 29.57% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -238,7 +243,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹84.24 | -1.77% | ₹83.31 - ₹85.89 | 16,444 | 8,207 | 2.0x | 16.09% | ₹76.41 - ₹122.12 |
+| ₹84.25 | -0.71% | ₹83.31 - ₹85.89 | 18,133 | 7,654 | 2.37x | 15.42% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -266,7 +271,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,020.70 | -0.70% | ₹2,000.00 - ₹2,042.20 | 779,861 | 1,851,821 | 0.42x | 39.79% | ₹601.35 - ₹2,035.00 |
+| ₹2,015.30 | -0.97% | ₹2,000.00 - ₹2,042.20 | 880,591 | 1,851,821 | 0.48x | 39.89% | ₹601.35 - ₹2,035.00 |
 
 **Research reports**
 
@@ -296,7 +301,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹178.45 | +0.00% | ₹176.03 - ₹180.00 | 8,968,568 | 15,430,417 | 0.58x | 34.22% | ₹126.32 - ₹181.57 |
+| ₹179.28 | +0.47% | ₹176.03 - ₹180.00 | 10,390,892 | 15,430,417 | 0.67x | 34.11% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -328,7 +333,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,395.10 | +0.19% | ₹1,388.30 - ₹1,400.10 | 1,064,128 | 5,157,091 | 0.21x | 14.96% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,390.40 | -0.14% | ₹1,388.30 - ₹1,400.10 | 1,389,380 | 5,157,091 | 0.27x | 14.95% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
@@ -342,7 +347,9 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Jio’s profits could double in 3 years. Is Dalal Street underestimating its cash generating power?](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSUNNVjlTcGZ5Vy1SZkFXbHV5ei00a0IwRW8ySmtPMGVGS2dRSkV4QUtmajFYVUVMdVFBd0pFaDhBNU9DWmxObk04S09ab1lXdVJTZWRTb0dJZHVDQW1OUHNuYW5aRjhuREkzaEhaQWVkbjRvRm5GSkhLeTNrdUFiS0VSSlQ1dWlHdE1NRWYzTGhMcE9GRnhvS0hyaEdaT0sxMVYyWk9DQjVVRnM1NHFucTMyWVRrWVRlOEFLSGdQMFZiQ19rZndnS3BDVTc2Zkh6STZzd1VMek1GWFc2cDVNOWVLWURwa3RvSXdwYUFsXzQzMmdpY044a0RVWFbSAYICQVVfeXFMTXVIc1UySVQ2cGRTdkRMcTJkU2ZfaGpPZk8yVkJEblZudTh3N1dIYjdjNTAzbllZcFRRTjE1Tnh6WkwzdkloQ2hFalVUTFQ0eHV5ckdWdmtnMU9Kdm5SV1lkT0RSeHhZZm1DdnhuLUtYUHRQeG1uRkxrR2pZMTJYWmZGWVlJMDd2dWFPS0syZzdDeHVqVm15dDNQa1dEWlI1SnZ1Wkw2Ui1IYko1YmMzWWxyT3lmU1pGMG90d0p4a3BnNWJTQm1KV1JpZE12cUJwT3h0NXQxSTRVODYwM1dhcDRqZTV0M2ttNjNTNGR1blJ3bmoxdEJUWExaRC02aF9oSGtR?oc=5) - _The Economic Times, 10 Dec 2026, 08:58 AM IST_
+- [Jio Platforms stock: HDFC Securities says 'Buy', sees up to 20% upside; check target price](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaERKNG9Rd0pPaWZGYzdWc0lpTXhwaUVNWGRHWVVOUmRwSXFjLTZ1dTYtd3dHWXZQQU5GTk9iMWF3SFY2aE5kajhILWRPR0YxNlJ0RUZwRTh6d1RWSGxVeXFOQVZYSWw5R3piNmhxYWU5Zk5mVEhRVDEtNTlscHNQY0xzbks5cHdNUlB4UGhJQ2Y5bElrU1ZqM201VGMyRng4aGtWQ0FLLWlkU2ZZOHo1NURGTEtuWHcxS185MXdvRUNTekNXS0VMaS1wdXoxd2d5V0tKeEU4X3FSZFQ0bjRxdUZZONIB6AFBVV95cUxOeEhBNHFiVjE5RFNYNTFLSjRNVjZhTnN4dER6UVowZWRsbERWZ21KQkF1NEJUNnVTZk5ybEJmdnNBZThJRFJZQjlxaDRzN3d1bjVQWndiWF9GTC1XeDloa1oyanktVFBvV3puS3NQcW1KNTFBWUFVdVZibDZUYkNvLXZCeTJ6WExXNGZuVkpla050TEJ4d0F0R29ENGpNRVg3MEZKazhGbmtCb0RnZ1cyeU9DLTRBd1dMVjRINV9CMUVsdjZQOGN4N1Y0SHA3RGhLSFZ0aUVJOGV5Mjl5X2c5aWFGekJPRm5n?oc=5) - _Moneycontrol.com, 08 Dec 2026, 04:15 PM IST_
+- [Jio Platforms shares up 25% from IPO price; HDFC Securities sees further 20% returns with buy rating; check target price](https://news.google.com/rss/articles/CBMilAJBVV95cUxQQTJQbTFsTGZDRWN5V25xUm96OWZ3bzF5WWRnTnl5ajl6QlVSRk9WSzk4QzRkMTZ3eFRiRTNJOGxBdVBmTTJhMDJuMklDelJMSk1wMUZDSWdLUU1ZZnFSYlZlQy1paThmTWxhb3QxeHlueFJfSURaclVUY2pBaHdpTnlDNE9vZktHRV9DN1ZBc0FTNDhzeGNWQ0tFa3N6VG4tRnRGb2NXVjEzOHlCNXVQVm0wU2pUYlNWSUM0ZWF3dlExdUVwTjZqMmVTZ2Z1VVBBQ19KWHhqRDF2WktmR0w5X3hqYnVYc1VOV1lHVHg1WmFrSG5lb1pyRVV4SnFEaS1ZWEFJRFhJOUZsSUd4LWZZcVhya2LSAZoCQVVfeXFMT2Z6dHZySDJuMTVPb3ZoU1NTbHpZd2dObG9mcjEwM20tZ1NmdUc3T2dpZ0ltai1YMnExelRWc1p0dVZubERVSkVhbU9fVkR2ajVIMzg3a01BcHRYajhuSlNzT0NPWEp1RHpwdkZnalQwVEMxVTE5MXVzTm94SllqaXpkejRESW1LT2lKNVdFcTc3NS1DZ2VZRWUxaGNWQ2M0c3Iya2hFOElZcVotZFZhR3ROaVVFcnhLWDg5M3NvVU1tY2xWNHJyVkdiV0xXel9Fd2t1dTY4ajhJdDBvNEY2UWVrNmo0SEFVX3lsb0djSzZqUDQ3UmF4WDJQeEZXc19qVW82QkE2UUNYSkwwcHdPNS1YUHRFeHBkcUJR?oc=5) - _Livemint, 08 Dec 2026, 03:28 PM IST_
 
 </details>
 
