@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 15 Dec 2026, 03:31 PM IST  |  **Market data as of:** 2026-12-15  |  **Start date:** 2026-10-16
+**Last updated:** 15 Dec 2026, 03:32 PM IST  |  **Market data as of:** 2026-12-15  |  **Start date:** 2026-10-16
 
 **Snapshot type:** End-of-day final snapshot
 
@@ -57,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 15 Dec 2026, 03:31 PM IST)
+## Performance (as on 15 Dec 2026, 03:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -281,7 +281,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Buy, Sell Or Hold: Milky Mist, Suzlon, PC Jeweller, ONGC, Ather Energy, Bharti Airtel Ask Profit](https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEhZZy1wanlud3BEc0htWHUxOFZuRFk2SG1ObnQ1NlAySzY1R0xvYXB1MHVaYTZXcllEeEFnU1NPS0tVM1MtNkZBWTlBcEpsRzMtTWZfQk4zLXFSdWhmdFAtQmdJZGpObEJCZkd6QVNOMzJtRHJ4REQ1V25pUEVsdUZvSHdHLU9JRmhheHdvcEZiZVlITlV2c2lDMjhqMF8tNkNkRXVpZFBfc2FTc1dHeHF3eHMzdVVxeHFEdHB3RThoSm8xWDNHaS1kbDkydw?oc=5) - _NDTV Profit, 15 Dec 2026, 03:08 PM IST_
 
 </details>
 

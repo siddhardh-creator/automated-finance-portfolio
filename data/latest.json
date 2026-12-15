@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "15 Dec 2026, 03:31 PM IST",
+  "generated_at_ist": "15 Dec 2026, 03:32 PM IST",
   "as_of": "2026-12-15",
   "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
@@ -270,7 +270,14 @@
         "pnl_inr": 376999.95,
         "pnl_pct": 22.48
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Buy, Sell Or Hold: Milky Mist, Suzlon, PC Jeweller, ONGC, Ather Energy, Bharti Airtel Ask Profit",
+          "source": "NDTV Profit",
+          "published": "15 Dec 2026, 03:08 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEhZZy1wanlud3BEc0htWHUxOFZuRFk2SG1ObnQ1NlAySzY1R0xvYXB1MHVaYTZXcllEeEFnU1NPS0tVM1MtNkZBWTlBcEpsRzMtTWZfQk4zLXFSdWhmdFAtQmdJZGpObEJCZkd6QVNOMzJtRHJ4REQ1V25pUEVsdUZvSHdHLU9JRmhheHdvcEZiZVlITlV2c2lDMjhqMF8tNkNkRXVpZFBfc2FTc1dHeHF3eHMzdVVxeHFEdHB3RThoSm8xWDNHaS1kbDkydw?oc=5"
+        }
+      ],
       "announcements": [],
       "weight_pct": 7.71
     },
