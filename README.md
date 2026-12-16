@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 16 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-16  |  **Start date:** 2026-10-16
+**Last updated:** 16 Dec 2026, 08:37 PM IST  |  **Market data as of:** 2026-12-16  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,600.00 | ₹13,600.00 | ₹13,653.00 | -0.39% | ₹39,44,000 | 14.9% | ₹6,12,190 | +18.37% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹149.35 | ₹149.35 | ₹151.81 | -1.62% | ₹1,49,350 | 0.6% | ₹1,630 | +1.10% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,430.00 | ₹8,430.00 | ₹8,460.00 | -0.35% | ₹84,30,000 | 31.9% | ₹11,64,000 | +16.02% |
-| Linde India | 500 | ₹5,961.00 | ₹6,286.00 | ₹6,286.00 | ₹6,416.00 | -2.03% | ₹31,43,000 | 11.9% | ₹1,62,500 | +5.45% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹83.19 | ₹83.19 | ₹83.85 | -0.79% | ₹83,190 | 0.3% | -₹1,810 | -2.13% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,050.10 | ₹2,050.10 | ₹2,061.00 | -0.53% | ₹20,50,100 | 7.8% | ₹3,72,900 | +22.23% |
-| Bank of India | 1,000 | ₹131.33 | ₹163.30 | ₹163.30 | ₹174.39 | -6.36% | ₹1,63,300 | 0.6% | ₹31,970 | +24.34% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,362.10 | ₹1,362.10 | ₹1,379.40 | -1.25% | ₹13,62,100 | 5.2% | -₹77,100 | -5.36% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,600.00 | - | ₹13,653.00 | -0.39% | ₹39,44,000 | 14.9% | ₹6,12,190 | +18.37% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹149.35 | - | ₹151.81 | -1.62% | ₹1,49,350 | 0.6% | ₹1,630 | +1.10% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,430.00 | - | ₹8,460.00 | -0.35% | ₹84,30,000 | 31.9% | ₹11,64,000 | +16.02% |
+| Linde India | 500 | ₹5,961.00 | ₹6,286.00 | - | ₹6,416.00 | -2.03% | ₹31,43,000 | 11.9% | ₹1,62,500 | +5.45% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹83.19 | - | ₹83.85 | -0.79% | ₹83,190 | 0.3% | -₹1,810 | -2.13% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,050.10 | - | ₹2,061.00 | -0.53% | ₹20,50,100 | 7.8% | ₹3,72,900 | +22.23% |
+| Bank of India | 1,000 | ₹131.33 | ₹163.30 | - | ₹174.39 | -6.36% | ₹1,63,300 | 0.6% | ₹31,970 | +24.34% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,362.10 | - | ₹1,379.40 | -1.25% | ₹13,62,100 | 5.2% | -₹77,100 | -5.36% |
 
 **Best since buy:** Bank of India (+24.34%)  ·  **Worst since buy:** Jio Platforms (-5.36%)  ·  **Biggest mover today:** Bank of India (-6.36%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 16 Dec 2026, 05:26 PM IST)
+## Performance (as on 16 Dec 2026, 08:37 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -133,11 +135,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Maruti Suzuki taps BPCL network to bring car servicing closer to customers](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeGV1bGZlYldvVjRPbE92WF9tQ3ZFZTRKZDZpN3E5ODk3elBKb3pWQ3NGWURaOXJZSXNSZHc2bmtqWC1kbnZNMlFzektkWXctVDBJWWFNUGhJaFY1THQ0T2lyV3ZUaHlIblZyZ213N1FWdVBkcl9YY09SZGxnaU9pYTE3RDNNcTNjdC1HbUZKbWVmQ041aEZOcmYwOFctZHJ0amJOZGNmeVQwM2ozZ2syVmRybWZ6VDA2czE1R0xLQmdiV1Q0ZTFPZEE3cUhPYXZyem1EZ3lzYndyTUtNZElPbGFUUWVGM3fSAewBQVVfeXFMTmc4RnFsYkhGT011bDhkSkM5cTBuX2ZtbGJXcW8zcHVXTDBDVkQ3X0YyeTdKbjZOb1FwcTBaT0o5WHk1RUFxMkNualdkU2RSdVhwU2I1MUJ2OFJNVkp4UGYzVmlCQXEtTTVLQ3NyY2dYamFaUEozU2tZVDlnVURJX2E2d2RqOEdVOHBuODVXREJsV3JXYVQxMmRuekNDVHBIYlpnNVljNjdaeGF1VDh1SXoxQ3hjYWtwNGMwUmNnX3JxdWxrM0xVdV94WTU5VzgtZUwwdHUtMUU4OGp6dGpIVExTY2dHd0JwV2ZNelI?oc=5) - _The Economic Times, 16 Dec 2026, 04:08 PM IST_
-- [Maruti Suzuki - HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMkNnY3VlYWxjY2tRNXJTcVVLXzdmUjFJbkwxdS1kOUNVdjFwbWZobFlMRzN4WWZzWDhXdFRCQXpzcDhtQlVIYnpOd0dMMHprWFJ3ajFWS0hqUjlHcll6SDVUR1hjdlpucFRpaXFWQ3lZR21nc2JqQnVDWTFNV0hfTHJWN0JwWjFmWjcyamxmUEE4Z1hFZXlyUGtTV0xsdzA2aFNZeWVXMUxuS29lWGp5UXNzX3VNaVl2WHlQcEZiSllEX3dEYTR6Z2pCdUJzT1BWMEd0cld4cDlENDR4SGtIaHlQSHpxUUhRS1U0Sy1PdWkxa3VRQlQ4?oc=5) - _The Economic Times, 16 Dec 2026, 10:46 AM IST_
-- [Maruti Suzuki shares in focus as automaker hikes prices by up to Rs 30,000 across models](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdHZFa2JLMGtUTEY0bUlnR2pqNDhGZGxiYnhGc003TEpyakRkQ19ZMXBOekp4M0RWS242LWc0OHgzQWQtZUhwM2cxa3hOOW5MVWlJSEFoTHE2TWMyUUwxQWFILVJfTHpvZmR3bXdpZXNDdmp5SF9Vb1l4WDJFMkVPaHFkRnVjR2xZZ2ZEOXBOSXJjN1JwVy1DZUthVkR0Q2otWGZZSURNanFELUE5WmNSNWFoMTRKN3ZHa0t1RzQxZUd2djR0bUJ0bXMyczJtb2pBOE9uaTZDZGdFR3RNMVBpWTd0d0VGcnFaZnlGRTJuTk5vUXp4bzBSMNIB-AFBVV95cUxQdHZFa2JLMGtUTEY0bUlnR2pqNDhGZGxiYnhGc003TEpyakRkQ19ZMXBOekp4M0RWS242LWc0OHgzQWQtZUhwM2cxa3hOOW5MVWlJSEFoTHE2TWMyUUwxQWFILVJfTHpvZmR3bXdpZXNDdmp5SF9Vb1l4WDJFMkVPaHFkRnVjR2xZZ2ZEOXBOSXJjN1JwVy1DZUthVkR0Q2otWGZZSURNanFELUE5WmNSNWFoMTRKN3ZHa0t1RzQxZUd2djR0bUJ0bXMyczJtb2pBOE9uaTZDZGdFR3RNMVBpWTd0d0VGcnFaZnlGRTJuTk5vUXp4bzBSMA?oc=5) - _The Economic Times, 16 Dec 2026, 09:14 AM IST_
+- [HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside](https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms) - _Economic Times, 16 Dec 2026, 10:30 AM IST_
 - [Stocks to watch: Maruti, Bajaj Healthcare, Juniper Hotels & Jai Balaji Inds](https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html) - _Business Standard, 16 Dec 2026, 08:06 AM IST_
 - [Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here](https://news.google.com/rss/articles/CBMijgJBVV95cUxNVXlCdDBqU3BHdy1aS0ZUNkR0bFJSb05EYmhiN1lQRnZsZzFVbmMtdlVoUmtaZm5fd0NuWFlQRGR3WDR6c0ZwWTdkUEN3RUhDYzJtX3d3bVVEcDV6RzU0WkhIclh5SnRJdy1ySGVXWjVNY0hiczFKMHZ2R29tUWRYUHA1YkxPOV9Ydk4wZ2FfSUhzWUJsRHE0akE3SnI0cThCd0gyMURrR0JLRjBJc1JFTHlSOE1uS3ZPeGtQbFhUTEJWTzc2bFAyZVJrUnJtOGZ3ejNOa0owaUtSWXF0QTF1dldoY3NtcWxfSU5MeS1VSjhTY3RXMTZMSmVFOWZzUE5FQ0w4S1VxOE5rcVF6OGfSAZMCQVVfeXFMUFZtbEhkRUdveVZOeF9KMlJDbVlybkh5c29WcUNYWTF6Q29pUm9CSGt2NVlBemFfTEtlS21qaHhpOUQ4aERsZWhJZG1yRjNqYTRoS21wVlRWdC10SGNQanpmRFNLSHpSa1dkcVh2eC13LWNUNUM2YU9MTzJ0MGpkUk9lb3dlQUwwUzVJdGFWZDRBbEhjUEkxX1VrcFAwVmxiNDlnaGl1eWQ0czFibkdOa2JQSThLYkZrME53UXBkdG1GbFZhQjUzWTE1cU42WDVIYVFmLWFOSENBU1llTVhZY1M0Q0hxN0dYay1SUW9tSlkyTHRmN1hEcG16TFBwcDlLU2VYeGh6Q3Aza0d3Qk5iUnZEbTQ?oc=5) - _Livemint, 16 Dec 2026, 07:29 AM IST_
+- [Stocks to Watch Today: HDFC Bank, Sansera Engg, Maruti Suzuki, HG Infra, Nykaa, Saatvik Green Energy,...](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOMUo3RTVRZXgyOHMyOFNibEZ0SGtrOWVMUE1pWVhNWHZTRTEtTk9EMjZYSV9NNDlnNWhzdVl1TDltNGZjejNfbUMzV3Rkam5sb19Rek92dWFrRUw1aXRINWRXdFNWMk5hZmtvR1JHeG51aGF2bEZOZHBhOElIVXQzWjgwX1JSak1SX3drZm9SSFByb05TQ0xFbFQ4UlA0WllvaXVNdkFHcFpURFhoU2lFUFk0dzVfZTVseWFhNUhqaVJhTk1SZW9JLUtGNlByS0U1a3FlbjhBZmQySEJYQjVKVG1EUU1nUGgtWXV6SGxyaUstSnVUdS1WcG9aZlowSFhqazRvZEFZUDlQY19malpfWktHUWRTSURRcUN0M3VGNWM2bHZIdUp0YWRsbDBiR1NGQWxSM0k1VmpZZ0Jza2p2cTN30gHHAkFVX3lxTFBzUTF3VDhsWHYySW9xMFZ0bkVtTERYLVlnNXlUNlZtX3VsWkNfOGRhVGlYcklubEpJZzRucVMxeVljWEQtUl9ISnp3WFktUEFpN1d3Y1NnYlRldEc3UTVNRkxiWmpuUmNFVkFXY2laNkJrYk1WN0dtN3F4WUlBaEdZN2ttYlpHak5KUWE3bGdXTG1FWjZIT2JjYWxBNG5zb0hMVGFYT0xQX1MxSzI5WDRjd2ZKeTZHM3Y4TTZoNTdPbUxSYjFxRDEzRDY3LXNkUGdzQmVuMjB2Sk9JeFczWU9HZTVRcmRYSkJIdWNmR2JpM3R3cnpjWHc5VmNpQm1Xc0dRYjJCc2Y4RmxYWTZ0bVJ2RmJWMFJIUGo4N2pvRjAtbUd0aDBXY2x2TmN5VmRfN2dwT0tsdTBIdHpVVXB1Z2ZFRm9LLUppQQ?oc=5) - _Moneycontrol.com, 16 Dec 2026, 06:50 AM IST_
+- [Stocks To Watch Today: Zee Entertainment, PNB Housing Finance, Grasim Industries, Tata Elxsi And Maruti Suzuki](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSndBem4tZUVDaEs0Y3M3ZVdhUng0LVg1aVNjYXl5YjNMQnJBanNld3c1aUVEZ2ZveXczOWVpYzU2ZVZ3U2R5S2xaNjhJbUUwSXJsdFpJdTQ2MU5pT0FZY3M2ZmpOU2FTcmhXT3JieDhWSFM1Wld3Mlg0a0l1eVIzV293MTRESS1MdjBRblpjUElWNE1tZV9laGs4VXV1M195SFVoa18za3ljV2FNcFJPNHJ5VXNXeXFZQW85VGRPYXRDS0t4VmI2dHNRU182ZVpZRUFxQmt5bXZYTkdjSHIwMWY3azXSAewBQVVfeXFMTXNXNmdqdm8tRnJnSkN1dWhKcnNQTlF4QXNNbV9KckdZU2ZjMWZlUTVib0tDTV9Ed1Q4OHFzWFlmTGwxRFNiY3JYNkFOY0R6eTVHM0F2QTYtSTc3MWZTcDhzRVQzcUxhTkpzTklaaGEtc21hYUdUamVpVmV0Ui1PRWxrNmVYc0dZUGhQTl9ZSm5GLVlkVVBDSDQwdXNmM1VxZWY4Yzk1RFlZUHRzenRQc29MZ25raDdLQzR1ckExT2NMUVpWcWUzbGhUSHpsbFVNUGlJWGp1QURKbWpieno5eTkwSGdLWlJPcDFOWFo?oc=5) - _NDTV Profit, 16 Dec 2026, 12:00 AM IST_
 
 </details>
 
@@ -285,6 +287,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Ather Energy Investor Analysis | StockIQ](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEl2bmFMS0liY3JKLTJqeGlmZjF2SmVyT1R6YXZrMDRyYUhSd0lRRDZSaHU2ZVJ6cUdhWkZhSURNTVBHQ09FM2NuOEVxLVZ4c3EtZF9kY0liSkJqTk92NFF2WFBkWnM5VktPSE5wS3gyUDBuUnZCVk1BZUlVaFJYaThHcU0wdlo5V2MyYzNYUQ?oc=5) - _The Economic Times, 16 Dec 2026, 07:01 PM IST_
 - [Ather Energy, Laurus Labs, L&T top stock ideas by Motilal Oswal; here's why](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3JLYWVVUVMtWFlJTm1YSXVadHV5X2RUYVBhaTZ4X3NiSEFXQ05jemRGSmJrX0VhY1p3amVyelBMNHlBbzlCNkFKSGk0c0tTTE56NWt0TVBkSmlVZkFuSXVHSUVoUlV6V3JZWWpBQ1otTF94SUtqLTc1bVFGOVZIWVpsbGFObGQwb2pORXVVRVdLeTlLQkFjbWVObmY4Y0dMOVZzcUF4eGZzVjRHdk5nakVkQl9qS1JlMlN0M2lYeEdwNWZCNkZjd1hmRHRYdjFid0laMVlB0gHbAUFVX3lxTE1SWlRGUllRdzJqMzVrRWpPbXZSVmYwSXBZdElZMWhjczhmaFVJaWZoLWREalB6ZlVRUE5sU04xaTRNd004SUtUOXNOekZBQzFWRTk3dW5RLXJsSVpjX1VPc3BHX2M3bHg3UVNYVDhxcW5ERmdmYU5kU1NqZVd6c1Exbzlwd0dWcEVMczFlUmRnZFlvVFpkX2RpNmNsU2c3MG5WYlVSa0tMdkVRd2JRQXFnOGZJcUpSZ2p4YmlKRkl0M2pPZDhELWp0cUF0b2FOelRBQzgyVGFtTUdodw?oc=5) - _Business Standard, 16 Dec 2026, 07:53 AM IST_
 - [Ather partners with Sarvam AI to bring Community Day to Hindi-speaking audiences](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUwyUzNkajVsUjhrMTFGSklraXNQaFpFdWNXQXdoek1wcW9nc28zSjNpcTNrYWdGSHprMGkzemU2bmpNS1pocklUUnJ1MVJVLXVPOEM3WWlrVmlnUElhZTNCaXF2ZWF6T3JSU0p0Ri1EUzJHMzRreTlnVmhyTFhfdlRFOC1JUlBVcWlCc0VIMU1FQXBkUDZSSnIwZlJHcTBJMnZsOEU2dzZCQWJBUzFUUWVrbDlSQ1dveUktakFrQTJBeW1ubWFXbmNMN1UtZ1ZlbjFPYWJIV2JqUEJxR1hiSNIB5wFBVV95cUxPTmRrR05WZGVnaWFtc0FHZTV1cWtadTY2T1lOUEF4aU0zbmRBbWFobWRoRGp4aE0tOGJBdEVJOTU4N1NhTE1heU9sTHVDOU5uWW1ESEFtdWdrQS1NNER1NDZpeko2M2dIc0V0aHNMTXhzY2ZVNllUNDJNZzZHd3NVNmFOVHZDUURybDhfRjE2QjRhejlmb19UY2NXLWo0Yl96R1gxQkNiOFNYUmFSX284S3JrekdwYUZxM3FaVVk1ZUExRXRFMFMxSTd1Rnlad3hwU21TUUlzZ0JxZUdfRzlzSTdkNjNGYXc?oc=5) - _BusinessLine, 15 Dec 2026, 07:11 PM IST_
 - [Buy, Sell Or Hold: Milky Mist, Suzlon, PC Jeweller, ONGC, Ather Energy, Bharti Airtel — Ask Profit](https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEhZZy1wanlud3BEc0htWHUxOFZuRFk2SG1ObnQ1NlAySzY1R0xvYXB1MHVaYTZXcllEeEFnU1NPS0tVM1MtNkZBWTlBcEpsRzMtTWZfQk4zLXFSdWhmdFAtQmdJZGpObEJCZkd6QVNOMzJtRHJ4REQ1V25pUEVsdUZvSHdHLU9JRmhheHdvcEZiZVlITlV2c2lDMjhqMF8tNkNkRXVpZFBfc2FTc1dHeHF3eHMzdVVxeHFEdHB3RThoSm8xWDNHaS1kbDkyd9IB1gFBVV95cUxNczlEeV9hN2FpdFZiSmhVSFhPNWpBWUQ4RjlkQjRXTHJTYS1TVUc5RDRCbGlZeUJMNkJBdExkclE0bTlWNk9UWFp3Y0prOGFLTzJYX2ZsUmp6bjNJYVhacWFDZ2pHbTcxNVM0d2ZfMDBJd0dBcEhrQU5XQVFNaFJrU25JMV9uNGJXUmo5N2t2NHZnbVFLS3hKa0Z1LWFjNXJBVTJxUFlCbW5pem1wOGU2NjItTTdDUGQteHM2Vy1WbnFTVVJnc2JwcmcwQmNvVnhjZ2M3T1BB?oc=5) - _NDTV Profit, 15 Dec 2026, 03:08 PM IST_
@@ -315,7 +318,8 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Central Bank of India among 3 stocks close crossing below VWAP](https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms) - _Economic Times, 15 Dec 2026, 09:18 AM IST_
+- [Higher EMIs ahead on SBI loans: State Bank of India hikes EBLR, RLLR and MCLR rates; check latest lending](https://news.google.com/rss/articles/CBMikwJBVV95cUxNcFkxOURDWmMyN0R1NkNiWXhxMG9tVmZPNGlXNHhLWGJzTFBQdGRmcTF6cEk5NDExaVkybkpNNjcxRUlXYmY0dDR0aUJ5bjVQZkUzM2FqSXBvUFU0c21RdXJxUml0WTFZSjB1Y2piSTlZbWVuLU1vWGd3aTVkUG5SUXFPbi1RRlVSa0t6YjgzNm1ZSU9vUWQ0ZFVRVzdBUncwd2xldDZISEhreDlNQXVFck9pNVltM0hhWnBDb0dQcEJaUWJTNl9rdHZUbWkySXozdk9sYlhwUnU2SGYtS1ZuUXFzOW9kZDlOeWdPT18tWncxRzV2R1RBWVZkUmdjLXd2THFOdHNIaVpJbjZiWE94LVZkWdIBmAJBVV95cUxQSTVXR0lEUUZlSnpQRURRRnJ2eUJqenVXOFdiUFRWOVYwY0xtZTA2YVlRRndOYTVEMHB3SjBwMllrLU1KU2NfMXRhSVRtbGY0c2N5ckFEOXI1QXV3Q2g5cE5oUVlJek5qZjI0RFY5WVBFVmpOZENSaHdZWkFyZXRoZDVrQkhfbHIwbkcyQmZjTnB1dWpxZ1drRjFIWVdmSjY0VkFUb0xISENBRjlGcmJRdk0yaEpDUWxuemNYTDVfUkVlVXlodkVGOGVWLUtDQTJrNWtYWGpRTkt1eHZrUF9jXzFMOUd2V1R4MHJuNVlUSGUxZmJtTXVNOEtxVVZTeEt1bUkxYTVhV1dUVlE1WjVtNFJhVkRvME03?oc=5) - _The Economic Times, 15 Dec 2026, 12:48 PM IST_
+- [Central Bank of India among 3 stocks close crossing below VWAP](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNFJpV1ZXTldSOTNlQlJ5VGVDQi1kdTZOdEVhZ3JISTNzRzNBYWEyWjBjWE9OWGhJenlCNnprQjdZc2ZzTXd1NGRva1hQcFdYVHJvUkx3S2h3RG1pOGRmdXNJSDdJZGFweHhSWnM1eGxBbWUyVm41em1HVW80YlFXNmE5TFgzMVRraHJDcDJOb1FIMkFRQlVzYkFyci1aSDd1S1gzUkJtWlk2cXJFWjR5d00xMkw2S3l2QmpENnJfRjFUUmtEeTJRankzdTZBdWdqS2pTOU1nZXBXLXVUbGF3?oc=5) - _The Economic Times, 15 Dec 2026, 09:27 AM IST_
 - [State Bank of India sanctions Vodafone Idea loan, other PSBs may follow](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcGhVMk8wYjZVMWtvYV8xYmpOTjJEUDlyQm91MEpPS25pcnp2WFh2YmMtdG9NUjZFVnJReWlmbk5YSmVQUURXdVF2WmdkTXFGV1hVcDBzb2hVYmZWaGRvNGRabmlWYTgxSFhYOGlrM21LOGFxVzJ2YkNySGJhZTY2ZzdtYktOLVZXWDBrRHpzT1dFVGFqckZTN3ZPanR3SXhtSTRCV0xGdEZrSXp4QjRQNndaeTB1T0ZiNFM4REpoMHNVX3VlWVIyLTJMZk5JaC1HYnNMaW930gHbAUFVX3lxTFAyUEx3QVZWSHhOdUREdldHZmRnalhITVdrUVBjeHNSWEJpU1hzQ2N5ZGhFYnY3dXFST01MVmdWX094OEtfU29xSTR5MHJ5dUFFQXZlaG9kZ0RrbEhLM012S1JOT3ViTmtTTVBQY3VLWFlGc0drNEVLY0RwclBacFQ4cWZ3ZnphQm4tQVBkYzg4V1JaX1B6dnhBdXhzLVVjcTNqVmNBQ0hQdkNqU29sWl9yTnVNMHJCcmdlal80bEVPTkZGaXBuU2ZUb3k4cHdBQW1xSnJiQWlEcGR5Zw?oc=5) - _Business Standard, 14 Dec 2026, 11:21 PM IST_
 
 </details>
@@ -344,6 +348,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Share Market Highlights 21 Aug 2023: Sensex gains 267 pts, Nifty ends at 19,393; Jio Financial Services loses 5%](https://www.thehindubusinessline.com/markets/stock-market-highlights-21-aug-2023/article67217102.ece) - _BusinessLine, 16 Dec 2026, 05:54 PM IST_
 - [ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRVZNR21ITmNhRVlRTVhJeGNoX2lYZTZnRm9YZldiS3JEYUNTcUw3YzhoVGZYN0dmM3ktSzVRYVVieDF0WUNja3FMNXEycWxkdzhoeTE1V1NOZzVneFAyVFlXZVZkTVRnUnd5TWZiWlkta1NSc195RDJlWWpfV0R1b0w5OENDeGN3ZEowa2prcThzeFFRbUFFbnI1bVBFRG96dUFrX0xhNFNMM1RRUUVtWEdZaGwwT0pfd2FCbzQ5UHplOS1zRmkwcnNKUjNRT082aEZILVJkRl9LSkdGQnJKdEVpVHLSAeoBQVVfeXFMTmpTeFBnMmRlMXRxdDc1OWtjejRvQ1hVRUJFLXdOb0pXQW5DNV9pZnNnbU5ySDlVcFBJUmcwLUhLZDlVTUZMcWljR1p3RzNJVjJ5N3pnLWNNbmdZQUJkY0RoWGVBdXJtOW5kUllKRXRka0RyQUlxQ1dDS1FDaU1oOExhNkNBOXlxa2hrOXAtc2hlYkFqUTNWbGIyTDNzeUdaNWgxSlRiQm92Q2dOSGdnYlJhWUxwbko0NUVoU2xwTk1wUHFrVTBHQ0VRSElKckdQUHBHNFlWMDBhcUtkdDlnZmIwUXV6aEp3VEJB?oc=5) - _Business Standard, 16 Dec 2026, 02:47 PM IST_
 
 </details>
