@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 16 Dec 2026, 09:32 AM IST  |  **Market data as of:** 2026-12-16  |  **Start date:** 2026-10-16
+**Last updated:** 16 Dec 2026, 10:04 AM IST  |  **Market data as of:** 2026-12-16  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,65,36,532** |
-| Total P&L | **₹19,37,802 (+7.88%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹23,35,290 |
+| Current value | **₹2,65,99,172** |
+| Total P&L | **₹20,00,442 (+8.13%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹23,97,930 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | -₹62,410 (-0.23%) |
-| Nifty 50 since start (same money invested) | +12.18% |
-| Outperformance vs Nifty 50 | -4.30% |
+| Today's change | ₹230 (+0.00%) |
+| Nifty 50 since start (same money invested) | +12.04% |
+| Outperformance vs Nifty 50 | -3.91% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,581.00 | - | ₹13,653.00 | -0.53% | ₹39,38,490 | 14.8% | ₹6,06,680 | +18.21% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹150.61 | - | ₹151.81 | -0.79% | ₹1,50,610 | 0.6% | ₹2,890 | +1.96% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,400.00 | - | ₹8,460.00 | -0.71% | ₹84,00,000 | 31.6% | ₹11,34,000 | +15.61% |
-| Linde India | 500 | ₹5,961.00 | ₹6,390.50 | - | ₹6,375.50 | +0.24% | ₹31,95,250 | 12.0% | ₹2,14,750 | +7.21% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹84.70 | - | ₹84.02 | +0.81% | ₹84,700 | 0.3% | -₹300 | -0.35% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,075.10 | - | ₹2,061.00 | +0.68% | ₹20,75,100 | 7.8% | ₹3,97,900 | +23.72% |
-| Bank of India | 1,000 | ₹131.33 | ₹169.40 | - | ₹173.11 | -2.14% | ₹1,69,400 | 0.6% | ₹38,070 | +28.99% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,380.50 | - | ₹1,379.40 | +0.08% | ₹13,80,500 | 5.2% | -₹58,700 | -4.08% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,673.00 | - | ₹13,653.00 | +0.15% | ₹39,65,170 | 14.9% | ₹6,33,360 | +19.01% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹150.12 | - | ₹151.81 | -1.11% | ₹1,50,120 | 0.6% | ₹2,400 | +1.62% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,462.00 | - | ₹8,460.00 | +0.02% | ₹84,62,000 | 31.8% | ₹11,96,000 | +16.46% |
+| Linde India | 500 | ₹5,961.00 | ₹6,378.00 | - | ₹6,375.50 | +0.04% | ₹31,89,000 | 12.0% | ₹2,08,500 | +7.00% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹84.40 | - | ₹84.02 | +0.45% | ₹84,400 | 0.3% | -₹600 | -0.71% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,061.00 | - | ₹2,061.00 | +0.00% | ₹20,61,000 | 7.8% | ₹3,83,800 | +22.88% |
+| Bank of India | 1,000 | ₹131.33 | ₹167.50 | - | ₹173.11 | -3.24% | ₹1,67,500 | 0.6% | ₹36,170 | +27.54% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,377.50 | - | ₹1,379.40 | -0.14% | ₹13,77,500 | 5.2% | -₹61,700 | -4.29% |
 
-**Best since buy:** Bank of India (+28.99%)  ·  **Worst since buy:** Jio Platforms (-4.08%)  ·  **Biggest mover today:** Bank of India (-2.14%)
+**Best since buy:** Bank of India (+27.54%)  ·  **Worst since buy:** Jio Platforms (-4.29%)  ·  **Biggest mover today:** Bank of India (-3.24%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,45,64,200 | 54.9% |
+| Automobiles | ₹1,46,38,290 | 55.0% |
 | Cash | ₹71,42,482 | 26.9% |
-| Industrial Gases | ₹31,95,250 | 12.0% |
-| Telecom & Digital Services | ₹13,80,500 | 5.2% |
-| Financials | ₹1,69,400 | 0.6% |
-| Stationery & Writing Instruments | ₹84,700 | 0.3% |
+| Industrial Gases | ₹31,89,000 | 12.0% |
+| Telecom & Digital Services | ₹13,77,500 | 5.2% |
+| Financials | ₹1,67,500 | 0.6% |
+| Stationery & Writing Instruments | ₹84,400 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 16 Dec 2026, 09:32 AM IST)
+## Performance (as on 16 Dec 2026, 10:04 AM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,581.00 | -0.53% | ₹13,571.00 - ₹13,840.00 | 48,629 | 581,000 | 0.08x | 32.53% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,673.00 | +0.15% | ₹13,531.00 - ₹13,840.00 | 92,648 | 581,000 | 0.16x | 32.37% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -135,7 +135,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Maruti Suzuki shares in focus as automaker hikes prices by up to Rs 30,000 across models](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPenJjRFRrcTNBR29vSkZFMlhmeVVFbC10U2p0YlBCenRSLTRxZy10M0YyOEVFUGtVQXRkN3NXeGxhU0c1bTc1TVIzdUdIdUlhWW9Hb2p3WGQzd2dtQVFfTHJvRjc5SlhUcVJ1bUlTdm5oSXRGc2JuRG1XSkd6Z0x0RTZ1WlJHWU9TVGZLRHBXMWRNajUtNTNhUWR5NUM3NXBNRE1PNm1vdXZiZWEyWk5kSU9UUFhRWnNkRkV6NUVCV1M1V2ktVUJFMTJ1Zkx2cWM4QXVMSHY2STdrYTRIOGxvWk83aGMxaWE3aDhZd1d2WEU3QUnSAfgBQVVfeXFMUHR2RWtiSzBrVExGNG1JZ0dqajQ4RmRsYmJ4RnNNN0xKcmpEZENfWTFwTnpKeDNEVktuNi1nNDh4M0FkLWVIcDNnMWt4TjluTFVpSUhBaExxNk1jMlFMMUFhSC1SX0x6b2Zkd213aWVzQ3ZqeUhfVW9ZeFgyRTJFT2hxZEZ1Y0dsWWdmRDlwTklyYzdScFctQ2VLYVZEdENqLVhmWUlETWpxRC1BOVpjUjVhaDE0Sjd2R2tLdUc0MWVHdnY0dG1CdG1zMnMybW9qQThPbmk2Q2RnRUd0TTFQaVk3dHdFRnJxWmZ5RkUybk5Ob1F6eG8wUjA?oc=5) - _The Economic Times, 16 Dec 2026, 09:14 AM IST_
+- [Maruti Suzuki shares in focus as automaker hikes prices by up to Rs 30,000 across models](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdHZFa2JLMGtUTEY0bUlnR2pqNDhGZGxiYnhGc003TEpyakRkQ19ZMXBOekp4M0RWS242LWc0OHgzQWQtZUhwM2cxa3hOOW5MVWlJSEFoTHE2TWMyUUwxQWFILVJfTHpvZmR3bXdpZXNDdmp5SF9Vb1l4WDJFMkVPaHFkRnVjR2xZZ2ZEOXBOSXJjN1JwVy1DZUthVkR0Q2otWGZZSURNanFELUE5WmNSNWFoMTRKN3ZHa0t1RzQxZUd2djR0bUJ0bXMyczJtb2pBOE9uaTZDZGdFR3RNMVBpWTd0d0VGcnFaZnlGRTJuTk5vUXp4bzBSMNIB-AFBVV95cUxQdHZFa2JLMGtUTEY0bUlnR2pqNDhGZGxiYnhGc003TEpyakRkQ19ZMXBOekp4M0RWS242LWc0OHgzQWQtZUhwM2cxa3hOOW5MVWlJSEFoTHE2TWMyUUwxQWFILVJfTHpvZmR3bXdpZXNDdmp5SF9Vb1l4WDJFMkVPaHFkRnVjR2xZZ2ZEOXBOSXJjN1JwVy1DZUthVkR0Q2otWGZZSURNanFELUE5WmNSNWFoMTRKN3ZHa0t1RzQxZUd2djR0bUJ0bXMyczJtb2pBOE9uaTZDZGdFR3RNMVBpWTd0d0VGcnFaZnlGRTJuTk5vUXp4bzBSMA?oc=5) - _The Economic Times, 16 Dec 2026, 09:14 AM IST_
 - [Stocks to watch: Maruti, Bajaj Healthcare, Juniper Hotels & Jai Balaji Inds](https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html) - _Business Standard, 16 Dec 2026, 08:06 AM IST_
 - [Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here](https://news.google.com/rss/articles/CBMijgJBVV95cUxNVXlCdDBqU3BHdy1aS0ZUNkR0bFJSb05EYmhiN1lQRnZsZzFVbmMtdlVoUmtaZm5fd0NuWFlQRGR3WDR6c0ZwWTdkUEN3RUhDYzJtX3d3bVVEcDV6RzU0WkhIclh5SnRJdy1ySGVXWjVNY0hiczFKMHZ2R29tUWRYUHA1YkxPOV9Ydk4wZ2FfSUhzWUJsRHE0akE3SnI0cThCd0gyMURrR0JLRjBJc1JFTHlSOE1uS3ZPeGtQbFhUTEJWTzc2bFAyZVJrUnJtOGZ3ejNOa0owaUtSWXF0QTF1dldoY3NtcWxfSU5MeS1VSjhTY3RXMTZMSmVFOWZzUE5FQ0w4S1VxOE5rcVF6OGfSAZMCQVVfeXFMUFZtbEhkRUdveVZOeF9KMlJDbVlybkh5c29WcUNYWTF6Q29pUm9CSGt2NVlBemFfTEtlS21qaHhpOUQ4aERsZWhJZG1yRjNqYTRoS21wVlRWdC10SGNQanpmRFNLSHpSa1dkcVh2eC13LWNUNUM2YU9MTzJ0MGpkUk9lb3dlQUwwUzVJdGFWZDRBbEhjUEkxX1VrcFAwVmxiNDlnaGl1eWQ0czFibkdOa2JQSThLYkZrME53UXBkdG1GbFZhQjUzWTE1cU42WDVIYVFmLWFOSENBU1llTVhZY1M0Q0hxN0dYay1SUW9tSlkyTHRmN1hEcG16TFBwcDlLU2VYeGh6Q3Aza0d3Qk5iUnZEbTQ?oc=5) - _Livemint, 16 Dec 2026, 07:29 AM IST_
 - [Stocks to Watch Today: HDFC Bank, Sansera Engg, Maruti Suzuki, HG Infra, Nykaa, Saatvik Green Energy,...](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOMUo3RTVRZXgyOHMyOFNibEZ0SGtrOWVMUE1pWVhNWHZTRTEtTk9EMjZYSV9NNDlnNWhzdVl1TDltNGZjejNfbUMzV3Rkam5sb19Rek92dWFrRUw1aXRINWRXdFNWMk5hZmtvR1JHeG51aGF2bEZOZHBhOElIVXQzWjgwX1JSak1SX3drZm9SSFByb05TQ0xFbFQ4UlA0WllvaXVNdkFHcFpURFhoU2lFUFk0dzVfZTVseWFhNUhqaVJhTk1SZW9JLUtGNlByS0U1a3FlbjhBZmQySEJYQjVKVG1EUU1nUGgtWXV6SGxyaUstSnVUdS1WcG9aZlowSFhqazRvZEFZUDlQY19malpfWktHUWRTSURRcUN0M3VGNWM2bHZIdUp0YWRsbDBiR1NGQWxSM0k1VmpZZ0Jza2p2cTN30gHHAkFVX3lxTFBzUTF3VDhsWHYySW9xMFZ0bkVtTERYLVlnNXlUNlZtX3VsWkNfOGRhVGlYcklubEpJZzRucVMxeVljWEQtUl9ISnp3WFktUEFpN1d3Y1NnYlRldEc3UTVNRkxiWmpuUmNFVkFXY2laNkJrYk1WN0dtN3F4WUlBaEdZN2ttYlpHak5KUWE3bGdXTG1FWjZIT2JjYWxBNG5zb0hMVGFYT0xQX1MxSzI5WDRjd2ZKeTZHM3Y4TTZoNTdPbUxSYjFxRDEzRDY3LXNkUGdzQmVuMjB2Sk9JeFczWU9HZTVRcmRYSkJIdWNmR2JpM3R3cnpjWHc5VmNpQm1Xc0dRYjJCc2Y4RmxYWTZ0bVJ2RmJWMFJIUGo4N2pvRjAtbUd0aDBXY2x2TmN5VmRfN2dwT0tsdTBIdHpVVXB1Z2ZFRm9LLUppQQ?oc=5) - _Moneycontrol.com, 16 Dec 2026, 06:50 AM IST_
@@ -153,7 +153,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹150.61 | -0.79% | ₹149.70 - ₹151.27 | 1,036,924 | 23,791,451 | 0.04x | 26.85% | ₹138.58 - ₹211.92 |
+| ₹150.12 | -1.11% | ₹149.51 - ₹151.27 | 2,202,923 | 23,791,451 | 0.09x | 26.95% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -186,7 +186,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,400.00 | -0.71% | ₹8,390.50 - ₹8,525.00 | 50,626 | 577,298 | 0.09x | 24.07% | ₹6,586.00 - ₹8,460.00 |
+| ₹8,462.00 | +0.02% | ₹8,361.50 - ₹8,525.00 | 94,064 | 577,298 | 0.16x | 23.77% | ₹6,586.00 - ₹8,462.00 |
 
 **Research reports**
 
@@ -218,7 +218,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,390.50 | +0.24% | ₹6,375.50 - ₹6,412.50 | 393 | 32,038 | 0.01x | 29.08% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,378.00 | +0.04% | ₹6,368.50 - ₹6,412.50 | 696 | 32,038 | 0.02x | 29.04% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -246,7 +246,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹84.70 | +0.81% | ₹83.00 - ₹84.70 | 68 | 7,468 | 0.01x | 13.89% | ₹76.41 - ₹122.12 |
+| ₹84.40 | +0.45% | ₹83.00 - ₹84.70 | 108 | 7,468 | 0.01x | 13.63% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -274,7 +274,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,075.10 | +0.68% | ₹2,047.50 - ₹2,076.00 | 304,779 | 1,584,561 | 0.19x | 39.20% | ₹601.35 - ₹2,075.10 |
+| ₹2,061.00 | +0.00% | ₹2,047.50 - ₹2,092.00 | 673,409 | 1,584,561 | 0.42x | 39.22% | ₹601.35 - ₹2,061.00 |
 
 **Research reports**
 
@@ -304,7 +304,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹169.40 | -2.14% | ₹168.91 - ₹174.00 | 1,836,040 | 15,241,644 | 0.12x | 38.03% | ₹126.32 - ₹181.57 |
+| ₹167.50 | -3.24% | ₹165.97 - ₹174.00 | 5,512,784 | 15,241,644 | 0.36x | 39.24% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -318,7 +318,8 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Central Bank of India among 3 stocks close crossing below VWAP](https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms) - _Economic Times, 15 Dec 2026, 09:18 AM IST_
+- [Higher EMIs ahead on SBI loans: State Bank of India hikes EBLR, RLLR and MCLR rates; check latest lending](https://news.google.com/rss/articles/CBMikwJBVV95cUxNcFkxOURDWmMyN0R1NkNiWXhxMG9tVmZPNGlXNHhLWGJzTFBQdGRmcTF6cEk5NDExaVkybkpNNjcxRUlXYmY0dDR0aUJ5bjVQZkUzM2FqSXBvUFU0c21RdXJxUml0WTFZSjB1Y2piSTlZbWVuLU1vWGd3aTVkUG5SUXFPbi1RRlVSa0t6YjgzNm1ZSU9vUWQ0ZFVRVzdBUncwd2xldDZISEhreDlNQXVFck9pNVltM0hhWnBDb0dQcEJaUWJTNl9rdHZUbWkySXozdk9sYlhwUnU2SGYtS1ZuUXFzOW9kZDlOeWdPT18tWncxRzV2R1RBWVZkUmdjLXd2THFOdHNIaVpJbjZiWE94LVZkWdIBmAJBVV95cUxQSTVXR0lEUUZlSnpQRURRRnJ2eUJqenVXOFdiUFRWOVYwY0xtZTA2YVlRRndOYTVEMHB3SjBwMllrLU1KU2NfMXRhSVRtbGY0c2N5ckFEOXI1QXV3Q2g5cE5oUVlJek5qZjI0RFY5WVBFVmpOZENSaHdZWkFyZXRoZDVrQkhfbHIwbkcyQmZjTnB1dWpxZ1drRjFIWVdmSjY0VkFUb0xISENBRjlGcmJRdk0yaEpDUWxuemNYTDVfUkVlVXlodkVGOGVWLUtDQTJrNWtYWGpRTkt1eHZrUF9jXzFMOUd2V1R4MHJuNVlUSGUxZmJtTXVNOEtxVVZTeEt1bUkxYTVhV1dUVlE1WjVtNFJhVkRvME03?oc=5) - _The Economic Times, 15 Dec 2026, 12:48 PM IST_
+- [Central Bank of India among 3 stocks close crossing below VWAP](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNFJpV1ZXTldSOTNlQlJ5VGVDQi1kdTZOdEVhZ3JISTNzRzNBYWEyWjBjWE9OWGhJenlCNnprQjdZc2ZzTXd1NGRva1hQcFdYVHJvUkx3S2h3RG1pOGRmdXNJSDdJZGFweHhSWnM1eGxBbWUyVm41em1HVW80YlFXNmE5TFgzMVRraHJDcDJOb1FIMkFRQlVzYkFyci1aSDd1S1gzUkJtWlk2cXJFWjR5d00xMkw2S3l2QmpENnJfRjFUUmtEeTJRankzdTZBdWdqS2pTOU1nZXBXLXVUbGF3?oc=5) - _The Economic Times, 15 Dec 2026, 09:29 AM IST_
 - [State Bank of India sanctions Vodafone Idea loan, other PSBs may follow](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcGhVMk8wYjZVMWtvYV8xYmpOTjJEUDlyQm91MEpPS25pcnp2WFh2YmMtdG9NUjZFVnJReWlmbk5YSmVQUURXdVF2WmdkTXFGV1hVcDBzb2hVYmZWaGRvNGRabmlWYTgxSFhYOGlrM21LOGFxVzJ2YkNySGJhZTY2ZzdtYktOLVZXWDBrRHpzT1dFVGFqckZTN3ZPanR3SXhtSTRCV0xGdEZrSXp4QjRQNndaeTB1T0ZiNFM4REpoMHNVX3VlWVIyLTJMZk5JaC1HYnNMaW930gHbAUFVX3lxTFAyUEx3QVZWSHhOdUREdldHZmRnalhITVdrUVBjeHNSWEJpU1hzQ2N5ZGhFYnY3dXFST01MVmdWX094OEtfU29xSTR5MHJ5dUFFQXZlaG9kZ0RrbEhLM012S1JOT3ViTmtTTVBQY3VLWFlGc0drNEVLY0RwclBacFQ4cWZ3ZnphQm4tQVBkYzg4V1JaX1B6dnhBdXhzLVVjcTNqVmNBQ0hQdkNqU29sWl9yTnVNMHJCcmdlal80bEVPTkZGaXBuU2ZUb3k4cHdBQW1xSnJiQWlEcGR5Zw?oc=5) - _Business Standard, 14 Dec 2026, 11:21 PM IST_
 
 </details>
@@ -333,7 +334,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,380.50 | +0.08% | ₹1,378.00 - ₹1,388.90 | 131,335 | 4,721,959 | 0.03x | 14.96% | ₹1,369.10 - ₹1,437.40 |
+| ₹1,377.50 | -0.14% | ₹1,376.00 - ₹1,388.90 | 209,093 | 4,721,959 | 0.04x | 14.96% | ₹1,369.10 - ₹1,437.40 |
 
 **Research reports**
 
