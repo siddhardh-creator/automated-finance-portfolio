@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "17 Dec 2026, 09:38 PM IST",
+  "generated_at_ist": "17 Dec 2026, 11:24 PM IST",
   "as_of": "2026-12-17",
-  "snapshot_type": "Live intraday snapshot",
+  "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -81,10 +81,10 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuVGtHRnJtQndaMUNVRUNkLU1wOTEtMjVad24yTVBTZ1MyY0NyQ0FFbkNkd1RoLWl2NXpmWUFDckZyN1ZYWm1ZbHJEQVRjay03c0dzRHlwSGxadUtTcE9RWjNqbXdGUUZ5TmpVbGxKaU1yeHfSAXtBVV95cUxOZW1Md1FOdGJ0eE1wcS01V3hOYWFuSkV2Qkh4eTJKQ2YxbFdPeGNOR2o4M28xcU1LRDFhWThfT0ZBXzNqMWRxMG5WMVM2bmJZbWUzWTdydExfMWVGYm9QZnFZd1A3Zl9LZ0RuWXZIcHNaS0FBMk03bWZPSDg?oc=5"
         },
         {
-          "title": "Stocks In News Today: Dish TV, D-Mart, Hindalco, Maruti Suzuki, TCS",
-          "source": "NDTV Profit",
-          "published": "16 Dec 2026, 10:51 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbE9yRU51UDg3cFFFOTI0SXZab1NVdWpUVUhJWWp3LXNTRFBlMllkeU1rbThwSjBnaGFUZ0cxWjJpSnVwTU9jemRYT2tfel9GTkRmNC13Q21LVnYxX1h4dkNxUjhoaVZPYldhRHZqTHozSGIyNzhxR0hvbVpvcDVvTEFPamtJVVFpUzNBZlVTNXFGWlRBdEQ2MmJ1WmhLNUpOSTc3cHBXTnBRQQ?oc=5"
+          "title": "Maruti Suzuki taps BPCL network to bring car servicing closer to customers",
+          "source": "The Economic Times",
+          "published": "16 Dec 2026, 04:08 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeGV1bGZlYldvVjRPbE92WF9tQ3ZFZTRKZDZpN3E5ODk3elBKb3pWQ3NGWURaOXJZSXNSZHc2bmtqWC1kbnZNMlFzektkWXctVDBJWWFNUGhJaFY1THQ0T2lyV3ZUaHlIblZyZ213N1FWdVBkcl9YY09SZGxnaU9pYTE3RDNNcTNjdC1HbUZKbWVmQ041aEZOcmYwOFctZHJ0amJOZGNmeVQwM2ozZ2syVmRybWZ6VDA2czE1R0xLQmdiV1Q0ZTFPZEE3cUhPYXZyem1EZ3lzYndyTUtNZElPbGFUUWVGM3fSAewBQVVfeXFMTmc4RnFsYkhGT011bDhkSkM5cTBuX2ZtbGJXcW8zcHVXTDBDVkQ3X0YyeTdKbjZOb1FwcTBaT0o5WHk1RUFxMkNualdkU2RSdVhwU2I1MUJ2OFJNVkp4UGYzVmlCQXEtTTVLQ3NyY2dYamFaUEozU2tZVDlnVURJX2E2d2RqOEdVOHBuODVXREJsV3JXYVQxMmRuekNDVHBIYlpnNVljNjdaeGF1VDh1SXoxQ3hjYWtwNGMwUmNnX3JxdWxrM0xVdV94WTU5VzgtZUwwdHUtMUU4OGp6dGpIVExTY2dHd0JwV2ZNelI?oc=5"
         }
       ],
       "announcements": [],
@@ -360,12 +360,6 @@
           "source": "Moneycontrol.com",
           "published": "17 Dec 2026, 11:47 AM IST",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWmlLazBOQ01OVmxHLUtNTEh1WVN4ekdkXzRHeXVaTDRsT2luZ2o1SXNkYU5wTnM4YUI1X01qSlhhVXhoVmJmVHdUbi12elF6TEl3LVp4cE5OelVlRVF1SDdtMjd5bVdmelJ5TG5HQ2hZQl9odG9SOW16RkNZcDRFcjZjNXNCTllFQ2Z0NXZZblJROGFDcmZ2ZmdaMk5VU0ZaeU51dU80RzByS1l2akZTUmIxM1hTbEtWMWdhU2ZRYlN4T09yNG9uSzBBZVc2ZUtTdmxxU3dfSnRfUEpS0gHiAUFVX3lxTFBXbmhKV28zak9JMkRaNmtqVkFlN1NCazBDaXdROFA0UVpwX3lIUDR5RHpJc2owNE5sZjY2czJGZDN2RjR0V2s0THdDUGd5OFFQUFFOVnB0c3NjUDhkVmxxQnB0aS1SRnBhUlRTb29CeUUxRUtlUzkxTFFMWWt1TTZPbk4xODY4cHFmdGxSWlFoYXlJeE9PZGl0ampQX042TWo2NU90emJNZUpnOU5UREZaM0tfalRKZlNseGNweV8wVVlsLVBVY3RUaExyX1VQbGNocU9YZlNBQXM1Q21HZU01ZFE?oc=5"
-        },
-        {
-          "title": "State Bank of India sanctions Vodafone Idea loan, other PSBs may follow",
-          "source": "Business Standard",
-          "published": "14 Dec 2026, 11:21 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcGhVMk8wYjZVMWtvYV8xYmpOTjJEUDlyQm91MEpPS25pcnp2WFh2YmMtdG9NUjZFVnJReWlmbk5YSmVQUURXdVF2WmdkTXFGV1hVcDBzb2hVYmZWaGRvNGRabmlWYTgxSFhYOGlrM21LOGFxVzJ2YkNySGJhZTY2ZzdtYktOLVZXWDBrRHpzT1dFVGFqckZTN3ZPanR3SXhtSTRCV0xGdEZrSXp4QjRQNndaeTB1T0ZiNFM4REpoMHNVX3VlWVIyLTJMZk5JaC1HYnNMaW930gHbAUFVX3lxTFAyUEx3QVZWSHhOdUREdldHZmRnalhITVdrUVBjeHNSWEJpU1hzQ2N5ZGhFYnY3dXFST01MVmdWX094OEtfU29xSTR5MHJ5dUFFQXZlaG9kZ0RrbEhLM012S1JOT3ViTmtTTVBQY3VLWFlGc0drNEVLY0RwclBacFQ4cWZ3ZnphQm4tQVBkYzg4V1JaX1B6dnhBdXhzLVVjcTNqVmNBQ0hQdkNqU29sWl9yTnVNMHJCcmdlal80bEVPTkZGaXBuU2ZUb3k4cHdBQW1xSnJiQWlEcGR5Zw?oc=5"
         }
       ],
       "announcements": [],
