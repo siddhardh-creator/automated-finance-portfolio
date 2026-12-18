@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "18 Dec 2026, 09:28 PM IST",
+  "generated_at_ist": "18 Dec 2026, 11:11 PM IST",
   "as_of": "2026-12-18",
-  "snapshot_type": "Live intraday snapshot",
+  "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -121,18 +121,6 @@
       },
       "news": [
         {
-          "title": "Ashok Leyland incorporates wholly owned subsidiary in Indonesia",
-          "source": "BusinessLine",
-          "published": "18 Dec 2026, 06:32 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZy16V05oUVNIdDNVcDJ0bEZ4QVhZazVwdmpucFF6TFFiUUZTeDcxNnlfQzNHejNzTkM4QW4zTG04OWsxZVpDcXJNTHMzVEJPaHJ0LXRtSE5QdjJCWFRLTmQyT1dFMERndklMY1I4T3BJV25hM0kySS1nZXdDRF9vVzM3YjBYNnI0T1d3RUtjWnJlNl9kZnJlbWlCV3RQM19aYlhVX0hoMnA3a3ZOa0U3VTRtb0xvTmw2dm1jOGR2QzJXNnd3WVFPb3RB0gHQAUFVX3lxTE9id1B6VzVndEVRSk01dTIyQlMtdEdCdTdrVml4WW50amh3emtVMjZXUU1WTHJ1RFV5bmVRZ1FCS2JwLWNwVE8wemx5WEJrSXBCejI3QUNsX1lwN0owa2V2UjZaU2tmSjlVNnJ1TFlldmJDTEd1cnhqU1JkVVVrQS1GVUNwNTFZWldtcHNINUswTTJCRERVdXZWMnVhZU1fcEx0NVQ0UWt6a29uZnBGdFJkWEx2VGwtbUFUTzZBS3Bhd01nMFZoQ3A4TDdGcUhUTGg?oc=5"
-        },
-        {
-          "title": "Stocks To Watch: Berger Paints, Titan, ONGC, Ashok Leyland And More",
-          "source": "NDTV Profit",
-          "published": "17 Dec 2026, 05:27 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0Qzd2lHR2N1WnliRmdxVGtHeUNuN1c3czdxOFRleE1NYVFMZWFSbUFFUFcwMHlyanRjZVBhSG92cnFXWjlaSWtkT0I1bWlzcjJZbkZtOVdvajFjQVNFMHNOTG41eXhpQlJ1S3FkVW1xNUExTHJSWjl0b3g4N0poTUd1MlVFOUl0MENHemk3cGZIUWJ5V1BjQ0t1Xy01M2RFQ0lxQmxoRzJaSkU?oc=5"
-        },
-        {
           "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur",
           "source": "Ashok Leyland (official newsroom)",
           "published": "23 Nov 2026",
@@ -217,7 +205,14 @@
         "pnl_inr": 145500.0,
         "pnl_pct": 4.88
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Linde India Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "published": "16 Dec 2026, 01:30 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zRElMdTY2dng4OVJidDhOT3pXZU95WGU5TElrMnZjWGNfck1PYlY4SllmbjdJbHd4ZlZDcnlnWVZWcnFyYkFXV2NDcE5HZmNMaEJKd01kMFAzZk1xRXBQOURQTF90YzFfZG0xN3RQTHBDSnJ3bXN3QUxSODc?oc=5"
+        }
+      ],
       "announcements": [],
       "weight_pct": 11.75
     },

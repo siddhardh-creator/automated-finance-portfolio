@@ -2,11 +2,9 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 18 Dec 2026, 09:28 PM IST  |  **Market data as of:** 2026-12-18  |  **Start date:** 2026-10-16
+**Last updated:** 18 Dec 2026, 11:11 PM IST  |  **Market data as of:** 2026-12-18  |  **Start date:** 2026-10-16
 
-**Snapshot type:** Live intraday snapshot
-
-_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
+**Snapshot type:** End-of-day final snapshot
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -33,14 +31,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,576.00 | - | ₹13,507.00 | +0.51% | ₹39,37,040 | 14.8% | ₹6,05,230 | +18.17% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹146.57 | - | ₹147.68 | -0.75% | ₹1,46,570 | 0.6% | -₹1,150 | -0.78% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,411.00 | - | ₹8,356.00 | +0.66% | ₹84,11,000 | 31.6% | ₹11,45,000 | +15.76% |
-| Linde India | 500 | ₹5,961.00 | ₹6,252.00 | - | ₹6,215.50 | +0.59% | ₹31,26,000 | 11.8% | ₹1,45,500 | +4.88% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹82.17 | - | ₹82.93 | -0.92% | ₹82,170 | 0.3% | -₹2,830 | -3.33% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,200.10 | - | ₹2,175.00 | +1.15% | ₹22,00,100 | 8.3% | ₹5,22,900 | +31.18% |
-| Bank of India | 1,000 | ₹131.33 | ₹171.99 | - | ₹164.82 | +4.35% | ₹1,71,990 | 0.7% | ₹40,660 | +30.96% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,385.70 | - | ₹1,364.70 | +1.54% | ₹13,85,700 | 5.2% | -₹53,500 | -3.72% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,576.00 | ₹13,576.00 | ₹13,507.00 | +0.51% | ₹39,37,040 | 14.8% | ₹6,05,230 | +18.17% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹146.57 | ₹146.57 | ₹147.68 | -0.75% | ₹1,46,570 | 0.6% | -₹1,150 | -0.78% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,411.00 | ₹8,411.00 | ₹8,356.00 | +0.66% | ₹84,11,000 | 31.6% | ₹11,45,000 | +15.76% |
+| Linde India | 500 | ₹5,961.00 | ₹6,252.00 | ₹6,252.00 | ₹6,215.50 | +0.59% | ₹31,26,000 | 11.8% | ₹1,45,500 | +4.88% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹82.17 | ₹82.17 | ₹82.93 | -0.92% | ₹82,170 | 0.3% | -₹2,830 | -3.33% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,200.10 | ₹2,200.10 | ₹2,175.00 | +1.15% | ₹22,00,100 | 8.3% | ₹5,22,900 | +31.18% |
+| Bank of India | 1,000 | ₹131.33 | ₹171.99 | ₹171.99 | ₹164.82 | +4.35% | ₹1,71,990 | 0.7% | ₹40,660 | +30.96% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,385.70 | ₹1,385.70 | ₹1,364.70 | +1.54% | ₹13,85,700 | 5.2% | -₹53,500 | -3.72% |
 
 **Best since buy:** Ather Energy (+31.18%)  ·  **Worst since buy:** Jio Platforms (-3.72%)  ·  **Biggest mover today:** Bank of India (+4.35%)
 
@@ -59,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 18 Dec 2026, 09:28 PM IST)
+## Performance (as on 18 Dec 2026, 11:11 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -168,8 +166,6 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Ashok Leyland incorporates wholly owned subsidiary in Indonesia](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZy16V05oUVNIdDNVcDJ0bEZ4QVhZazVwdmpucFF6TFFiUUZTeDcxNnlfQzNHejNzTkM4QW4zTG04OWsxZVpDcXJNTHMzVEJPaHJ0LXRtSE5QdjJCWFRLTmQyT1dFMERndklMY1I4T3BJV25hM0kySS1nZXdDRF9vVzM3YjBYNnI0T1d3RUtjWnJlNl9kZnJlbWlCV3RQM19aYlhVX0hoMnA3a3ZOa0U3VTRtb0xvTmw2dm1jOGR2QzJXNnd3WVFPb3RB0gHQAUFVX3lxTE9id1B6VzVndEVRSk01dTIyQlMtdEdCdTdrVml4WW50amh3emtVMjZXUU1WTHJ1RFV5bmVRZ1FCS2JwLWNwVE8wemx5WEJrSXBCejI3QUNsX1lwN0owa2V2UjZaU2tmSjlVNnJ1TFlldmJDTEd1cnhqU1JkVVVrQS1GVUNwNTFZWldtcHNINUswTTJCRERVdXZWMnVhZU1fcEx0NVQ0UWt6a29uZnBGdFJkWEx2VGwtbUFUTzZBS3Bhd01nMFZoQ3A4TDdGcUhUTGg?oc=5) - _BusinessLine, 18 Dec 2026, 06:32 PM IST_
-- [Stocks To Watch: Berger Paints, Titan, ONGC, Ashok Leyland And More](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0Qzd2lHR2N1WnliRmdxVGtHeUNuN1c3czdxOFRleE1NYVFMZWFSbUFFUFcwMHlyanRjZVBhSG92cnFXWjlaSWtkT0I1bWlzcjJZbkZtOVdvajFjQVNFMHNOTG41eXhpQlJ1S3FkVW1xNUExTHJSWjl0b3g4N0poTUd1MlVFOUl0MENHemk3cGZIUWJ5V1BjQ0t1Xy01M2RFQ0lxQmxoRzJaSkU?oc=5) - _NDTV Profit, 17 Dec 2026, 05:27 PM IST_
 - [Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur](https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur) - _Ashok Leyland (official newsroom), 23 Nov 2026_
 
 </details>
@@ -228,7 +224,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Linde India Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMifEFVX3lxTE1zRElMdTY2dng4OVJidDhOT3pXZU95WGU5TElrMnZjWGNfck1PYlY4SllmbjdJbHd4ZlZDcnlnWVZWcnFyYkFXV2NDcE5HZmNMaEJKd01kMFAzZk1xRXBQOURQTF90YzFfZG0xN3RQTHBDSnJ3bXN3QUxSODc?oc=5) - _NDTV Profit, 16 Dec 2026, 01:30 PM IST_
 
 </details>
 
