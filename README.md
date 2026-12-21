@@ -2,11 +2,9 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 21 Dec 2026, 05:03 PM IST  |  **Market data as of:** 2026-12-21  |  **Start date:** 2026-10-16
+**Last updated:** 21 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-21  |  **Start date:** 2026-10-16
 
-**Snapshot type:** Live intraday snapshot
-
-_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
+**Snapshot type:** End-of-day final snapshot
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -33,14 +31,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,639.00 | - | ₹13,576.00 | +0.46% | ₹39,55,310 | 14.9% | ₹6,23,500 | +18.71% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹144.05 | - | ₹146.57 | -1.72% | ₹1,44,050 | 0.5% | -₹3,670 | -2.48% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,363.00 | - | ₹8,411.00 | -0.57% | ₹83,63,000 | 31.6% | ₹10,97,000 | +15.10% |
-| Linde India | 500 | ₹5,961.00 | ₹6,148.50 | - | ₹6,252.00 | -1.66% | ₹30,74,250 | 11.6% | ₹93,750 | +3.15% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹81.36 | - | ₹82.17 | -0.99% | ₹81,360 | 0.3% | -₹3,640 | -4.28% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,205.00 | - | ₹2,200.10 | +0.22% | ₹22,05,000 | 8.3% | ₹5,27,800 | +31.47% |
-| Bank of India | 1,000 | ₹131.33 | ₹160.80 | - | ₹171.99 | -6.51% | ₹1,60,800 | 0.6% | ₹29,470 | +22.44% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,373.00 | - | ₹1,385.70 | -0.92% | ₹13,73,000 | 5.2% | -₹66,200 | -4.60% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,639.00 | ₹13,639.00 | ₹13,576.00 | +0.46% | ₹39,55,310 | 14.9% | ₹6,23,500 | +18.71% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹144.05 | ₹144.05 | ₹146.57 | -1.72% | ₹1,44,050 | 0.5% | -₹3,670 | -2.48% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,363.00 | ₹8,363.00 | ₹8,411.00 | -0.57% | ₹83,63,000 | 31.6% | ₹10,97,000 | +15.10% |
+| Linde India | 500 | ₹5,961.00 | ₹6,148.50 | ₹6,148.50 | ₹6,252.00 | -1.66% | ₹30,74,250 | 11.6% | ₹93,750 | +3.15% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹81.36 | ₹81.36 | ₹82.17 | -0.99% | ₹81,360 | 0.3% | -₹3,640 | -4.28% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,205.00 | ₹2,205.00 | ₹2,200.10 | +0.22% | ₹22,05,000 | 8.3% | ₹5,27,800 | +31.47% |
+| Bank of India | 1,000 | ₹131.33 | ₹160.80 | ₹160.80 | ₹171.99 | -6.51% | ₹1,60,800 | 0.6% | ₹29,470 | +22.44% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,373.00 | ₹1,373.00 | ₹1,385.70 | -0.92% | ₹13,73,000 | 5.2% | -₹66,200 | -4.60% |
 
 **Best since buy:** Ather Energy (+31.47%)  ·  **Worst since buy:** Jio Platforms (-4.60%)  ·  **Biggest mover today:** Bank of India (-6.51%)
 
@@ -59,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 21 Dec 2026, 05:03 PM IST)
+## Performance (as on 21 Dec 2026, 05:26 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -253,7 +251,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Linc Pen & Plastics Investor Analysis | StockIQ](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFhxZXVtRnB5bDBLUktDLWhHcDNfQWZIWmVpMDBseVNvRDhsNkFaQy1LUkNvdXZJNzQteW5MdmVxUTVDbG1iMm5TSF9TUGRwbFppMXRzTEh6Sm5WZC1sc0o2UFRhb0JKN2x2NVZMSEZneDRuMmUzNTVya0RuUVJLdg?oc=5) - _The Economic Times, 21 Dec 2026, 03:02 PM IST_
 
 </details>
 

@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "21 Dec 2026, 05:03 PM IST",
+  "generated_at_ist": "21 Dec 2026, 05:26 PM IST",
   "as_of": "2026-12-21",
-  "snapshot_type": "Live intraday snapshot",
+  "snapshot_type": "End-of-day final snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -232,7 +232,14 @@
         "pnl_inr": -3640.0,
         "pnl_pct": -4.28
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Linc Pen & Plastics Investor Analysis | StockIQ",
+          "source": "The Economic Times",
+          "published": "21 Dec 2026, 03:02 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFhxZXVtRnB5bDBLUktDLWhHcDNfQWZIWmVpMDBseVNvRDhsNkFaQy1LUkNvdXZJNzQteW5MdmVxUTVDbG1iMm5TSF9TUGRwbFppMXRzTEh6Sm5WZC1sc0o2UFRhb0JKN2x2NVZMSEZneDRuMmUzNTVya0RuUVJLdg?oc=5"
+        }
+      ],
       "announcements": [],
       "weight_pct": 0.31
     },
