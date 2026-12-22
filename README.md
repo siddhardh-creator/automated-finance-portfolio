@@ -2,11 +2,9 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 22 Dec 2026, 04:32 PM IST  |  **Market data as of:** 2026-12-22  |  **Start date:** 2026-10-16
+**Last updated:** 22 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-22  |  **Start date:** 2026-10-16
 
-**Snapshot type:** Live intraday snapshot
-
-_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
+**Snapshot type:** End-of-day final snapshot
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -33,14 +31,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,625.00 | - | ₹13,639.00 | -0.10% | ₹39,51,250 | 14.9% | ₹6,19,440 | +18.59% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹142.00 | - | ₹144.05 | -1.42% | ₹1,42,000 | 0.5% | -₹5,720 | -3.87% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,362.50 | - | ₹8,363.00 | -0.01% | ₹83,62,500 | 31.6% | ₹10,96,500 | +15.09% |
-| Linde India | 500 | ₹5,961.00 | ₹6,133.50 | - | ₹6,148.50 | -0.24% | ₹30,66,750 | 11.6% | ₹86,250 | +2.89% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹82.94 | - | ₹81.36 | +1.94% | ₹82,940 | 0.3% | -₹2,060 | -2.42% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,160.00 | - | ₹2,205.00 | -2.04% | ₹21,60,000 | 8.2% | ₹4,82,800 | +28.79% |
-| Bank of India | 1,000 | ₹131.33 | ₹162.80 | - | ₹160.80 | +1.24% | ₹1,62,800 | 0.6% | ₹31,470 | +23.96% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,368.80 | - | ₹1,373.00 | -0.31% | ₹13,68,800 | 5.2% | -₹70,400 | -4.89% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,625.00 | ₹13,625.00 | ₹13,639.00 | -0.10% | ₹39,51,250 | 14.9% | ₹6,19,440 | +18.59% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹142.00 | ₹142.00 | ₹144.05 | -1.42% | ₹1,42,000 | 0.5% | -₹5,720 | -3.87% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,362.50 | ₹8,362.50 | ₹8,363.00 | -0.01% | ₹83,62,500 | 31.6% | ₹10,96,500 | +15.09% |
+| Linde India | 500 | ₹5,961.00 | ₹6,133.50 | ₹6,133.50 | ₹6,148.50 | -0.24% | ₹30,66,750 | 11.6% | ₹86,250 | +2.89% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹82.94 | ₹82.94 | ₹81.36 | +1.94% | ₹82,940 | 0.3% | -₹2,060 | -2.42% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,160.00 | ₹2,160.00 | ₹2,205.00 | -2.04% | ₹21,60,000 | 8.2% | ₹4,82,800 | +28.79% |
+| Bank of India | 1,000 | ₹131.33 | ₹162.80 | ₹162.80 | ₹160.80 | +1.24% | ₹1,62,800 | 0.6% | ₹31,470 | +23.96% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,368.80 | ₹1,368.80 | ₹1,373.00 | -0.31% | ₹13,68,800 | 5.2% | -₹70,400 | -4.89% |
 
 **Best since buy:** Ather Energy (+28.79%)  ·  **Worst since buy:** Jio Platforms (-4.89%)  ·  **Biggest mover today:** Ather Energy (-2.04%)
 
@@ -59,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 22 Dec 2026, 04:32 PM IST)
+## Performance (as on 22 Dec 2026, 05:26 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -197,7 +195,9 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Royal Enfield Continental GT 750, TVS XL EV And More: Upcoming Two-Wheeler Launches](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEExTl9oZDZQazFuN3BWUld6VUNUT19BX2FTM3daWUZ4U2stT2hpdXpiSjRObUM5LVlwZ2xJZjZ0b3pUeUN6U2JpNkxqNFgxaFcwNDJyQ2U4d2taVWQxNlFNRkJXZVlNZEdQeEZpUkp4cVQtR29Wemc5UG5GSllyQ21YQ0dpOWxHMVQwTktabFk4R1VQMXhQNWpsSDZpYldRUHNuV08zMlY2d3lta2tWMVM2SHoxU0J6UWt5aGZTSlBFTVhGdGg3YWhCZVloZFVkQVlod9IB3AFBVV95cUxQdnh1eURFSGlXeVBxV2VCOUVsMTVGVkNpS0JxZXMtbnY0SlppTEN6ZEJXNkR3UmdacWkzZ0RqUFJaVVJ4MUpPZFBWZTJqb0hxZDNzOF9RN3F4bUhQVGJvOUVTbUVFWDY5YWUySnA3alpfLXlQVGl0dzZPZ2M5TUNKU2pHQTB6VTJiY0ZOam9qNkVhdEdzOVFSM1RuVXpXcTBpSW9LQ3dETWVZYkJyN1czR3hxc2ptcm15ek1aVnhwaWRBZXY0UnREUE1TdW53Q19ZOGU5dG9vbVVOX2hD?oc=5) - _NDTV Profit, 22 Dec 2026, 12:33 PM IST_
+- [Royal Enfield, HPCL partner for lubricant circularity initiative](https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1pPYjltTkw4dVZGejBhcUtBZ2xUak5SV2JOU25XcVcycDhtclg3NkJQek5HQmZ1T0hMU2tUc1J6TlNFd1BTZ0daZFBBbk1wSkRMNUR0Vmg2M2VwRlI3d2Vvb3VyQ1I4c1Q4NWpGYXd3cDhSbjROOVRhTnBEV3B3RXZxM2RxQVlEcGxnNjk2N0lpdUFSR0dWNkdNUlJmOUpvSldZV1dCUWFyYXNPWlo5SnhVMW1CMVNFN2ZyS285OVY0QjFmaWJndnN4R2dXQdIB1AFBVV95cUxPaFZnYlhNWlg4STJBMDNEUVc1WkhlMUtqdGpuMmdEb1R6N0M1a0ZoUDNSZGFXSnFvbU9IdjFBZmVpb1ljc01PcEVXQXdQNWFHNnk4cTcxZ2pkcjU5RWV0WjJ0bjdPZjlzQnZVa3pVNW1lYTZMM2x1SWstRU41Z1hQZFEwbWp2d084eUxaZGNieU9peEhOMXByRTNNQnVfQk9RN2gzR0QxbEJZajczOXVYc2pJVEd2MXpaMjZSdlRkZ3Q2OV9ZZHRtMWtoS2U0eWg1OFRrNQ?oc=5) - _BusinessLine, 21 Dec 2026, 06:20 PM IST_
+- [Royal Enfield partners with HPCL to recycle used automotive lubricants](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDhmaTVyQXY4UXFGZGVXcWNRckdmQ1ppdk9jcGNJUXpVTDVUcldVM0l3Z1RHM1pKbmVuSFdUSlMtQkVsZEYyaGs1X2pkSnBkZHFlcGdPQ1pMYVNZcDZDT2RJTjM4c0FELTFKZVB5eFhtVl9TMUtwelN5ekdKek0tY1hicGF3cVBvNXlEam1QR1dUMzhib21Cdkd4R1g3X015a19hZDQ2bENXNWdRX0ZkU2VkYzg4cGNzZFdKQl9fXzF6NHg0MFNfLUtCU20zUmlTb2xN0gHaAUFVX3lxTFBLQUJEM24za3l5eWloRHlYZTN1M3Mtc2NlNVJLNVFyNUp6eEg5YlpOa0Zoelg0NVdtdlc3UE5xd0JTVzRyOFJsT1NyWUJEUmR0YlMxb1dCRHB1YzFtQ0hvaXdvSU1QOVR3d0VFeWRVOGpTZzBvOFd5Vk1WaTdCUkh0aGJ1c3c4bUZiWE94dVdMQXlGMmZuSENHOXdXQURBNUhDZE5zMERYQkZUWUs3MUdJdGFwN0Z0UWtvY0c2WkhnZUxyUTBTVVNFMDJ6UVRCeHVBYjhqMl9RaDBB?oc=5) - _BusinessLine, 21 Dec 2026, 02:10 PM IST_
 
 </details>
 
@@ -310,7 +310,10 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Bank of India among 3 Nifty 500 stocks that closed below VWAP](https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms) - _Economic Times, 22 Dec 2026, 08:58 AM IST_
+- [Bank of India launches 700-day FD offering interest rates of up to 7.80%](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcC00eW5vMmU1bU9nZHhMb3RpZmVBMkJhd1pHb1VfdVRfcUhKdDFxNXRjZjhLWURsN0xHVUx4c0gxU0FCaHFwcnNkVlNBYm5MeUU3SEZ3SldGd0haMHA0WDhBVUI4TWVaR2hzdG9pV0V4TS15VTl2WjlsMkVjSGlGeUs2V01URlFqV3RRdnJ2UDRKcFJYT0lGbFc5MmJsdzFzdE5FSUlMc19JVFZWeFFucU9wamIzVWNRR05RdTgxaWJSNEdpbkUycXVtUXRjQTdWOHMtMzJDRmxMQdIB3wFBVV95cUxNS21ZSUh5M21NMXlnWGVjNkN2OTVIMFZLdHlzeW1CWXVjQmZOYnhJSW1SWE1vLTRTTDY1MGx5TFFDOXVCYXBYaVg2OVAwNWNROXFOb0ZJSXM3bExNRVZpN0ZlM2NQa3VmUGE2UnZTaTNRZjZ1N2kya21NZHpKdFVGRERnWGZkYUVPWjJiVWxwQ2s3NEJGUkJpNzZfY3duS3B5T2RGTGVtZXc3M0ZLNHFUakRmN0d3eXdfOFNEbWFEVFJUNlowcEVYTm56US1qbHhYTEVsckVQNXVnVVptZ3hF?oc=5) - _Business Standard, 22 Dec 2026, 04:30 PM IST_
+- [Bank of India among 3 Nifty 500 stocks that closed below VWAP](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbFd5MDc2Vm1hZVM3RWRURGJCRUhfZzIwczd3YjlOdkhSUV9DcHZVT1c4d1NOOEtnTUJVVzYzd09YZ2JHR2dXaW1Cemw3M3pUdjdNb2JBVENyb1FxTTUzSF9Xb1k0cHM1WExzWFRwRDJMTVdTSWV1bENMa3M1WW1ScktIQmdhdXJEYVVJNVJ2cmgwVEVIbnpXbW5waWd3M1JQREh5cG5KU19vVDc4cGgzdFpSTk85bEk1X3RrNjZlMS1rNGxPQ09uSDZXanBfdzJxMXduMnVQcmhDUkJDcVE?oc=5) - _The Economic Times, 22 Dec 2026, 09:11 AM IST_
+- [Stocks in news: HCL Tech, Adani Enterprises, Bank of India, IIFL Finance, Nazara Tech, Oberoi Realty and W](https://news.google.com/rss/articles/CBMilAJBVV95cUxOYjM4dnFXV3dfN2E4S0c5VElXMFhJOTJsNWhUSTd2T0pBbmlla0ZCcGxLbmtXOTJJS3J4bmNwQXhlemx1NmN6YlZSNkptQjBIVUNnRFJDN0trYnhTMi1WbzAtdm1DMGp6WnF0blZzOVBFcjl0cVZPVFV2Yk95LVB2ZEV6OWoyaUI1WXpmNWYycm9UR0Q0TXctcmczVzU2bHRPNzM2SkdlZFFtTWo2eU4yOGo3bHRMTEtONFlJbTEzUmdWZTJVSmlMRmFtaWtadUhHNFh4VmFZVDlNSDJMWjhaRDg3OEEyYXlKeE55THM1b2VpU2pac21pZVJIbTN5aWVnQ2szYzlxZ3NBLUVYM2VMTFdvbXTSAZoCQVVfeXFMTndETUlEQ2VuVWFFYUdGQ2taeFh3eWx3RW1XMDliWlZob1JIZ2RrZnA2OHJIejVwWU9xMDhTQ3R1VnVQcnJxSFpsUlctUUhkQXlLTjUySGwySXBaQnNjRmthRi1nVVprOVNuU0huV3Q1bXlSZEFybDYzS2twRnRWZ2diVDFlUmpZMUhVa29aM29mYkZjejhhYUFMSUp2Sk02M0xka3FFOTlqcTZOZm94ZUJONi1tdXRiRjNqeURyejBMMzBneGxKZ0YxNU82WE5OTThlMGwwT2FfX0pwS1VKOUxJYlo0Y3NHWkVyVnhYa3VtY1FrVUJIaFBwUWo0WmR0d2MtdjBtZnNLNVB5cm5Ma0FsbTc2bTd6Zk9R?oc=5) - _The Economic Times, 22 Dec 2026, 06:00 AM IST_
+- [Two PSU Banks, One Day: Bank Of India Reports Cyber Incident Hours After Bank Of Maharashtra](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUlENlN1QXkxRUxGZlBEVlVzM2JXTjJ4TmNyN0lpcEZ3WC1qS3RsMElGUGFJRjBfTWpmTzJJNVNsRllvODRTZDdQeWVGeGRvb2FmNElLY2xEbF9ONTFxSUFGejB4c20zVnF2aXowQ3k3V3NzUU1kYWJQQ2ZhcWdXWGRsZVNzSHVzQUxmYXFVN0M2NUNMSUZhbFNhSklCZlFNQ29XaWdpd0VIbUhBdV9NRVFoM01ubW9VNXFFWWQzSzJBNGRjOW9qaXo3eTZIVU1U0gHYAUFVX3lxTE9oUjdZRWdUbXBEY192cWllWkt1OG93NFdZT2lPazhXdjZ0X0dZNVdsYk91Y2hlN2lQYmpYR2d3SmdVRVlWM0dXN19fTDlyQnBmUmxHcGFMeVR3MlBfWURzdW9xT0JvQUYxZzhfQ1I3R2t1YVlPcFgwTUg2QXRvWVVDX2swOUxLZnNNSHlhWnZKVk5TQkN5ZTJSODJDdUdENjBldGc0TTY2ZEdFZjZYalFuZEVGNFNRcWhWak9meWl2eXlPMXNmYTNwYkR3TjRXUE1ycmQzb2VjTw?oc=5) - _NDTV Profit, 19 Dec 2026, 10:12 PM IST_
 
 </details>
 
