@@ -1,29 +1,29 @@
 {
-  "generated_at_ist": "22 Dec 2026, 03:32 PM IST",
+  "generated_at_ist": "22 Dec 2026, 04:32 PM IST",
   "as_of": "2026-12-22",
-  "snapshot_type": "End-of-day final snapshot",
+  "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
     "initial_capital": 10000000,
     "invested": 17058760.0,
-    "holdings_value": 19320510.02,
+    "holdings_value": 19297040.05,
     "cash": 7142481.89,
-    "value": 26462991.91,
-    "pnl_inr": 1864261.91,
-    "pnl_pct": 7.58,
-    "unrealised_pnl_inr": 2261750.02,
+    "value": 26439521.94,
+    "pnl_inr": 1840791.94,
+    "pnl_pct": 7.48,
+    "unrealised_pnl_inr": 2238280.05,
     "realised_pnl_inr": -398488.11,
     "dividends_received_inr": 1000.0,
-    "day_pnl_inr": -36259.98,
-    "day_pnl_pct": -0.14,
+    "day_pnl_inr": -59729.95,
+    "day_pnl_pct": -0.23,
     "open_positions": 8
   },
   "benchmark": {
     "name": "Nifty 50",
-    "close": 25446.3,
-    "return_pct": 10.57,
-    "day_change_pct": -0.45
+    "close": 25465.2,
+    "return_pct": 10.66,
+    "day_change_pct": -0.38
   },
   "stocks": [
     {
@@ -36,28 +36,47 @@
       "first_buy": "2026-10-16",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 13600.0,
+        "close": 13625.0,
         "prev_close": 13639.0,
-        "day_change_pct": -0.29,
+        "day_change_pct": -0.1,
         "open": 13639.0,
         "high": 13674.0,
         "low": 13502.0,
         "intraday_range_pct": 1.26,
-        "volume": 283393,
+        "volume": 296359,
         "avg_volume_20d": 431575,
-        "volume_vs_avg": 0.66,
-        "volatility_20d_annualised_pct": 14.66,
+        "volume_vs_avg": 0.69,
+        "volatility_20d_annualised_pct": 14.65,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
         "shares": 290,
         "base_price": 11489.0,
-        "market_value": 3944000.0,
-        "pnl_inr": 612190.0,
-        "pnl_pct": 18.37
+        "market_value": 3951250.0,
+        "pnl_inr": 619440.0,
+        "pnl_pct": 18.59
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Maruti Suzuki Y2V Electric SUV Spied: Expected Price, Features, Launch Timeline And Other Details",
+          "source": "NDTV Profit",
+          "published": "22 Dec 2026, 03:36 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFlUMkpmLXBMWFNtUHllMjY2bExlUnp1cFhfRkZBS2dwZUhoS0dkT1VJOWEzSFViZGRQUW9Bd0ZPc0lQTkVOYURKOWxxdkpJYTQ0SlI4YU9LRTlPa1NhX1JxWlBJTXZuQUNNaGFWaUt4eE1hY0NVV3RkbEZrcDZNVi1mR083eldVNWhJcVJDWW1xSEtndjk4aXZHS3pWekdMSzJ0Q0xneFRzWUlwWEJ4aktKcFNsQlZxY1p4bkJEb3hDcHBzNE1vRGlkUGZfdzZEUkp2ckV30gHeAUFVX3lxTE9NeV82WlJCd1dyN3RJN0hZc2hEVHJnTzZmekhmaDBhbEdFdFp0d1ZnZGU0TUVBdTdYaUVCeDR2Q1Q3eHlFVS1weUFndWxpdWNiNjltQktzSHFlc3NoOVBySm5pRG1CdUJubU1wSFFMQ2MxdDFVT3ZvSzg0ckR5UHR3SmlQbk9XU2t6T0lvbFdKblhGWWpHNkF3OTBHOHdGVDdNY3FJWEJoRlR1WldnOVlXYWdpX3g3VkdzUVB1WHJvYkdtcDJPZkN5QjdPSXdsX3NjY1FsNGpQaXJELWRxUQ?oc=5"
+        },
+        {
+          "title": "Upcoming budget cars India 2027: Maruti Y43, new Nexon, Volkswagen SUV and more",
+          "source": "Livemint",
+          "published": "21 Dec 2026, 11:49 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY044NGJ6WENTYVNGQ19aS1RycjRETVhmSjRZajNSblpxTzNpZHh4Tm9jR29CeEhNYWNFeThoQjJGYXdCcDluWEh1V1N5Y0otXzNTTHBjTDd6NWRmMFBiWlNwVkdVUXJhdkdIRTJYUDlHTjJaRXFycTBCQU5hWVhaX0JTM1YyU0lYWTE2ZGlyV1ByTllYWThtekd5WkxRYjhoR1lhLTVLUGdVYlc2RUFkdHFtN0ZEQkhlcVM2bXpMR2VRQ2JQQmtVbndqRdIB0AFBVV95cUxPYkZmaG1xbkFka3ZwR1NaZzZuc2hqTUlCczFuSng4cTJLMl9JMmNvdnFGT2NVVlp5M05IRl84MWxCZURlMUhCQXdkbVdVTUFRbXkyUEMxanRBOFhUUlRKZlBOUTg0N0ktT0xRZEFfclBnOFBLekhWb0FBNTFhdkxHV3RIUEw1Sk9NaFVHWVRueHhGMUY3QmkzcU1tQWdjc1FGRFI2Q2hzOUYwSENEOXhSQUNRaVo5Y2Vka29MOFJ4ZE5ia1VNOGp2M2xWMGRycU02?oc=5"
+        },
+        {
+          "title": "Maruti Suzuki’s 2027 launch plans: New Y43 SUV, electric MPV, Fronx hybrid, Grand Vitara facelift and more",
+          "source": "Livemint",
+          "published": "21 Dec 2026, 08:29 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWnFfNFUwOFZ6Wm9LUGJlX2hUbEUtTVZHV09kMF9memw3UUR2RWVSYV9VQV9wQVN0Y0wtck9FelF4Q1NHUjRwbTdtMWZzNVZ2WE50V0NwWnV3WFprVDhFeXdjLUZIYXIxekItX3RGbjVSZFpNaFJ1bTBhZFBlUzdlNTRodFk1amlVRVUyRnJWcXctV3FxWEFvQ2dUbzlIcUE5MWVJa3pMX2xib3FGQVAwRThSVlVGYUU1NDFZRFYzWklPeWhRQ3JqeUJIb3ZFNEhvTE5ITEUyWlVHbm1lSTdwOGdjOWp2WHZPQTBDUnZn0gHzAUFVX3lxTE5FUVlScVROc29jbXJCdG9YUXJGemg0YWl3MzB6eTgzalJrSi1NaTU3Q3duenk3RnB1a0RWS1NvcnZta0FPMmNGV3BNSzU2Njd5aElmVmtid0lEcVNFQjR6Q0pNQWljTndJOFlLS2x4bkhCX2IzODFpMXgwdE9JWENWWHpXV0lOYVpiX1Q4X2RNeDJpMk1KZFZub2Npai1TdnVNZFR2b0xLYm1oLXFRamZzU19fTFludWotbVc2dXhzWUdYNTY4VnNYd1ZlS29LT2daQUVOdkJFSDV0R2YxQllURU1ET2JVRDJCMmR4MnZkbjdWZw?oc=5"
+        }
+      ],
       "announcements": [],
-      "weight_pct": 14.9
+      "weight_pct": 14.94
     },
     {
       "key": "ashok",
@@ -76,9 +95,9 @@
         "high": 144.6,
         "low": 140.0,
         "intraday_range_pct": 3.19,
-        "volume": 41168612,
+        "volume": 41417458,
         "avg_volume_20d": 20701728,
-        "volume_vs_avg": 1.99,
+        "volume_vs_avg": 2.0,
         "volatility_20d_annualised_pct": 23.45,
         "high_52w": 211.92,
         "low_52w": 138.58,
@@ -89,6 +108,18 @@
         "pnl_pct": -3.87
       },
       "news": [
+        {
+          "title": "MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight",
+          "source": "BusinessLine",
+          "published": "22 Dec 2026, 11:25 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNREhyMTBPdExkbkVhdkJmaGp4eEdjMFpRUkNNMDJoTjhtOHdwZldGdnJhVFd5dl9ieUtTTFBrRmMzUmdVOXJmbEZnall5OUJTV0hxN1ZPY1owaE9uVENvREZMbDBmVEl4aFlyY2N1VTJsYW5Yd3paa3U2SU95V3RqQU5Rc20wMTZMZWNXaTl5RVR4RHhibEhtYnB5MUV4NFRvSmNfSlFmVjVKU0VNNk8zWDc4SXFMaGhTZnpaRl9kOHRlZW44aUNnUnRVNzdRX09tS2FUdVFVNmxWUG9hUV9F0gHmAUFVX3lxTE9US0dHSEtNSXZZcEUydWxQbUpJQUpjY3RDb1F4Vy1ENmJwUWp2emtoSmNGdkhpaV80di1YUW81Q0tsSHN4bTRFQkNXbkhlR0xZZlNyb0NyYkpRZXlpUW1VS1NURWF6Y0Z6UHZ0QkNhbnZNY05YMWs1ekdRWHFfMkJWandpNWhOM19QVHN4b0J1REFLb0dmWkJTeTU4Tm4ycHA1Q2xRbmV5bVJTWkZSYlhxYklUTy16aUJhNlZkNk0wT2xkdXFoTHpuQURlM2JtYi1TSS1NY0tCeE4zM1N3ZlkwRHllSGpn?oc=5"
+        },
+        {
+          "title": "Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia",
+          "source": "Livemint",
+          "published": "20 Dec 2026, 07:15 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ0locjczb1l0eG5idUI3cVJOcGotQlowb1FPLVA5RV90MkR2UGdXdTJPLXRFZEpEbDdwQ3pNcGlCT3VfYm5UVndwOUJKdDEwdWR5UGZTdHJlSnJncnctekVMeDdyalBIR1dZaEU2MUZ1WVkxbUJEa3VYd0hIV2FpZk03SHN2ZU1ra0sxRHFPQTdkOUVzUWFCTGhXaHVXOHpMR2lSSG5BZFRkQlpnMXJQLVZpdzFIVXhCNFVqV1lfckk5bGdYaU5iMG5yTE9VVDVuZ2tlYXN3alVmYW5GbXJQYzFMRzNuTE51bkhEWnhSSdIB9AFBVV95cUxQWldlWjc5R2J3R2JPSTFUQnVnTE5jVW5fR2M1ZmpVVzZ4M1RBQ3VtazFHdVBabmhBSVhBVm83ajl0SzVYMGZUQmFrQnkzUkVvWUZ6UkItSzJLNTVTT21td1FsaGFzNXNzVm0wd2sxejdmYlZqNTM3SWc1UWtRT3hCVkNtTHk3WDVwQmk0QkV2M09ENkY2bWNkX0lPSVYzbWZpYlNycGdCX1VIU2Z2Wi03TDlnSnZ2ZmFwQmpxZ2dMVHQwT1MzYm82SEdXRmFNVXV4RE0yVkU3bE84dmlnVW9ZdTlGNkV5UDgtVWZqdl9NVHhXcHpP?oc=5"
+        },
         {
           "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership in Jagdalpur",
           "source": "Ashok Leyland (official newsroom)",
@@ -109,53 +140,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 8382.0,
+        "close": 8362.5,
         "prev_close": 8363.0,
-        "day_change_pct": 0.23,
+        "day_change_pct": -0.01,
         "open": 8363.0,
         "high": 8410.0,
         "low": 8296.0,
         "intraday_range_pct": 1.36,
-        "volume": 159905,
+        "volume": 170799,
         "avg_volume_20d": 515484,
-        "volume_vs_avg": 0.31,
+        "volume_vs_avg": 0.33,
         "volatility_20d_annualised_pct": 17.02,
         "high_52w": 8460.0,
         "low_52w": 6586.0,
         "shares": 1000,
         "base_price": 7266.0,
-        "market_value": 8382000.0,
-        "pnl_inr": 1116000.0,
-        "pnl_pct": 15.36
+        "market_value": 8362500.0,
+        "pnl_inr": 1096500.0,
+        "pnl_pct": 15.09
       },
-      "news": [
-        {
-          "title": "Royal Enfield Continental GT 750, TVS XL EV And More: Upcoming Two-Wheeler Launches",
-          "source": "NDTV Profit",
-          "published": "22 Dec 2026, 12:33 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEExTl9oZDZQazFuN3BWUld6VUNUT19BX2FTM3daWUZ4U2stT2hpdXpiSjRObUM5LVlwZ2xJZjZ0b3pUeUN6U2JpNkxqNFgxaFcwNDJyQ2U4d2taVWQxNlFNRkJXZVlNZEdQeEZpUkp4cVQtR29Wemc5UG5GSllyQ21YQ0dpOWxHMVQwTktabFk4R1VQMXhQNWpsSDZpYldRUHNuV08zMlY2d3lta2tWMVM2SHoxU0J6UWt5aGZTSlBFTVhGdGg3YWhCZVloZFVkQVlod9IB3AFBVV95cUxQdnh1eURFSGlXeVBxV2VCOUVsMTVGVkNpS0JxZXMtbnY0SlppTEN6ZEJXNkR3UmdacWkzZ0RqUFJaVVJ4MUpPZFBWZTJqb0hxZDNzOF9RN3F4bUhQVGJvOUVTbUVFWDY5YWUySnA3alpfLXlQVGl0dzZPZ2M5TUNKU2pHQTB6VTJiY0ZOam9qNkVhdEdzOVFSM1RuVXpXcTBpSW9LQ3dETWVZYkJyN1czR3hxc2ptcm15ek1aVnhwaWRBZXY0UnREUE1TdW53Q19ZOGU5dG9vbVVOX2hD?oc=5"
-        },
-        {
-          "title": "Royal Enfield, HPCL partner for lubricant circularity initiative",
-          "source": "BusinessLine",
-          "published": "21 Dec 2026, 06:20 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1pPYjltTkw4dVZGejBhcUtBZ2xUak5SV2JOU25XcVcycDhtclg3NkJQek5HQmZ1T0hMU2tUc1J6TlNFd1BTZ0daZFBBbk1wSkRMNUR0Vmg2M2VwRlI3d2Vvb3VyQ1I4c1Q4NWpGYXd3cDhSbjROOVRhTnBEV3B3RXZxM2RxQVlEcGxnNjk2N0lpdUFSR0dWNkdNUlJmOUpvSldZV1dCUWFyYXNPWlo5SnhVMW1CMVNFN2ZyS285OVY0QjFmaWJndnN4R2dXQdIB1AFBVV95cUxPaFZnYlhNWlg4STJBMDNEUVc1WkhlMUtqdGpuMmdEb1R6N0M1a0ZoUDNSZGFXSnFvbU9IdjFBZmVpb1ljc01PcEVXQXdQNWFHNnk4cTcxZ2pkcjU5RWV0WjJ0bjdPZjlzQnZVa3pVNW1lYTZMM2x1SWstRU41Z1hQZFEwbWp2d084eUxaZGNieU9peEhOMXByRTNNQnVfQk9RN2gzR0QxbEJZajczOXVYc2pJVEd2MXpaMjZSdlRkZ3Q2OV9ZZHRtMWtoS2U0eWg1OFRrNQ?oc=5"
-        },
-        {
-          "title": "Royal Enfield partners with HPCL to recycle used automotive lubricants",
-          "source": "BusinessLine",
-          "published": "21 Dec 2026, 02:10 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDhmaTVyQXY4UXFGZGVXcWNRckdmQ1ppdk9jcGNJUXpVTDVUcldVM0l3Z1RHM1pKbmVuSFdUSlMtQkVsZEYyaGs1X2pkSnBkZHFlcGdPQ1pMYVNZcDZDT2RJTjM4c0FELTFKZVB5eFhtVl9TMUtwelN5ekdKek0tY1hicGF3cVBvNXlEam1QR1dUMzhib21Cdkd4R1g3X015a19hZDQ2bENXNWdRX0ZkU2VkYzg4cGNzZFdKQl9fXzF6NHg0MFNfLUtCU20zUmlTb2xN0gHaAUFVX3lxTFBLQUJEM24za3l5eWloRHlYZTN1M3Mtc2NlNVJLNVFyNUp6eEg5YlpOa0Zoelg0NVdtdlc3UE5xd0JTVzRyOFJsT1NyWUJEUmR0YlMxb1dCRHB1YzFtQ0hvaXdvSU1QOVR3d0VFeWRVOGpTZzBvOFd5Vk1WaTdCUkh0aGJ1c3c4bUZiWE94dVdMQXlGMmZuSENHOXdXQURBNUhDZE5zMERYQkZUWUs3MUdJdGFwN0Z0UWtvY0c2WkhnZUxyUTBTVVNFMDJ6UVRCeHVBYjhqMl9RaDBB?oc=5"
-        },
-        {
-          "title": "Royal Enfield and HPCL launch used oil recycling pilot, recovering 26,000 litres across five states",
-          "source": "The Economic Times",
-          "published": "21 Dec 2026, 11:26 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOakNfczE5ZVJKZXVBM3lLS25ENUR2VjZZel83Tzg2WUVBYWZDNFNKRUJlMUM4eGprR2VZZlkxVDBLbDRPNWZJQVE3NldLcGNvbGotTnFrY2pHV05WVUhXbWF6OUJWME1xVGg3TVU3UXdsTE93dWM0U2Y5QXRZOThudUJXVGZ3QWVvQkJPUnF3MzY1NEVnbGVKWTQ2OTlFdXBvb2ZuVmlEU3FBYjlUZXBaRmZTU0NwMl9FVXJKSWRmcC1scll2YWRDWVVqaEJSNjVtbnlqdDN3NkZfMXpLRnFGY0M0NUpIWkVtQXpvN3RaZzhYZndhSjd5S1Vhek9zTUU1RldiVkRn0gGLAkFVX3lxTE4xV3hINmpxaGhoX215bVBkT2JmRXIxSDZqWGJ2bllWZUFhclVBa2dfM2oxRFhZbUlXNzM3dFBXU2l1WWk0QXF6X2dRb0Q0aDFKbEg1Y3gwYk5CQnJ5SkNZVWRQR2NvMGZ5bnlybEh5M1czdkFRUm5UM0ZCRFpVUmRMUFQ0VTR6TWNWMGJQN2FzUDBQcWdBeEJWcVNZOTJBVHVMOWc2OXFnQXFEUkJMZ0pfNFNnS3dzQ1J0bEwzemJ4cjJ3dTh0MWwxak1hWms0ZDZkY21UMmxCb3NCdFlUbzJuU0h1MDhDWDhKazhaNGhSUjltcTVDcGFHbHo3bWpvY1BPMmdaVTQ2ZWkxcw?oc=5"
-        }
-      ],
+      "news": [],
       "announcements": [],
-      "weight_pct": 31.67
+      "weight_pct": 31.63
     },
     {
       "key": "linde",
@@ -167,28 +173,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 6150.0,
+        "close": 6133.5,
         "prev_close": 6148.5,
-        "day_change_pct": 0.02,
+        "day_change_pct": -0.24,
         "open": 6200.0,
         "high": 6332.5,
         "low": 6055.0,
         "intraday_range_pct": 4.51,
-        "volume": 35493,
+        "volume": 35485,
         "avg_volume_20d": 29077,
         "volume_vs_avg": 1.22,
-        "volatility_20d_annualised_pct": 17.46,
+        "volatility_20d_annualised_pct": 17.35,
         "high_52w": 7847.5,
         "low_52w": 5632.5,
         "shares": 500,
         "base_price": 5961.0,
-        "market_value": 3075000.0,
-        "pnl_inr": 94500.0,
-        "pnl_pct": 3.17
+        "market_value": 3066750.0,
+        "pnl_inr": 86250.0,
+        "pnl_pct": 2.89
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 11.62
+      "weight_pct": 11.6
     },
     {
       "key": "linc",
@@ -200,24 +206,24 @@
       "first_buy": "2026-10-22",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 82.5,
+        "close": 82.94,
         "prev_close": 81.36,
-        "day_change_pct": 1.4,
+        "day_change_pct": 1.94,
         "open": 81.05,
         "high": 84.0,
         "low": 81.05,
         "intraday_range_pct": 3.63,
-        "volume": 3156,
+        "volume": 3155,
         "avg_volume_20d": 6886,
         "volume_vs_avg": 0.46,
-        "volatility_20d_annualised_pct": 14.49,
+        "volatility_20d_annualised_pct": 15.39,
         "high_52w": 122.12,
         "low_52w": 76.41,
         "shares": 1000,
         "base_price": 85.0,
-        "market_value": 82500.0,
-        "pnl_inr": -2500.0,
-        "pnl_pct": -2.94
+        "market_value": 82940.0,
+        "pnl_inr": -2060.0,
+        "pnl_pct": -2.42
       },
       "news": [
         {
@@ -240,26 +246,32 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 2162.0,
+        "close": 2160.0,
         "prev_close": 2205.0,
-        "day_change_pct": -1.95,
+        "day_change_pct": -2.04,
         "open": 2194.0,
         "high": 2205.0,
         "low": 2100.1,
         "intraday_range_pct": 4.76,
-        "volume": 2159841,
+        "volume": 2195317,
         "avg_volume_20d": 1686372,
-        "volume_vs_avg": 1.28,
-        "volatility_20d_annualised_pct": 44.63,
+        "volume_vs_avg": 1.3,
+        "volatility_20d_annualised_pct": 44.7,
         "high_52w": 2205.0,
         "low_52w": 601.35,
         "shares": 1000,
         "base_price": 1677.2,
-        "market_value": 2162000.0,
-        "pnl_inr": 484800.0,
-        "pnl_pct": 28.91
+        "market_value": 2160000.0,
+        "pnl_inr": 482800.0,
+        "pnl_pct": 28.79
       },
       "news": [
+        {
+          "title": "Exclusive: Ather Energy CBO Ravneet Phokela on EV battery life, 10-year warranty, 90% battery health and resale value",
+          "source": "Livemint",
+          "published": "22 Dec 2026, 04:14 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNU3NGbjhkZlN3b01QaUtnYUhoOFEyRWtGaHNHWGlLa2w4QzVjWDR6SS1BLWdfVUNLcEQ4c0JFb2ZUUWxwUmZReFhCelNVWWZlbXJFUEJGa0F6b21zM25jRm81Qk1Jd0V6SzRVenlhT1MzWmwtUHFjRTJUY3dLZ1RHY3pTdXh1SDhFa3dDQVVlcEcwdWwtMmtXOUczS3Vob3hiN3dEYTg0TFhYMHozblFwYzVaZWhsVWtTc3NCZ2ZBVVF0aERGeXp2VnU0ejBUQUJfRS1lTkZyLTlhRUF4WUs5QTUxUV9QdlFlVG14bnp0ZzgxeVZwX3Nhc3U2bjHSAYICQVVfeXFMTkJLUlo2Q0F0eENsRGlUMGFldlJjRUgxYWVERVJRdkVZVVhWbHpucXFEU0VLZnZJMXpRTFZwWDBzWUNrRXZJdUtYSmdXRnJZM2Fvcm9iYTR0N1hhQTZqQTUwWHZlRHI0ajdVaW0xWi1nbndZdHplTnNCX0I3SXFLa0JBU0VpM01veEpsek5ORWlCVVgyeGExeDY2aVNkckwxVTRyUGtYa2xIOTVGVVlmMGNycWxCTGZzSHBvZnJCMVI0LTNXUVBUYjBaMHJzVnlQRmRYUDhOMVNWdnYtOWFTeGlNNDBRTTFtcXNkdTZKbC1ELTY1Z2pKazVvWGxHc0xBYUJB?oc=5"
+        },
         {
           "title": "Ather Energy Investor Analysis | StockIQ",
           "source": "The Economic Times",
@@ -280,55 +292,31 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 163.11,
+        "close": 162.8,
         "prev_close": 160.8,
-        "day_change_pct": 1.44,
+        "day_change_pct": 1.24,
         "open": 161.0,
         "high": 163.58,
         "low": 158.45,
         "intraday_range_pct": 3.19,
-        "volume": 11707825,
+        "volume": 11881412,
         "avg_volume_20d": 14992880,
-        "volume_vs_avg": 0.78,
-        "volatility_20d_annualised_pct": 48.34,
+        "volume_vs_avg": 0.79,
+        "volatility_20d_annualised_pct": 48.28,
         "high_52w": 181.57,
         "low_52w": 126.32,
         "shares": 1000,
         "base_price": 131.33,
-        "market_value": 163110.0,
-        "pnl_inr": 31780.0,
-        "pnl_pct": 24.2
+        "market_value": 162800.0,
+        "pnl_inr": 31470.0,
+        "pnl_pct": 23.96
       },
       "news": [
         {
           "title": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
-          "source": "The Economic Times",
-          "published": "22 Dec 2026, 09:11 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbFd5MDc2Vm1hZVM3RWRURGJCRUhfZzIwczd3YjlOdkhSUV9DcHZVT1c4d1NOOEtnTUJVVzYzd09YZ2JHR2dXaW1Cemw3M3pUdjdNb2JBVENyb1FxTTUzSF9Xb1k0cHM1WExzWFRwRDJMTVdTSWV1bENMa3M1WW1ScktIQmdhdXJEYVVJNVJ2cmgwVEVIbnpXbW5waWd3M1JQREh5cG5KU19vVDc4cGgzdFpSTk85bEk1X3RrNjZlMS1rNGxPQ09uSDZXanBfdzJxMXduMnVQcmhDUkJDcVE?oc=5"
-        },
-        {
-          "title": "Stocks in news: HCL Tech, Adani Enterprises, Bank of India, IIFL Finance, Nazara Tech, Oberoi Realty and W",
-          "source": "The Economic Times",
-          "published": "22 Dec 2026, 06:00 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYjM4dnFXV3dfN2E4S0c5VElXMFhJOTJsNWhUSTd2T0pBbmlla0ZCcGxLbmtXOTJJS3J4bmNwQXhlemx1NmN6YlZSNkptQjBIVUNnRFJDN0trYnhTMi1WbzAtdm1DMGp6WnF0blZzOVBFcjl0cVZPVFV2Yk95LVB2ZEV6OWoyaUI1WXpmNWYycm9UR0Q0TXctcmczVzU2bHRPNzM2SkdlZFFtTWo2eU4yOGo3bHRMTEtONFlJbTEzUmdWZTJVSmlMRmFtaWtadUhHNFh4VmFZVDlNSDJMWjhaRDg3OEEyYXlKeE55THM1b2VpU2pac21pZVJIbTN5aWVnQ2szYzlxZ3NBLUVYM2VMTFdvbXTSAZoCQVVfeXFMTndETUlEQ2VuVWFFYUdGQ2taeFh3eWx3RW1XMDliWlZob1JIZ2RrZnA2OHJIejVwWU9xMDhTQ3R1VnVQcnJxSFpsUlctUUhkQXlLTjUySGwySXBaQnNjRmthRi1nVVprOVNuU0huV3Q1bXlSZEFybDYzS2twRnRWZ2diVDFlUmpZMUhVa29aM29mYkZjejhhYUFMSUp2Sk02M0xka3FFOTlqcTZOZm94ZUJONi1tdXRiRjNqeURyejBMMzBneGxKZ0YxNU82WE5OTThlMGwwT2FfX0pwS1VKOUxJYlo0Y3NHWkVyVnhYa3VtY1FrVUJIaFBwUWo0WmR0d2MtdjBtZnNLNVB5cm5Ma0FsbTc2bTd6Zk9R?oc=5"
-        },
-        {
-          "title": "State Bank of India - HDFC Bank, RIL among JioBlackRock Mutual Fund's top 10 stock holdings in November",
-          "source": "The Economic Times",
-          "published": "21 Dec 2026, 01:55 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjVlUDlpOU1rOHN2STlfU0VfQ2FoSU10SkpxaTRoUEpiWDBiVll0YXJkdk5RTVhYSExzS3ZPTUMwY1A2TncyT1h1dm1uSnFUYWdOMXdQc05BT1FxaTNUd25lZEFsNDJDaHI5dExFLU5mT01HWXVCZUJicV9MUUdYRnpjSlNRb1hhcXZqVWFsZTNBZHQ4cXFsOFVGdmJnX1Y1MmpXU0dpQXduNDRQS2pqTkk5UlJWSnFTQXFmSU8zMUtxOC1uM19nTnpGRDB2SFdvYXAtMkhMVmI0clNXcjVhazR3dXNuaFVEN19DV2JsWVB3VWd2TEE?oc=5"
-        },
-        {
-          "title": "Stocks to buy under ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price",
-          "source": "Livemint",
-          "published": "20 Dec 2026, 06:30 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNd3NRTGlQOVRqS29wNzZaYzdKMGlfMXZ4T2MtazBrLVFvaEgxMjJheVh2MVNyVnBHazdpcldqQ3h1V3JSUFBLMU1DRjYtWmJSbHhUaVdRaHFRZXBBMmpBa0NTczl2RlFvemZJQUpOcWpNSUVqZXQ3TUlFdEtQQWdpdzdaVGdpRHppUnppV3FOOWRSNUw4WTZsVmZmYnlzcUxBY1l1TFE4dnNuTjVmRkJJMXBEQ2xvaWItZnRsUEZQWWJhbTBZSm1waVFEYzdlUm11WmpYd0ZjTVZrMENNZTJnaUhEVjZ0T1Bfd0I4UUVSQ2xyV1NLZTNKR0pJMEJ2ZWxTZVJTa19nQmVFTjk5aXdoNXlB0gGXAkFVX3lxTE9GM2FoWjFHSU1pNkJwbTRhcC1BN0RNYlNOM2V5amRPb0pxc2xSVVFOcE1ObTNzbGl5c0hoSDFYVlpHenU4X3g3SVNLTUZzR3ROT2p6MkozV0ZtRmJLX2dUZTNkVGV2OVpwQ19teGtxaG9ELTJDRjI0TWhLMkZURmxhM1dkTUthaXgtaGdQNlZZT2c5WFJxM1R0Z1p1NWJIbEotTlZJcWN0TWRoNUJhdG5HeGt0VjlZeWd1dG9qUlJpTktiUDB1YTlOREQxcGFkdlZnUHBNNnVjYmwyNWpjb3MzTW1WTDlTMTE5cnkzbEUzTTd2Y3NCT2FUdERQSTJCcWlQX01wV2dUXzhUM0NSa0VpWDdISGFfRQ?oc=5"
-        },
-        {
-          "title": "Two PSU Banks, One Day: Bank Of India Reports Cyber Incident Hours After Bank Of Maharashtra",
-          "source": "NDTV Profit",
-          "published": "19 Dec 2026, 10:12 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUlENlN1QXkxRUxGZlBEVlVzM2JXTjJ4TmNyN0lpcEZ3WC1qS3RsMElGUGFJRjBfTWpmTzJJNVNsRllvODRTZDdQeWVGeGRvb2FmNElLY2xEbF9ONTFxSUFGejB4c20zVnF2aXowQ3k3V3NzUU1kYWJQQ2ZhcWdXWGRsZVNzSHVzQUxmYXFVN0M2NUNMSUZhbFNhSklCZlFNQ29XaWdpd0VIbUhBdV9NRVFoM01ubW9VNXFFWWQzSzJBNGRjOW9qaXo3eTZIVU1U0gHYAUFVX3lxTE9oUjdZRWdUbXBEY192cWllWkt1OG93NFdZT2lPazhXdjZ0X0dZNVdsYk91Y2hlN2lQYmpYR2d3SmdVRVlWM0dXN19fTDlyQnBmUmxHcGFMeVR3MlBfWURzdW9xT0JvQUYxZzhfQ1I3R2t1YVlPcFgwTUg2QXRvWVVDX2swOUxLZnNNSHlhWnZKVk5TQkN5ZTJSODJDdUdENjBldGc0TTY2ZEdFZjZYalFuZEVGNFNRcWhWak9meWl2eXlPMXNmYTNwYkR3TjRXUE1ycmQzb2VjTw?oc=5"
+          "source": "Economic Times",
+          "published": "22 Dec 2026, 08:58 AM IST",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms"
         }
       ],
       "announcements": [],
@@ -344,24 +332,24 @@
       "first_buy": "2026-11-04",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 1369.9,
+        "close": 1368.8,
         "prev_close": 1373.0,
-        "day_change_pct": -0.23,
+        "day_change_pct": -0.31,
         "open": 1370.0,
         "high": 1372.9,
         "low": 1356.6,
         "intraday_range_pct": 1.19,
-        "volume": 1188142,
+        "volume": 1188119,
         "avg_volume_20d": 3734439,
         "volume_vs_avg": 0.32,
-        "volatility_20d_annualised_pct": 15.93,
+        "volatility_20d_annualised_pct": 15.95,
         "high_52w": 1437.4,
         "low_52w": 1362.1,
         "shares": 1000,
         "base_price": 1439.2,
-        "market_value": 1369900.02,
-        "pnl_inr": -69299.98,
-        "pnl_pct": -4.82
+        "market_value": 1368800.05,
+        "pnl_inr": -70399.95,
+        "pnl_pct": -4.89
       },
       "news": [
         {
@@ -402,79 +390,79 @@
   "allocation_by_sector": [
     {
       "sector": "Automobiles",
-      "value": 14630000.0,
+      "value": 14615750.0,
       "weight_pct": 55.28
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 26.99
+      "weight_pct": 27.01
     },
     {
       "sector": "Industrial Gases",
-      "value": 3075000.0,
-      "weight_pct": 11.62
+      "value": 3066750.0,
+      "weight_pct": 11.6
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1369900.02,
+      "value": 1368800.05,
       "weight_pct": 5.18
     },
     {
       "sector": "Financials",
-      "value": 163110.0,
+      "value": 162800.0,
       "weight_pct": 0.62
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 82500.0,
+      "value": 82940.0,
       "weight_pct": 0.31
     }
   ],
   "sectors": [
     {
       "sector": "Automobiles",
-      "value": 14630000.0,
+      "value": 14615750.0,
       "weight_pct": 55.28
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 26.99
+      "weight_pct": 27.01
     },
     {
       "sector": "Industrial Gases",
-      "value": 3075000.0,
-      "weight_pct": 11.62
+      "value": 3066750.0,
+      "weight_pct": 11.6
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1369900.02,
+      "value": 1368800.05,
       "weight_pct": 5.18
     },
     {
       "sector": "Financials",
-      "value": 163110.0,
+      "value": 162800.0,
       "weight_pct": 0.62
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 82500.0,
+      "value": 82940.0,
       "weight_pct": 0.31
     }
   ],
   "performers": {
     "best_since_buy": {
       "name": "Ather Energy",
-      "pct": 28.91
+      "pct": 28.79
     },
     "worst_since_buy": {
       "name": "Jio Platforms",
-      "pct": -4.82
+      "pct": -4.89
     },
     "top_mover_today": {
       "name": "Ather Energy",
-      "pct": -1.95
+      "pct": -2.04
     }
   },
   "transactions": [
