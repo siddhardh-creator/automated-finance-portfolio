@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 23 Dec 2026, 12:31 PM IST  |  **Market data as of:** 2026-12-23  |  **Start date:** 2026-10-16
+**Last updated:** 23 Dec 2026, 01:32 PM IST  |  **Market data as of:** 2026-12-23  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,63,22,622** |
-| Total P&L | **₹17,23,892 (+7.01%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹21,21,380 |
+| Current value | **₹2,63,24,142** |
+| Total P&L | **₹17,25,412 (+7.01%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹21,22,900 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | -₹1,26,880 (-0.48%) |
-| Nifty 50 since start (same money invested) | +10.46% |
-| Outperformance vs Nifty 50 | -3.45% |
+| Today's change | -₹1,25,360 (-0.47%) |
+| Nifty 50 since start (same money invested) | +10.41% |
+| Outperformance vs Nifty 50 | -3.40% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,364.00 | - | ₹13,639.00 | -2.02% | ₹38,75,560 | 14.7% | ₹5,43,750 | +16.32% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹142.01 | - | ₹142.00 | +0.01% | ₹1,42,010 | 0.5% | -₹5,710 | -3.87% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,348.00 | - | ₹8,362.50 | -0.17% | ₹83,48,000 | 31.7% | ₹10,82,000 | +14.89% |
-| Linde India | 500 | ₹5,961.00 | ₹6,123.50 | - | ₹6,148.50 | -0.41% | ₹30,61,750 | 11.6% | ₹81,250 | +2.73% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,342.00 | - | ₹13,639.00 | -2.18% | ₹38,69,180 | 14.7% | ₹5,37,370 | +16.13% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹141.75 | - | ₹142.00 | -0.18% | ₹1,41,750 | 0.5% | -₹5,970 | -4.04% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,356.00 | - | ₹8,362.50 | -0.08% | ₹83,56,000 | 31.7% | ₹10,90,000 | +15.00% |
+| Linde India | 500 | ₹5,961.00 | ₹6,120.00 | - | ₹6,148.50 | -0.46% | ₹30,60,000 | 11.6% | ₹79,500 | +2.67% |
 | Linc Ltd | 1,000 | ₹85.00 | ₹82.28 | - | ₹81.36 | +1.13% | ₹82,280 | 0.3% | -₹2,720 | -3.20% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,143.20 | - | ₹2,160.00 | -0.78% | ₹21,43,200 | 8.1% | ₹4,66,000 | +27.78% |
-| Bank of India | 1,000 | ₹131.33 | ₹164.34 | - | ₹162.80 | +0.95% | ₹1,64,340 | 0.6% | ₹33,010 | +25.14% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,363.00 | - | ₹1,368.80 | -0.42% | ₹13,63,000 | 5.2% | -₹76,200 | -5.29% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,145.00 | - | ₹2,160.00 | -0.69% | ₹21,45,000 | 8.2% | ₹4,67,800 | +27.89% |
+| Bank of India | 1,000 | ₹131.33 | ₹164.25 | - | ₹162.80 | +0.89% | ₹1,64,250 | 0.6% | ₹32,920 | +25.07% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,363.20 | - | ₹1,368.80 | -0.41% | ₹13,63,200 | 5.2% | -₹76,000 | -5.28% |
 
-**Best since buy:** Ather Energy (+27.78%)  ·  **Worst since buy:** Jio Platforms (-5.29%)  ·  **Biggest mover today:** Maruti Suzuki (-2.02%)
+**Best since buy:** Ather Energy (+27.89%)  ·  **Worst since buy:** Jio Platforms (-5.28%)  ·  **Biggest mover today:** Maruti Suzuki (-2.18%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,45,08,770 | 55.1% |
+| Automobiles | ₹1,45,11,930 | 55.1% |
 | Cash | ₹71,42,482 | 27.1% |
-| Industrial Gases | ₹30,61,750 | 11.6% |
-| Telecom & Digital Services | ₹13,63,000 | 5.2% |
-| Financials | ₹1,64,340 | 0.6% |
+| Industrial Gases | ₹30,60,000 | 11.6% |
+| Telecom & Digital Services | ₹13,63,200 | 5.2% |
+| Financials | ₹1,64,250 | 0.6% |
 | Stationery & Writing Instruments | ₹82,280 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 23 Dec 2026, 12:31 PM IST)
+## Performance (as on 23 Dec 2026, 01:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,364.00 | -2.02% | ₹13,310.00 - ₹13,590.00 | 285,656 | 431,575 | 0.66x | 16.10% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,342.00 | -2.18% | ₹13,310.00 - ₹13,590.00 | 334,058 | 431,575 | 0.77x | 16.34% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -153,7 +153,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹142.01 | +0.01% | ₹141.26 - ₹142.76 | 12,707,877 | 21,779,095 | 0.58x | 23.53% | ₹138.58 - ₹211.92 |
+| ₹141.75 | -0.18% | ₹141.26 - ₹142.76 | 16,742,186 | 21,779,095 | 0.77x | 23.48% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -182,7 +182,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,348.00 | -0.17% | ₹8,314.00 - ₹8,386.50 | 99,855 | 485,704 | 0.21x | 15.52% | ₹6,586.00 - ₹8,460.00 |
+| ₹8,356.00 | -0.08% | ₹8,314.00 - ₹8,386.50 | 143,909 | 485,704 | 0.3x | 15.51% | ₹6,586.00 - ₹8,460.00 |
 
 **Research reports**
 
@@ -197,11 +197,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List](https://news.google.com/rss/articles/CBMinwJBVV95cUxNMnY1T204bTNXRkZwRUdPcGZZR19iZ21uM293dmVKVmZLRkxoYjFBem9ySW5YQzFFMmxydFAxUGp4T2RkamFDYmtEYVhGN1VXMks5VUxaQWVjYVR6RlJBc01tc2twZEk1Z3hGazRXZ1hsZDlBN2RCcE5GNGJIN3BsazdCbEVfanFEdzFhYlNUbFpIMVYyZlZ2RElqQWY1V2pPaXJfYmliT1NaSkxKbU5lWWQ2c1JqWHd4MDRfa01CSHpNUzllVktlSE1fWGgteUNYT2pZZjBkdnctbUpqUGtJZkFmRUF4aHY3X2tzZFBiczVzUERNd01JWlZMRklRUDdDRTNFN0JlckJWdnZOSkRvUWd0aWJmVDRiNXhTX1Q1NNIBpwJBVV95cUxONVgwT09MREY5UXIzSlFuY2wwZ2l1am1XM3Z3WUVUaG5vTzZFVDh5RUlMbVJBajV4QmwwVS1GREE2N1liUTZwb1ZLN3N1Zl81SlN5clFfRFluSllHRXVwRHQyRld6ZW1sVHQ1eU43VDVhSzJCWlcwMmVUSnF0R0ZNazhuZ01LR1hvYndmY2ZtdllZdkVMSjROU1dyeWdjaUNGOHozUGVwSEJKUVhFTTJ0TmtPNDFvVjRjN3JsWVYzWmhDbTdXQWE0UmdRM2ZKTHBxVXZ6U3pWdGNraXBlN0RudzkwbWdfVHJZNUpPT2Jtc1VMUVBZZDZMeUM4STlkdjFpRWxlLVdnQU0wLXBfRmw2R2tKMUJtWjlkOE93eWVqVGRYM2JlWVJV?oc=5) - _NDTV Profit, 23 Dec 2026, 07:10 AM IST_
-- [Tech3 | Royal Enfield looks to jump on River’s EV ride; Acko seeks Rs 1,250 crore in IPO; and more](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX25pRjlEYVFzVFVxYlhVTXZpX05hanI5OXZtMEViVjl3dkpDWHpFWDBmOWZ1LTAzM0FseGt2WjRmZkVmWHU5bE50OWU4QzVyXzhXZDhnWUNadVRhTkgtNDlNQ2l1bWhHTWx5UXE1allVMG5yNHBLbTEwZzNJNW9QZVRyNktwX3AxbjJydU5nZ00wWVFNUGFXNmh3aUgwYnlwYzA2dDNIZEt3ZVRmdGJ2cDlYV3Z3ZXVXUzNOTUpsTWtHR3hxd1MxZl84WmRkalJpRDBGdk1DSUl1Z0NoZW4tUzMxMFY3LTlpdlk0Q1dtdzBwRHNIdExOa3Z0Qno?oc=5) - _Moneycontrol.com, 22 Dec 2026, 08:36 PM IST_
-- [Royal Enfield Continental GT 750, TVS XL EV And More: Upcoming Two-Wheeler Launches](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEExTl9oZDZQazFuN3BWUld6VUNUT19BX2FTM3daWUZ4U2stT2hpdXpiSjRObUM5LVlwZ2xJZjZ0b3pUeUN6U2JpNkxqNFgxaFcwNDJyQ2U4d2taVWQxNlFNRkJXZVlNZEdQeEZpUkp4cVQtR29Wemc5UG5GSllyQ21YQ0dpOWxHMVQwTktabFk4R1VQMXhQNWpsSDZpYldRUHNuV08zMlY2d3lta2tWMVM2SHoxU0J6UWt5aGZTSlBFTVhGdGg3YWhCZVloZFVkQVlod9IB3AFBVV95cUxQdnh1eURFSGlXeVBxV2VCOUVsMTVGVkNpS0JxZXMtbnY0SlppTEN6ZEJXNkR3UmdacWkzZ0RqUFJaVVJ4MUpPZFBWZTJqb0hxZDNzOF9RN3F4bUhQVGJvOUVTbUVFWDY5YWUySnA3alpfLXlQVGl0dzZPZ2M5TUNKU2pHQTB6VTJiY0ZOam9qNkVhdEdzOVFSM1RuVXpXcTBpSW9LQ3dETWVZYkJyN1czR3hxc2ptcm15ek1aVnhwaWRBZXY0UnREUE1TdW53Q19ZOGU5dG9vbVVOX2hD?oc=5) - _NDTV Profit, 22 Dec 2026, 12:33 PM IST_
-- [Stocks To Watch: BPCL, DHFL, DLF, Eicher Motors, GAIL, M&M, Mindtree, Nestle, Power Grid, Raymond, Sun Pharma, Wockhardt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjNFaUJ6OENJTnMzb3MtX0xnejFyWld5RDVrQnIxd0FBRlFSSkx2eGZEVVdDb0xmdEV4ZkdNMXJNcWFyQjN3S2Q4M2tkR190a3VtQnd1MUZjV3doTEdFaVFZWVc0UnlLQnV5alJ4Y3VPMExWYUh3NE9YaEsyVERTNjN2UFVraW9USjc5cTFheUd6cks1T0dsdWtsVHg2THVxLWNMRl83RXN3VDlUamJHWDZsUzBzdEVmb3dzQm1CR2JTd1A3RzNmZjRsQ0lWWGJIcnNoTjJTOEZIX2NYUFp5aGllSEloZw?oc=5) - _NDTV Profit, 22 Dec 2026, 03:53 AM IST_
-- [Royal Enfield, HPCL partner for lubricant circularity initiative](https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1pPYjltTkw4dVZGejBhcUtBZ2xUak5SV2JOU25XcVcycDhtclg3NkJQek5HQmZ1T0hMU2tUc1J6TlNFd1BTZ0daZFBBbk1wSkRMNUR0Vmg2M2VwRlI3d2Vvb3VyQ1I4c1Q4NWpGYXd3cDhSbjROOVRhTnBEV3B3RXZxM2RxQVlEcGxnNjk2N0lpdUFSR0dWNkdNUlJmOUpvSldZV1dCUWFyYXNPWlo5SnhVMW1CMVNFN2ZyS285OVY0QjFmaWJndnN4R2dXQdIB1AFBVV95cUxPaFZnYlhNWlg4STJBMDNEUVc1WkhlMUtqdGpuMmdEb1R6N0M1a0ZoUDNSZGFXSnFvbU9IdjFBZmVpb1ljc01PcEVXQXdQNWFHNnk4cTcxZ2pkcjU5RWV0WjJ0bjdPZjlzQnZVa3pVNW1lYTZMM2x1SWstRU41Z1hQZFEwbWp2d084eUxaZGNieU9peEhOMXByRTNNQnVfQk9RN2gzR0QxbEJZajczOXVYc2pJVEd2MXpaMjZSdlRkZ3Q2OV9ZZHRtMWtoS2U0eWg1OFRrNQ?oc=5) - _BusinessLine, 21 Dec 2026, 06:20 PM IST_
+- No fresh headlines from trusted sources in the last few days.
 
 </details>
 
@@ -215,7 +211,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,123.50 | -0.41% | ₹6,033.00 - ₹6,173.00 | 8,384 | 29,077 | 0.29x | 17.31% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,120.00 | -0.46% | ₹6,033.00 - ₹6,173.00 | 8,707 | 29,077 | 0.3x | 17.31% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -243,7 +239,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹82.28 | +1.13% | ₹81.35 - ₹82.94 | 2,021 | 6,886 | 0.29x | 14.12% | ₹76.41 - ₹122.12 |
+| ₹82.28 | +1.13% | ₹81.35 - ₹82.94 | 2,129 | 6,886 | 0.31x | 14.12% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -271,7 +267,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,143.20 | -0.78% | ₹2,128.30 - ₹2,163.50 | 503,806 | 1,724,443 | 0.29x | 39.29% | ₹601.35 - ₹2,205.00 |
+| ₹2,145.00 | -0.69% | ₹2,128.30 - ₹2,172.00 | 768,095 | 1,724,443 | 0.45x | 39.25% | ₹601.35 - ₹2,205.00 |
 
 **Research reports**
 
@@ -285,8 +281,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Exclusive: Ather Energy CBO Ravneet Phokela on EV battery life, 10-year warranty, 90% battery health and resale value](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNU3NGbjhkZlN3b01QaUtnYUhoOFEyRWtGaHNHWGlLa2w4QzVjWDR6SS1BLWdfVUNLcEQ4c0JFb2ZUUWxwUmZReFhCelNVWWZlbXJFUEJGa0F6b21zM25jRm81Qk1Jd0V6SzRVenlhT1MzWmwtUHFjRTJUY3dLZ1RHY3pTdXh1SDhFa3dDQVVlcEcwdWwtMmtXOUczS3Vob3hiN3dEYTg0TFhYMHozblFwYzVaZWhsVWtTc3NCZ2ZBVVF0aERGeXp2VnU0ejBUQUJfRS1lTkZyLTlhRUF4WUs5QTUxUV9QdlFlVG14bnp0ZzgxeVZwX3Nhc3U2bjHSAYICQVVfeXFMTkJLUlo2Q0F0eENsRGlUMGFldlJjRUgxYWVERVJRdkVZVVhWbHpucXFEU0VLZnZJMXpRTFZwWDBzWUNrRXZJdUtYSmdXRnJZM2Fvcm9iYTR0N1hhQTZqQTUwWHZlRHI0ajdVaW0xWi1nbndZdHplTnNCX0I3SXFLa0JBU0VpM01veEpsek5ORWlCVVgyeGExeDY2aVNkckwxVTRyUGtYa2xIOTVGVVlmMGNycWxCTGZzSHBvZnJCMVI0LTNXUVBUYjBaMHJzVnlQRmRYUDhOMVNWdnYtOWFTeGlNNDBRTTFtcXNkdTZKbC1ELTY1Z2pKazVvWGxHc0xBYUJB?oc=5) - _Livemint, 22 Dec 2026, 04:14 PM IST_
-- [Ather Energy Investor Analysis | StockIQ](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEl2bmFMS0liY3JKLTJqeGlmZjF2SmVyT1R6YXZrMDRyYUhSd0lRRDZSaHU2ZVJ6cUdhWkZhSURNTVBHQ09FM2NuOEVxLVZ4c3EtZF9kY0liSkJqTk92NFF2WFBkWnM5VktPSE5wS3gyUDBuUnZCVk1BZUlVaFJYaThHcU0wdlo5V2MyYzNYUQ?oc=5) - _The Economic Times, 21 Dec 2026, 07:26 PM IST_
+- No fresh headlines from trusted sources in the last few days.
 
 </details>
 
@@ -300,7 +295,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹164.34 | +0.95% | ₹162.30 - ₹165.58 | 4,768,629 | 14,777,585 | 0.32x | 48.34% | ₹126.32 - ₹181.57 |
+| ₹164.25 | +0.89% | ₹162.30 - ₹165.58 | 5,323,652 | 14,777,585 | 0.36x | 48.33% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -314,11 +309,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Bank of India FD rates revised: New 700-day Samriddhi FD offers up to 7.8%](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUllqZmdfSjljMnAyQWlvcENORWhIMXh4b0djMHktU0lPX2xnZHJHdUNvWkZyQTFseGI5Y0RsYmV6ZGcxWkx2Ul9NdkFtcVp4dldYdUN2WjZSNEU0SDNJLUJQNnhfZ0RxbFY3bnRkcGctaDB0TFc4NVBTSkdhNzBQQmpKaWMtRzVtWjN0TFNSTE9fbzFhWENOTnBxVGVFVHpYV2NkQ0EtREV3WjdrZkNvQV9QZ3c5NURvWW1RRWl6QVV0TzdVdHkwbnQ1YWxyWENJbnBaeVNRUVhUV2VsMWhkSEVJX2Zld9IB6wFBVV95cUxPR1JuYVJZMkhoMXFlOGRUbTR6VlhsTTVrYURadnZ2VzlyNE1wUWF3aDA5QkgwUkM4ZnVJZEFoR1ZZMzRfY2o3WFU5OHFUZVFmZUwzNC1vWTNtZVpsSDRIMlNnQjdMYVhWRVkwSmJ0WW9tMnluQTFrMnV3RE1jSlM4V2tfYTRJTEJhWXQtRXhuRks5cFRvcXA1dWxNWGtBWnJId0RSM2VWQks1UTRNSERVSElHRHBiV0pBV2ctNVdjR2QwVVVJQWo1SlMxVHMzMURYOFQ0dldabDRQUUk2UE5CdEpaUHhHSmZIankw?oc=5) - _Business Standard, 23 Dec 2026, 01:10 PM IST_
+- [Bank of India, Canara Bank customers: Check new changes and banking rules from January 2027](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRmJnZjVtU20tMkVla3o0OHdKT25pQ3RxUkhlYmNtRVdkZmxWVkFEOHFzdUFMZ0N2RWY1a3ZUS0FyV0dPSHZ0MjhvZTdTWEtUakhiY0xwX0FENWwtV2NXSmF0QzlLMDZfeTBqN3RhUnZuaVZBeTE2SWFZVi1LV1VMdVJrdXE0SDdCcklMUUx2NjV1dXhqUFZ5cnZubU9OYnRjTEpKRW43LUhlZU5fdFdoWTY1ODFiRUg0SkJyWnVacjNVbFc2LUtxaGJXalNqUk1BV24zY2Rycl9fd2ZxVEFYd3A0SDhJUndJbUVsdGxR0gHzAUFVX3lxTE5pel81MjQyRXh1empOdVJTMzFpZjVMcTRXbzNBc1NmZXBVTGtyVkNnN2NJWVpUeERMUGtfaWdCNFJxb0o0QXoyQzhsZHZvcEpyMC03QW0yamtJRTZGclNlb2NnX3F5SXNBSkFfSGhFb0VVMG82c2RIT244VVpWOVpUcGF1TTBWeTE5VUR3OURvUGxEM042WTdRNnZCajlQc3FZbHpxeEp5dk5PRi04MjFLYWYzQWtPMWQzdkZJRTFsNWZ5SWY4elZvMDFIWmhabS1iRi1MX2ZGdm5DQWRLNEI2anp5OU1lV2xXRWZCUnZxcjRVQQ?oc=5) - _The Economic Times, 23 Dec 2026, 12:47 PM IST_
 - [Bank of India launches 700-day Samriddhi Fixed Deposit, offers up to 7.65% interest](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVU4wWW1wcVpueGs2QzMxSnJQa2ZpRTVSVHJnaU1Ja1BoU1UtVDdrSERWTEc3aFlNOHF3UjVfQUtvbU1RbGRzcUxqRHZfbC1iMElKOU54Qkw5eEtTdE1zbWtibTZ2X1FaOGFJc1puVmhtTXZnMlZLZndXT2FHby1iNmp3eDlFYnUyRF9vdzBMdkRrNmtfRkRpd3Vpc2RwQzJHU3RnNGF0cUhFa002T3BISDZtLUJHVTBIMnhuT2k2MTAyendrX0hWQnBMSXg1akRtQ2lpV19uS1hBTmRX0gHiAUFVX3lxTE4zVkVIQ1NhZHZzaG03TGdGYWh0eFcwNUk0ajB6dEhoR1hZcHMwaG1ycWgzRFNQQTVqV1E1aTBWSmJ4cVRxWWRzT0VxM2tSQnpteTlzOWNXVGl1aTZRbW5Lc3g3Q1BndmRldXdkMHpVY1puSUlqVVhRa0VvTC0xdVY2bjJiTGVPcEdITkp3d05La2xZVW5qTm83NUJZbUlsM2hRdEZ0LUpvVEdmRm9LOS00UXRpRTRNM0IxbFhPY2NIYkpxdW1mdEpUS0lUeW14aWxoVGF2ekxZbzdvVmRXSUJhaFE?oc=5) - _Moneycontrol.com, 22 Dec 2026, 08:07 PM IST_
 - [Bank of India launches 700-day Samriddhi FD offering up to 7.80% interest: Check rates and eligibility](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNU5QS2g1UGtmWGQtYW1GazBTX0hJYWhDOFFWcXVwYWZEdjdBTjJNVjQwU0dvTVVrcktBbVpTUVdBaUsxcFk4VGt0NV9rMUVIcWotYTVvSnlfZFlZY3FlbUx2VHd2aGJvcktlb3VSNFhFN3AyS0lmN3JEN19EU04yNF9rYV9pVEtFNWhubm9xZFJqTl8tZTJjcjdFWl9Rb2MxSVFMR2wtbEFsMUJHNHJqbUxIdzFXbE9iUE1YSlJNNXRzd2lCM1J5LWUxN2F5UUs0N29SRmZDd256d0FWZDlGbmJFeXdHRUtaSFA3UTJxY1dQM19jczdTYjl0NULSAYICQVVfeXFMTjZSaU9zalE2VVYtQjNhX3kwblBjV1J1WVZjUHExcTlTNzdwTFRVdTR6ZGN0bXk2Sm1MNVZfMlVab2xNUEtvME55ams3THVtWmMzcGFDTzJ2SjE4Q1N5MTVjY21lSGtrYldfLXBhck5PcUlIRUx3VThveE9fZXBKOWZvNGwySnJWRWM5SDJCaDc5cG5lUzdUd2VPT3h6WV9fa2ZBejZaNk02bTBZSWJJeHNhUUNSeVVIdFpfTE1pWkFoT082X000WGJGTkd5ZzlRNXdRWjhnbmh1VVJ0cWZGdXNxNmtUdFRCVHRxSmZSRmtUU3Z0enJwc1FsVjk5SktlZWpn?oc=5) - _Livemint, 22 Dec 2026, 06:26 PM IST_
 - [FD interest rates revised: Bank of India introduces 700-Day FD, Equitas SFB offers 8.75%](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOENORVNJZlpUYVlDZ1ZQYjZ0aWxPbDJKZVRSNDhERkJ1dVRWSHNMMlpxZ0hGR3VPc2tmQk9vZ1hUUDZPVjB6NlFaTjNLT1YxUklNd2p2LV9XbFlkd0licXVYMmpwUnRzUU1iSmVGMmlEMnFnRHRjcFNNLWcwVXNoM3ZWeFhwaXNxRjVHakhwWUdtN2pPcmRsdzBPM2NjRFZxT0o3V0p2d2hQdDUzS1daSW0wMEh3anNRV2VXLUNQSFJ6TkZZNmhIdU04NVJFZkstQU9DRWoyMWhVby1lUzJuYWRFYU1OX25l0gHuAUFVX3lxTFBVdEhtV2hUOWp3ZU5VeUstanBzZmhlanIxckJCQzFkMGwwOUVEeEJhSlJyWlZ4S3g1YzI2OXBJbklrbTgxOF9LcXVmNXJWOUdOWU5nS0Y2a0h5WVlPV0NZTGNZQWhxWkU4UVBmTXFacnlYRXdDeEZiakNUb3hHdXh0UlRJcnBlT3pEdWF4MXdrWUF1TXROUHZVZUE2R2x2dmpFNHo2Q0UyeTJ5RnZaMjRMc1pQWDIwUlJ2ZXNERW9FRXB2ajdaaU9ZbFFhNEc4UkJZUnRad1lYZVdQQkRkNGNJeDZyczJ3elBCU2NpckE?oc=5) - _The Economic Times, 22 Dec 2026, 05:24 PM IST_
-- [Bank of India launches 700-day FD offering interest rates of up to 7.80%](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcC00eW5vMmU1bU9nZHhMb3RpZmVBMkJhd1pHb1VfdVRfcUhKdDFxNXRjZjhLWURsN0xHVUx4c0gxU0FCaHFwcnNkVlNBYm5MeUU3SEZ3SldGd0haMHA0WDhBVUI4TWVaR2hzdG9pV0V4TS15VTl2WjlsMkVjSGlGeUs2V01URlFqV3RRdnJ2UDRKcFJYT0lGbFc5MmJsdzFzdE5FSUlMc19JVFZWeFFucU9wamIzVWNRR05RdTgxaWJSNEdpbkUycXVtUXRjQTdWOHMtMzJDRmxMQdIB3wFBVV95cUxNS21ZSUh5M21NMXlnWGVjNkN2OTVIMFZLdHlzeW1CWXVjQmZOYnhJSW1SWE1vLTRTTDY1MGx5TFFDOXVCYXBYaVg2OVAwNWNROXFOb0ZJSXM3bExNRVZpN0ZlM2NQa3VmUGE2UnZTaTNRZjZ1N2kya21NZHpKdFVGRERnWGZkYUVPWjJiVWxwQ2s3NEJGUkJpNzZfY3duS3B5T2RGTGVtZXc3M0ZLNHFUakRmN0d3eXdfOFNEbWFEVFJUNlowcEVYTm56US1qbHhYTEVsckVQNXVnVVptZ3hF?oc=5) - _Business Standard, 22 Dec 2026, 04:30 PM IST_
-- [Bank of India among 3 Nifty 500 stocks that closed below VWAP](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY2JwbEw2QVAyUzU1SlE5RzQzSndrVVFuNXNvdDQzR1UwNTRkSW4zc3ZMTERTa0lndzUtbnpKc1VpbF9TeVN2ZGtHZGp3UmVpN3NiN3FXdmJoZ1R2TVlralY0TlYwT3VTVFBjX21UdndpcU1TZzBEVEFoNk1Ranp0OHFMaWdRcFRUaVJjM2tLVU5taFRYSDRMRjVHTzFGSGRGQVIyOURmV0ZwTFlmdFZPbTV6RENJb1NsME9LTFJ4R2VDVG1va2F5WlJLOWVKNFJ3MUpMLXhQMmVGdmxvNEZkUQ?oc=5) - _The Economic Times, 22 Dec 2026, 04:18 PM IST_
 
 </details>
 
@@ -332,7 +327,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,363.00 | -0.42% | ₹1,360.20 - ₹1,368.80 | 341,794 | 3,668,067 | 0.09x | 13.97% | ₹1,362.10 - ₹1,437.40 |
+| ₹1,363.20 | -0.41% | ₹1,360.20 - ₹1,368.80 | 417,269 | 3,668,067 | 0.11x | 13.97% | ₹1,362.10 - ₹1,437.40 |
 
 **Research reports**
 
