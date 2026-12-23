@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 23 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-23  |  **Start date:** 2026-10-16
+**Last updated:** 23 Dec 2026, 10:25 PM IST  |  **Market data as of:** 2026-12-23  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,450.00 | ₹13,450.00 | ₹13,625.00 | -1.28% | ₹39,00,500 | 14.8% | ₹5,68,690 | +17.07% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹142.00 | ₹142.00 | ₹142.00 | +0.00% | ₹1,42,000 | 0.5% | -₹5,720 | -3.87% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,404.00 | ₹8,404.00 | ₹8,362.50 | +0.50% | ₹84,04,000 | 31.8% | ₹11,38,000 | +15.66% |
-| Linde India | 500 | ₹5,961.00 | ₹6,130.50 | ₹6,130.50 | ₹6,133.50 | -0.05% | ₹30,65,250 | 11.6% | ₹84,750 | +2.84% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹82.18 | ₹82.18 | ₹82.94 | -0.92% | ₹82,180 | 0.3% | -₹2,820 | -3.32% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,159.90 | ₹2,159.90 | ₹2,160.00 | -0.00% | ₹21,59,900 | 8.2% | ₹4,82,700 | +28.78% |
-| Bank of India | 1,000 | ₹131.33 | ₹164.80 | ₹164.80 | ₹162.80 | +1.23% | ₹1,64,800 | 0.6% | ₹33,470 | +25.49% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,360.50 | ₹1,360.50 | ₹1,368.80 | -0.61% | ₹13,60,500 | 5.2% | -₹78,700 | -5.47% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,450.00 | - | ₹13,625.00 | -1.28% | ₹39,00,500 | 14.8% | ₹5,68,690 | +17.07% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹142.00 | - | ₹142.00 | +0.00% | ₹1,42,000 | 0.5% | -₹5,720 | -3.87% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,404.00 | - | ₹8,362.50 | +0.50% | ₹84,04,000 | 31.8% | ₹11,38,000 | +15.66% |
+| Linde India | 500 | ₹5,961.00 | ₹6,130.50 | - | ₹6,133.50 | -0.05% | ₹30,65,250 | 11.6% | ₹84,750 | +2.84% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹82.18 | - | ₹82.94 | -0.92% | ₹82,180 | 0.3% | -₹2,820 | -3.32% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,159.90 | - | ₹2,160.00 | -0.00% | ₹21,59,900 | 8.2% | ₹4,82,700 | +28.78% |
+| Bank of India | 1,000 | ₹131.33 | ₹164.80 | - | ₹162.80 | +1.23% | ₹1,64,800 | 0.6% | ₹33,470 | +25.49% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,360.50 | - | ₹1,368.80 | -0.61% | ₹13,60,500 | 5.2% | -₹78,700 | -5.47% |
 
 **Best since buy:** Ather Energy (+28.78%)  ·  **Worst since buy:** Jio Platforms (-5.47%)  ·  **Biggest mover today:** Maruti Suzuki (-1.28%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 23 Dec 2026, 05:26 PM IST)
+## Performance (as on 23 Dec 2026, 10:25 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -195,11 +197,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Eicher Motors expands electric-mobility presence with investment in WickedRide](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc0V4Nkpnc1BhMG1hQ1JFcUd6ZzJ0NXFzVEZqWnBjYWhqWmFUS2xjcTMwRlV4QmRRY3Z0VnBWRXltOTZJeVNsUzVYSElqR01RMU12Wk1NOTRld2t0VWUwUHRkUzEzZUlhU2R4aFZUcGVnUjZBdnpHNDN5UFFzTV90NFJKaVRUaExlOWRmS0JUMHNZYnh2eWlkb0NRSUlDdHR0ZDdnQ2ZzVG9LRzhjRWhXb3otYVlGTWNUaVBHZzFHcERMOFVXUldPWXU3QkpBYU5iSThtRHpCUmJ4UnQwZFHSAeQBQVVfeXFMT0xyNGlweHFVMFZnZUJsMldmR21BN1MzWW0wejE0TUlwY1VLSGtnR1BLQkpBQy1CLTZkYnUtX2pCWV82Wk5iMDJrZnhWZE1manVaNFlOLUIydk1TVWhBOUM0a2NMYy1wOXdobGZjTlpNd05URDd4d3FoUzhCNTFjUkpwc3ZfcUhCZzM1ck5OV1Z4a3UxRFR3Yi0tWEdSVFp0Q1ZPczRyVWQ4clFMMUFIMDlaeTY1TVRoYVNKSmpEN3JGX0ZQZ3lvaThNZUFFLUNGOVo0TFRqLXAzczVyNEFobnMxMjdN?oc=5) - _BusinessLine, 23 Dec 2026, 06:22 PM IST_
+- [Royal Enfield parent Eicher backs EV startup Bounce in $27 million round](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaGRTb0laTDlQM2wzOEl0S25fQWgyUm1UWnFad3JFYllzTU9vcjhhTWlud1BYMG1wSTdnbm5IWVN0WkF2NTVkYzV1ZU1BMXJ4bWFsLW10WlFKTFNoYzB0blVpWEVtLTlwSkNMZkRYUzhIWUpkN2VLQTdFUmVpMU1MVFlRQ1U3ZXQ4RDRESmdqNWREMEprWUcteDAyUU1nT2czSXhLUDJ4OXhWVkxrYy1BSXJzai1SbmdFVzVQWTRZZXZ2d0Q3SktXOHVvaVVsODdmcC16aXdlRdIB3AFBVV95cUxQM29RUEFnM21xSHJETVJfRzV2MlJVMzBnVDV4VUtSQlhqV2NrWFlFcVNPY3o1ZVFlU1EtQ2VLVnRIX2lMdkM0SWVIb0p3TTZ5ODhDR3NzQ2JlcF9aUDdGY3owWWllX1pUU252WDJ4U1lJWUoyQ2lnM25PdDZFcnZ3S1FzU1kzdGhkVVYyNHVMNnpZWHgwWmNlRkNNSHc2SUt6RVNmcHNTZUFnNVpfcDhIeDZMcWRaamhKdXNMZlNhX29PbkhWa2c3M2prVDVMWlJCejBzQ2ZDdHh1a2o2?oc=5) - _Business Standard, 23 Dec 2026, 05:32 PM IST_
+- [Bounce raises Rs 245 crore from Eicher Motors, Sofina in latest boost to EV funding](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaXdMa2pVYndRTTFxNnlFZDJBQ1FVLXdzSmhoS0R3R0hNd3pyNWN4X290TEMzeXhodlg0V1dpYXVNRkctUXo3bjFjRjVqdjgxbHREQ3d3empsdzNVQ1hyb1JzeU13QkFodmlqTHZhelBJTTZCQnBHUk5ZWU9XdS12REl2UzhXdFdIQVBka0FSaUE2U25tN25aRXBNWWxLUDg2Y1dNTHkwbFdpaWwxZWlhMlRqVXZXcnlPUmtzdXhRUHNjdEQzWXhFNkhQMXlSSko1Q21SMmZyR2tsZTQxS2hYT9IB5gFBVV95cUxQRVUxOG1OQWJMR1M4TXd0U2VNeHMtQjNHNlluN2pCSTRHNzUybmUzaHlVdnNFbGdtSVl3NGpFSG9YWDZ6bFJIdEI4SUQ5cS1iRVNfR3kwVV95MXNBc29zaDhhYVMtY0h2ZnFPUkVFbDJfTVhnMFNwa3QxQThpSTNhbm9zcHl4eXV6Sk1Ic1FMOVdBRk0wRXZ5TzJJQUxrcGF0aXhpeEQ5aDI3OEFFYXhucmdMMEJwQ1k5c2Q1Mk03RUZjUjNMWUJMV29POE5INnAyOGxBMUxiS0V4UllWTkljcHhLYVlIdw?oc=5) - _Moneycontrol.com, 23 Dec 2026, 05:30 PM IST_
 - [HDFC Bank, SBI, Eicher Motors, Eternal, Paytm: Emkay's Top Stock Picks For 2027 As It Sees 15% Nifty Upside | Check Full List](https://news.google.com/rss/articles/CBMinwJBVV95cUxNMnY1T204bTNXRkZwRUdPcGZZR19iZ21uM293dmVKVmZLRkxoYjFBem9ySW5YQzFFMmxydFAxUGp4T2RkamFDYmtEYVhGN1VXMks5VUxaQWVjYVR6RlJBc01tc2twZEk1Z3hGazRXZ1hsZDlBN2RCcE5GNGJIN3BsazdCbEVfanFEdzFhYlNUbFpIMVYyZlZ2RElqQWY1V2pPaXJfYmliT1NaSkxKbU5lWWQ2c1JqWHd4MDRfa01CSHpNUzllVktlSE1fWGgteUNYT2pZZjBkdnctbUpqUGtJZkFmRUF4aHY3X2tzZFBiczVzUERNd01JWlZMRklRUDdDRTNFN0JlckJWdnZOSkRvUWd0aWJmVDRiNXhTX1Q1NNIBpwJBVV95cUxONVgwT09MREY5UXIzSlFuY2wwZ2l1am1XM3Z3WUVUaG5vTzZFVDh5RUlMbVJBajV4QmwwVS1GREE2N1liUTZwb1ZLN3N1Zl81SlN5clFfRFluSllHRXVwRHQyRld6ZW1sVHQ1eU43VDVhSzJCWlcwMmVUSnF0R0ZNazhuZ01LR1hvYndmY2ZtdllZdkVMSjROU1dyeWdjaUNGOHozUGVwSEJKUVhFTTJ0TmtPNDFvVjRjN3JsWVYzWmhDbTdXQWE0UmdRM2ZKTHBxVXZ6U3pWdGNraXBlN0RudzkwbWdfVHJZNUpPT2Jtc1VMUVBZZDZMeUM4STlkdjFpRWxlLVdnQU0wLXBfRmw2R2tKMUJtWjlkOE93eWVqVGRYM2JlWVJV?oc=5) - _NDTV Profit, 23 Dec 2026, 07:10 AM IST_
 - [Tech3 | Royal Enfield looks to jump on River’s EV ride; Acko seeks Rs 1,250 crore in IPO; and more](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX25pRjlEYVFzVFVxYlhVTXZpX05hanI5OXZtMEViVjl3dkpDWHpFWDBmOWZ1LTAzM0FseGt2WjRmZkVmWHU5bE50OWU4QzVyXzhXZDhnWUNadVRhTkgtNDlNQ2l1bWhHTWx5UXE1allVMG5yNHBLbTEwZzNJNW9QZVRyNktwX3AxbjJydU5nZ00wWVFNUGFXNmh3aUgwYnlwYzA2dDNIZEt3ZVRmdGJ2cDlYV3Z3ZXVXUzNOTUpsTWtHR3hxd1MxZl84WmRkalJpRDBGdk1DSUl1Z0NoZW4tUzMxMFY3LTlpdlk0Q1dtdzBwRHNIdExOa3Z0Qno?oc=5) - _Moneycontrol.com, 22 Dec 2026, 08:36 PM IST_
-- [Royal Enfield Continental GT 750, TVS XL EV And More: Upcoming Two-Wheeler Launches](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEExTl9oZDZQazFuN3BWUld6VUNUT19BX2FTM3daWUZ4U2stT2hpdXpiSjRObUM5LVlwZ2xJZjZ0b3pUeUN6U2JpNkxqNFgxaFcwNDJyQ2U4d2taVWQxNlFNRkJXZVlNZEdQeEZpUkp4cVQtR29Wemc5UG5GSllyQ21YQ0dpOWxHMVQwTktabFk4R1VQMXhQNWpsSDZpYldRUHNuV08zMlY2d3lta2tWMVM2SHoxU0J6UWt5aGZTSlBFTVhGdGg3YWhCZVloZFVkQVlod9IB3AFBVV95cUxQdnh1eURFSGlXeVBxV2VCOUVsMTVGVkNpS0JxZXMtbnY0SlppTEN6ZEJXNkR3UmdacWkzZ0RqUFJaVVJ4MUpPZFBWZTJqb0hxZDNzOF9RN3F4bUhQVGJvOUVTbUVFWDY5YWUySnA3alpfLXlQVGl0dzZPZ2M5TUNKU2pHQTB6VTJiY0ZOam9qNkVhdEdzOVFSM1RuVXpXcTBpSW9LQ3dETWVZYkJyN1czR3hxc2ptcm15ek1aVnhwaWRBZXY0UnREUE1TdW53Q19ZOGU5dG9vbVVOX2hD?oc=5) - _NDTV Profit, 22 Dec 2026, 12:33 PM IST_
-- [Stocks To Watch: BPCL, DHFL, DLF, Eicher Motors, GAIL, M&M, Mindtree, Nestle, Power Grid, Raymond, Sun Pharma, Wockhardt](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjNFaUJ6OENJTnMzb3MtX0xnejFyWld5RDVrQnIxd0FBRlFSSkx2eGZEVVdDb0xmdEV4ZkdNMXJNcWFyQjN3S2Q4M2tkR190a3VtQnd1MUZjV3doTEdFaVFZWVc0UnlLQnV5alJ4Y3VPMExWYUh3NE9YaEsyVERTNjN2UFVraW9USjc5cTFheUd6cks1T0dsdWtsVHg2THVxLWNMRl83RXN3VDlUamJHWDZsUzBzdEVmb3dzQm1CR2JTd1A3RzNmZjRsQ0lWWGJIcnNoTjJTOEZIX2NYUFp5aGllSEloZw?oc=5) - _NDTV Profit, 22 Dec 2026, 03:53 AM IST_
-- [Royal Enfield, HPCL partner for lubricant circularity initiative](https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1pPYjltTkw4dVZGejBhcUtBZ2xUak5SV2JOU25XcVcycDhtclg3NkJQek5HQmZ1T0hMU2tUc1J6TlNFd1BTZ0daZFBBbk1wSkRMNUR0Vmg2M2VwRlI3d2Vvb3VyQ1I4c1Q4NWpGYXd3cDhSbjROOVRhTnBEV3B3RXZxM2RxQVlEcGxnNjk2N0lpdUFSR0dWNkdNUlJmOUpvSldZV1dCUWFyYXNPWlo5SnhVMW1CMVNFN2ZyS285OVY0QjFmaWJndnN4R2dXQdIB1AFBVV95cUxPaFZnYlhNWlg4STJBMDNEUVc1WkhlMUtqdGpuMmdEb1R6N0M1a0ZoUDNSZGFXSnFvbU9IdjFBZmVpb1ljc01PcEVXQXdQNWFHNnk4cTcxZ2pkcjU5RWV0WjJ0bjdPZjlzQnZVa3pVNW1lYTZMM2x1SWstRU41Z1hQZFEwbWp2d084eUxaZGNieU9peEhOMXByRTNNQnVfQk9RN2gzR0QxbEJZajczOXVYc2pJVEd2MXpaMjZSdlRkZ3Q2OV9ZZHRtMWtoS2U0eWg1OFRrNQ?oc=5) - _BusinessLine, 21 Dec 2026, 06:20 PM IST_
 
 </details>
 
@@ -255,7 +257,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Linc Pen & Plastics Investor Analysis | StockIQ](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFhxZXVtRnB5bDBLUktDLWhHcDNfQWZIWmVpMDBseVNvRDhsNkFaQy1LUkNvdXZJNzQteW5MdmVxUTVDbG1iMm5TSF9TUGRwbFppMXRzTEh6Sm5WZC1sc0o2UFRhb0JKN2x2NVZMSEZneDRuMmUzNTVya0RuUVJLdg?oc=5) - _The Economic Times, 21 Dec 2026, 03:02 PM IST_
+- [Linc Pen & Plastics Trader Analysis | StockIQ](https://news.google.com/rss/articles/CBMifkFVX3lxTE5CbVJ1RVFJdkNtOU1FUlA0V3RkaUE3d1JENVptY2JaQkV3MG50RU5hMUNwZ25OSVdQWktPSWE5bVFNRk81TmVKckZvMjdNY1NSOExxaW43bE1zRkZ5QWFvWDB3eGpHTG9Hd1dIRGE1alJwcDdUaFI4RFVHcjFaZw?oc=5) - _The Economic Times, 22 Dec 2026, 01:58 AM IST_
 
 </details>
 
@@ -284,7 +286,6 @@ _Research report coming soon._
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
 - [Exclusive: Ather Energy CBO Ravneet Phokela on EV battery life, 10-year warranty, 90% battery health and resale value](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNU3NGbjhkZlN3b01QaUtnYUhoOFEyRWtGaHNHWGlLa2w4QzVjWDR6SS1BLWdfVUNLcEQ4c0JFb2ZUUWxwUmZReFhCelNVWWZlbXJFUEJGa0F6b21zM25jRm81Qk1Jd0V6SzRVenlhT1MzWmwtUHFjRTJUY3dLZ1RHY3pTdXh1SDhFa3dDQVVlcEcwdWwtMmtXOUczS3Vob3hiN3dEYTg0TFhYMHozblFwYzVaZWhsVWtTc3NCZ2ZBVVF0aERGeXp2VnU0ejBUQUJfRS1lTkZyLTlhRUF4WUs5QTUxUV9QdlFlVG14bnp0ZzgxeVZwX3Nhc3U2bjHSAYICQVVfeXFMTkJLUlo2Q0F0eENsRGlUMGFldlJjRUgxYWVERVJRdkVZVVhWbHpucXFEU0VLZnZJMXpRTFZwWDBzWUNrRXZJdUtYSmdXRnJZM2Fvcm9iYTR0N1hhQTZqQTUwWHZlRHI0ajdVaW0xWi1nbndZdHplTnNCX0I3SXFLa0JBU0VpM01veEpsek5ORWlCVVgyeGExeDY2aVNkckwxVTRyUGtYa2xIOTVGVVlmMGNycWxCTGZzSHBvZnJCMVI0LTNXUVBUYjBaMHJzVnlQRmRYUDhOMVNWdnYtOWFTeGlNNDBRTTFtcXNkdTZKbC1ELTY1Z2pKazVvWGxHc0xBYUJB?oc=5) - _Livemint, 22 Dec 2026, 04:14 PM IST_
-- [Ather Energy Investor Analysis | StockIQ](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEl2bmFMS0liY3JKLTJqeGlmZjF2SmVyT1R6YXZrMDRyYUhSd0lRRDZSaHU2ZVJ6cUdhWkZhSURNTVBHQ09FM2NuOEVxLVZ4c3EtZF9kY0liSkJqTk92NFF2WFBkWnM5VktPSE5wS3gyUDBuUnZCVk1BZUlVaFJYaThHcU0wdlo5V2MyYzNYUQ?oc=5) - _The Economic Times, 21 Dec 2026, 07:26 PM IST_
 
 </details>
 
@@ -312,11 +313,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Union Bank of India’s NRI meet in Visakhapatnam](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOemVHOURPczRCak5GemZXWm9XLWttQWN3dm84TzdiNUNpYklMZU9uQ3haQmJRSE1PbGpXSjV0NWxhUFpZcnZ6QnBSazFySlNuYTFPb0dqenJDczc0NWVZUGJTUnF5Z1Izd1E5OEtVbG9Oelh2ZWJLdGxyVGE1U2lPalJhRk1SY25iM0I0aG1EMkY3ZVAwVUFSWkhEMjhCVFN3akVHQ29fSlJfcWNQb3Z0UlFzUUxNOWdQ0gG_AUFVX3lxTE1OOEtWQllBbURQT2E3SnhiSksweVpBVDdMQzRlVjVXR2NmMDRKTkdWOEVlSmgtcE42eGpoTEFncDBaMmotSFhBRk44Y2l1Vndya1VLOHhnWHBHalRLRlRfb1Zkc05mR3ZOaDEyRGRFR3hnaG44NkFzR0pJM1VOUU42aDZIX242VW5KZjFfR3hGTjJQNElUSk9WdXo3SFE0MGxWdmduX21faThYNTA5dWFiVEQtdUl0M1lCb0hsWUlr?oc=5) - _The Hindu, 23 Dec 2026, 07:26 PM IST_
 - [Bank of India FD rates revised: New 700-day Samriddhi FD offers up to 7.8%](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUllqZmdfSjljMnAyQWlvcENORWhIMXh4b0djMHktU0lPX2xnZHJHdUNvWkZyQTFseGI5Y0RsYmV6ZGcxWkx2Ul9NdkFtcVp4dldYdUN2WjZSNEU0SDNJLUJQNnhfZ0RxbFY3bnRkcGctaDB0TFc4NVBTSkdhNzBQQmpKaWMtRzVtWjN0TFNSTE9fbzFhWENOTnBxVGVFVHpYV2NkQ0EtREV3WjdrZkNvQV9QZ3c5NURvWW1RRWl6QVV0TzdVdHkwbnQ1YWxyWENJbnBaeVNRUVhUV2VsMWhkSEVJX2Zld9IB6wFBVV95cUxPR1JuYVJZMkhoMXFlOGRUbTR6VlhsTTVrYURadnZ2VzlyNE1wUWF3aDA5QkgwUkM4ZnVJZEFoR1ZZMzRfY2o3WFU5OHFUZVFmZUwzNC1vWTNtZVpsSDRIMlNnQjdMYVhWRVkwSmJ0WW9tMnluQTFrMnV3RE1jSlM4V2tfYTRJTEJhWXQtRXhuRks5cFRvcXA1dWxNWGtBWnJId0RSM2VWQks1UTRNSERVSElHRHBiV0pBV2ctNVdjR2QwVVVJQWo1SlMxVHMzMURYOFQ0dldabDRQUUk2UE5CdEpaUHhHSmZIankw?oc=5) - _Business Standard, 23 Dec 2026, 01:10 PM IST_
 - [Bank of India, Canara Bank customers: Check new changes and banking rules from January 2027](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRmJnZjVtU20tMkVla3o0OHdKT25pQ3RxUkhlYmNtRVdkZmxWVkFEOHFzdUFMZ0N2RWY1a3ZUS0FyV0dPSHZ0MjhvZTdTWEtUakhiY0xwX0FENWwtV2NXSmF0QzlLMDZfeTBqN3RhUnZuaVZBeTE2SWFZVi1LV1VMdVJrdXE0SDdCcklMUUx2NjV1dXhqUFZ5cnZubU9OYnRjTEpKRW43LUhlZU5fdFdoWTY1ODFiRUg0SkJyWnVacjNVbFc2LUtxaGJXalNqUk1BV24zY2Rycl9fd2ZxVEFYd3A0SDhJUndJbUVsdGxR0gHzAUFVX3lxTE5pel81MjQyRXh1empOdVJTMzFpZjVMcTRXbzNBc1NmZXBVTGtyVkNnN2NJWVpUeERMUGtfaWdCNFJxb0o0QXoyQzhsZHZvcEpyMC03QW0yamtJRTZGclNlb2NnX3F5SXNBSkFfSGhFb0VVMG82c2RIT244VVpWOVpUcGF1TTBWeTE5VUR3OURvUGxEM042WTdRNnZCajlQc3FZbHpxeEp5dk5PRi04MjFLYWYzQWtPMWQzdkZJRTFsNWZ5SWY4elZvMDFIWmhabS1iRi1MX2ZGdm5DQWRLNEI2anp5OU1lV2xXRWZCUnZxcjRVQQ?oc=5) - _The Economic Times, 23 Dec 2026, 12:47 PM IST_
 - [Bank of India launches 700-day Samriddhi Fixed Deposit, offers up to 7.65% interest](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVU4wWW1wcVpueGs2QzMxSnJQa2ZpRTVSVHJnaU1Ja1BoU1UtVDdrSERWTEc3aFlNOHF3UjVfQUtvbU1RbGRzcUxqRHZfbC1iMElKOU54Qkw5eEtTdE1zbWtibTZ2X1FaOGFJc1puVmhtTXZnMlZLZndXT2FHby1iNmp3eDlFYnUyRF9vdzBMdkRrNmtfRkRpd3Vpc2RwQzJHU3RnNGF0cUhFa002T3BISDZtLUJHVTBIMnhuT2k2MTAyendrX0hWQnBMSXg1akRtQ2lpV19uS1hBTmRX0gHiAUFVX3lxTE4zVkVIQ1NhZHZzaG03TGdGYWh0eFcwNUk0ajB6dEhoR1hZcHMwaG1ycWgzRFNQQTVqV1E1aTBWSmJ4cVRxWWRzT0VxM2tSQnpteTlzOWNXVGl1aTZRbW5Lc3g3Q1BndmRldXdkMHpVY1puSUlqVVhRa0VvTC0xdVY2bjJiTGVPcEdITkp3d05La2xZVW5qTm83NUJZbUlsM2hRdEZ0LUpvVEdmRm9LOS00UXRpRTRNM0IxbFhPY2NIYkpxdW1mdEpUS0lUeW14aWxoVGF2ekxZbzdvVmRXSUJhaFE?oc=5) - _Moneycontrol.com, 22 Dec 2026, 08:07 PM IST_
 - [Bank of India launches 700-day Samriddhi FD offering up to 7.80% interest: Check rates and eligibility](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNU5QS2g1UGtmWGQtYW1GazBTX0hJYWhDOFFWcXVwYWZEdjdBTjJNVjQwU0dvTVVrcktBbVpTUVdBaUsxcFk4VGt0NV9rMUVIcWotYTVvSnlfZFlZY3FlbUx2VHd2aGJvcktlb3VSNFhFN3AyS0lmN3JEN19EU04yNF9rYV9pVEtFNWhubm9xZFJqTl8tZTJjcjdFWl9Rb2MxSVFMR2wtbEFsMUJHNHJqbUxIdzFXbE9iUE1YSlJNNXRzd2lCM1J5LWUxN2F5UUs0N29SRmZDd256d0FWZDlGbmJFeXdHRUtaSFA3UTJxY1dQM19jczdTYjl0NULSAYICQVVfeXFMTjZSaU9zalE2VVYtQjNhX3kwblBjV1J1WVZjUHExcTlTNzdwTFRVdTR6ZGN0bXk2Sm1MNVZfMlVab2xNUEtvME55ams3THVtWmMzcGFDTzJ2SjE4Q1N5MTVjY21lSGtrYldfLXBhck5PcUlIRUx3VThveE9fZXBKOWZvNGwySnJWRWM5SDJCaDc5cG5lUzdUd2VPT3h6WV9fa2ZBejZaNk02bTBZSWJJeHNhUUNSeVVIdFpfTE1pWkFoT082X000WGJGTkd5ZzlRNXdRWjhnbmh1VVJ0cWZGdXNxNmtUdFRCVHRxSmZSRmtUU3Z0enJwc1FsVjk5SktlZWpn?oc=5) - _Livemint, 22 Dec 2026, 06:26 PM IST_
-- [FD interest rates revised: Bank of India introduces 700-Day FD, Equitas SFB offers 8.75%](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOENORVNJZlpUYVlDZ1ZQYjZ0aWxPbDJKZVRSNDhERkJ1dVRWSHNMMlpxZ0hGR3VPc2tmQk9vZ1hUUDZPVjB6NlFaTjNLT1YxUklNd2p2LV9XbFlkd0licXVYMmpwUnRzUU1iSmVGMmlEMnFnRHRjcFNNLWcwVXNoM3ZWeFhwaXNxRjVHakhwWUdtN2pPcmRsdzBPM2NjRFZxT0o3V0p2d2hQdDUzS1daSW0wMEh3anNRV2VXLUNQSFJ6TkZZNmhIdU04NVJFZkstQU9DRWoyMWhVby1lUzJuYWRFYU1OX25l0gHuAUFVX3lxTFBVdEhtV2hUOWp3ZU5VeUstanBzZmhlanIxckJCQzFkMGwwOUVEeEJhSlJyWlZ4S3g1YzI2OXBJbklrbTgxOF9LcXVmNXJWOUdOWU5nS0Y2a0h5WVlPV0NZTGNZQWhxWkU4UVBmTXFacnlYRXdDeEZiakNUb3hHdXh0UlRJcnBlT3pEdWF4MXdrWUF1TXROUHZVZUE2R2x2dmpFNHo2Q0UyeTJ5RnZaMjRMc1pQWDIwUlJ2ZXNERW9FRXB2ajdaaU9ZbFFhNEc4UkJZUnRad1lYZVdQQkRkNGNJeDZyczJ3elBCU2NpckE?oc=5) - _The Economic Times, 22 Dec 2026, 05:24 PM IST_
 
 </details>
 
