@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "24 Dec 2026, 05:26 PM IST",
+  "generated_at_ist": "24 Dec 2026, 10:23 PM IST",
   "as_of": "2026-12-24",
-  "snapshot_type": "End-of-day final snapshot",
+  "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -57,10 +57,10 @@
       },
       "news": [
         {
-          "title": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
+          "title": "Maruti Suzuki to introduce Suzuki-developed series-hybrid technology in FY28, targets compact models",
           "source": "Moneycontrol.com",
-          "published": "24 Dec 2026, 01:00 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUFh0cEpLMFlUenJJYld1a2tTdy1QVVEtTEFrUl9YN1JadnN1MjJ1djRRX2VkTHlaWUVGRGlmY1hROTZpZXpJQ1hoNEpvOHR0M0lhckhXdGU3bFdFN21aaUFzWVN4dEljTkpYSWhCQlZZWU0tT0w4WDYtcS0tdHhKamIzUV9DLUtDSXEtZHlXemQ2dVQydS12LXpINjBVbHFWaUY2WDNyZkl2VHVidHhxR3JjMVExbWU1WnRwc0U0MFlMeDB1SWJ4eU50elhhdktHMnE2Tnh2MW1ZQW4wVFJhYUZnNXptSFF2eW1xd1MzU3lfc2FXODN6MHlSUEp1cUXSAYQCQVVfeXFMUHFNcE5sb3MzM0Q5SnJoT1haY084NzNqdHJCVDdyYkFhZkJWWVJoclNyVzVra1U3cTZtQlpibkZkSVBlUVhTYlp0cVVSU1ExRkdtaWhINlFGZzBqZWFhaWRsWGdRRG5GM3FYNkotWE1INl9CaUhTUHVWc1NHYTUxQVlNX00wQWJVb1RQME5PdGZ1dTNGeG5ZeERNWlVxQXhGSjRuTzhpSG8xUGs2VTZzalc5ODN4WXZ1ZXB3Tm50TDdZc2dYZEFibnZ0SVlieGw0R3RKUkg4SmU3Y1g0Q0E2MHZSX0I3a0JIV2FzdmJkMmIwcXpwb0R0YlRhd2pqYmZvZEtwS1U?oc=5"
+          "published": "24 Dec 2026, 05:21 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQUZnYWhybExiUVkxR2VsMzV0M0Q5QTdoMUtJX3lGc1pWUjJub0RzWjlFLXZZUXhySXlneXhlTWIzRzNVbFFXb1Jzd05tb29ZUXp6WDlGUUwwTjNERnp4ZXNaSjJVd1hIUVJvRDdZU1VaYnI2bVpmVUxyU29SbmFBRmJzVjByMDFFRlZWU3JKSk5SVGh1bGJqaXdWZmEzTnAyMHJmVGFXWkVZTEJlNFl0S0wxMHlySkRyT3RQTGdHWE9hQWNKcWtiQ2tnN2x2eC1ETlF0U2tGV0JndFhsbzFGLVh2Tk5raE44RFFkbGtRNkw4NDDSAfgBQVVfeXFMTU5Rb0VtQjlRNVhsWkdRUEJ6WVhFRXFBNThybGhlMW8zbTNpRmgyNXBwVTVtU2Jlcnp5Y09SZVBxdWJLUUFLRWU2andoNmpLUE9Rbjh5WlpfMC1oa01UbHNicE1xWEJhRm5xRXVneXREMjhURjF2MGk0OWEyUnBoU2RPeURCUER4SVNOS3ZRTHV5WFhpai1DOEZzaTdDN2FXaFNXRkRlX1NldjdwOVNfRy13bDY4c2pGV0pteGV4Njh6YXFzTlNaT0VPVVFWTDg4WVNyV0NZaDBNQ3V2aF9OUmhOdlNnTlBjTkxmX1FOZFFPQ2hWeERrSzM?oc=5"
         },
         {
           "title": "He handed over his Maruti 800, but the dealer never transferred it: Why a 74-year-old was dragged to court",
@@ -75,16 +75,16 @@
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVlNQajUzdDIxV1oxV0dsZ3ViclhsMzFnd0o2di1Lem9faXpDcDNZLXZUZkJoM2VJY085dDF1OVJ4TTdSdUkxUFFVQW9LemF4ekhoaUxyRHM1Y0x3S3dPel9zT1QzaUtZYU5kTnNJX1gxR3FxZUtBS1R4WUpWUnJUckwxRklndWhmUFN5SVdRcGZWZkxQY3B6NlhhN3hfcE1PVUdyaENwQ09tT3ppbHBIQU5FcnRFU2xYSDlrcUdMcVd3UEJGM0dYU2VkM0xxUF92LWN6WEZva9IB3wFBVV95cUxORHRhcDRlN0FGT0c5QXpKNXpreHdPRWhrNmZYWWJXcy1XUmtvV2hPS05LZDhHRWhNdi1aNTl5cVF4UVJyaERUZ2VBREpEbktrMGlwN0Z4bERMVXBmc0dFTzZ4Q2Rmb3JrSWt0cjdYbnZDdmVVYXN6M1RWc2taNEFhZVpNNnBsZUZOYkdCNjAtOXFXaFZ2SWVMeGh4czJ2amxJTkQ4OFlDQ3Y2d05zd2hwb0JIcXlmS0tRZEpzaG81X0Y2R2psRDZLMmhNRDUwcFFTelRVWTNQMnRnLVo4QWhF?oc=5"
         },
         {
-          "title": "Stocks In News Today: Dish TV, D-Mart, Hindalco, Maruti Suzuki, TCS",
-          "source": "NDTV Profit",
-          "published": "23 Dec 2026, 09:29 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbE9yRU51UDg3cFFFOTI0SXZab1NVdWpUVUhJWWp3LXNTRFBlMllkeU1rbThwSjBnaGFUZ0cxWjJpSnVwTU9jemRYT2tfel9GTkRmNC13Q21LVnYxX1h4dkNxUjhoaVZPYldhRHZqTHozSGIyNzhxR0hvbVpvcDVvTEFPamtJVVFpUzNBZlVTNXFGWlRBdEQ2MmJ1WmhLNUpOSTc3cHBXTnBRQQ?oc=5"
-        },
-        {
           "title": "Maruti Suzuki shares fall 2% as fire in supplier unit to hit FY27 production by 35,000 units",
           "source": "Moneycontrol.com",
           "published": "23 Dec 2026, 11:20 AM IST",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQy1wT3pEUml4QnR4Um5CcVZIOHgxX05XVnVSQ3B2RERJNjQ1WWZON1RxX2tzZlM0QXQwUlRrdjZ4Q0x4UkkxRmFRMi1rS0E5X2gwVkpuQzRibUpLVmlIRWV0bEFCNHdiaEFCeHVEaFJ2ajVRTDJiMlZNSnJmdkVIYkVpa1F5cXlubHVTSVE0T2lkOHo1dElVQmtISFBwb0ZreWdrWW5kN293dDV5bUFoRTNQaGxza0c1NVpsUGhuaDhmTkZ6cU9GdkVuT1VfTkFPUXRIYkIyaEtXd25kSUN2bE95RTlsVnhiV2JNNtIB8gFBVV95cUxQWlU5dVJJM3kyNVVXMTUyVDdROS1WR3lkU2lBTFduQlNfU3hFLV9fNWdsSDJfTG42OEZUeGRiTlZ3SHZTVzc3R1cwZkI2VC11RU9GWmpGczhaVV92Smp6MllaMERTZ2xkU29rck1SNVM1dWZ3eE45bEJLYjVMMWtZcXBDNnF3ZWFuT3RkU2pSZnp1SkFvX2g2NlZGcWxfSTlvaXk5NzlMRlRmUEk0NHJQVHFNYWtrbzdRenRNVW9naDQ3YzNGamlWNTVVMlNXQ3ZOWU8xaDNSanRJc2g0WWxYN0ZLLWxFRzhQYXNLRFNVMnFhUQ?oc=5"
+        },
+        {
+          "title": "Maruti Suzuki shares dip as fire incident may hurt production by 35k units",
+          "source": "Business Standard",
+          "published": "23 Dec 2026, 10:20 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaHR6WmphMTgyc25EQU5SOVJ4ZjRNTG5hamZFSjJSZGtuWTBFbEtOQktfUkhKWkthTG9OOEJLeHVhMm94d1JHTTRCVVNaYmg5bzBLWUxRUFBkVlBmS1JDOWRPSVRRNGtJWjRrVzdNN29OWkZHY1Y2M2IwSDFORnVjM2JJTDVDWk9LemtRV1NQZ2w2WEhJYUQzQzQ2bGY5dEtJM053VUlSb3REOVFQdEVmLVJiaTdJVlRmZ1BjNjlMZnE4UGRCSTREOUV0VmpEal9uUjhpZUwzV2XSAd4BQVVfeXFMUDJjcVdES3owQzNyaUFsck9rNW9nN1VaN1d1ZVE2NkR3TFh0SE12eHhxZ3UyNjBkSkFBMmZJdWRLOWlFYWwyTHg0N1FpelkteGN5OFd6ZTJOQVJhSkRqOWo4S2JHTHcwaC1GS0FnZ01ZS2tJRnZXYWJOcWtTRW15OW8tMVdkS0ZBalpiS19mNjhVczBBY3c2d193Vmw1MFYyUWxrVUpIanNfOHRYOXhhSEV2bm15cnZucWpnSVBuZEFEZVVMRC1aSE1FSm9LdTQ1MGJ5c1JZdDVmZzN3RmJB?oc=5"
         }
       ],
       "announcements": [],
@@ -119,7 +119,20 @@
         "pnl_inr": -7210.01,
         "pnl_pct": -4.88
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts",
+          "source": "NDTV Profit",
+          "published": "24 Dec 2026, 08:16 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNLUk1Y0xUWEZtYk1lM1lZeFR1MjFJSk1HX3YyMS1EQ0puQlZGMWxfYUlZa0FGZVFLeGF0a05pSndHZFlyWnlIaS13aFotX3A1Zl9OUVBEeThaNndXdnFPOVRyV3gtY0dJa3NJYm5qMmlkd183a1JpU3NBRVVEcVZVd2xleUFNbXJSZ21wMnRNNFc0d3ZqSGVSc0x6YTByUzV2aHFKVDZlQkdJQjFvQ0I0a2RwenQtT3pDcnl4enRoS1ZKV01LMmMyb0gwRHJYRlBlQjhXRENJWnpIUVFNRFpLQWRNOXZXZmdfUlNrdFpQWTVTeDk5UVdrMmFXeTBGeGp5RzVBRkV4dFVLMmdhNmpMajhpRGhkenZ0TnFpUGY2NNIBpwJBVV95cUxNRTFKbXJFRmRwaWotanZmdGthcUFPQU56ZWxZZVhyN0lyQnlxYTRqU1VHR1NEWEc2Y2FoR0IwX0prcE9vU0I5dlpQZ1ZwU1VKRm96U2k5WnRlMW5oNVZLXzc0MVJtcDVGNjVIMjdpZUNEY0F0SlJFaVRvUzhyTXlsMC1uVEJDdG43UGMxYkRLU1Q1X0JXVGlKVmNGaWZPQldMcDF1RDlRdXlKOWYxRHdtbkE2OGhFVkxDTG5LNVJybnNVcjQ5RFVuakhEa3g4dnlrb1FmTzltR1dMSGJ4eUNrQlhDTk9VVTRkUXltaDFCcDl4dURMTThldmxHYmNqSlppcl8tZUhpN1ZBQUJwRHJwWDBadkZoNTQ0eUNtbnRQQXkySThwMThr?oc=5"
+        },
+        {
+          "title": "MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight",
+          "source": "BusinessLine",
+          "published": "22 Dec 2026, 11:25 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNREhyMTBPdExkbkVhdkJmaGp4eEdjMFpRUkNNMDJoTjhtOHdwZldGdnJhVFd5dl9ieUtTTFBrRmMzUmdVOXJmbEZnall5OUJTV0hxN1ZPY1owaE9uVENvREZMbDBmVEl4aFlyY2N1VTJsYW5Yd3paa3U2SU95V3RqQU5Rc20wMTZMZWNXaTl5RVR4RHhibEhtYnB5MUV4NFRvSmNfSlFmVjVKU0VNNk8zWDc4SXFMaGhTZnpaRl9kOHRlZW44aUNnUnRVNzdRX09tS2FUdVFVNmxWUG9hUV9F0gHmAUFVX3lxTE9US0dHSEtNSXZZcEUydWxQbUpJQUpjY3RDb1F4Vy1ENmJwUWp2emtoSmNGdkhpaV80di1YUW81Q0tsSHN4bTRFQkNXbkhlR0xZZlNyb0NyYkpRZXlpUW1VS1NURWF6Y0Z6UHZ0QkNhbnZNY05YMWs1ekdRWHFfMkJWandpNWhOM19QVHN4b0J1REFLb0dmWkJTeTU4Tm4ycHA1Q2xRbmV5bVJTWkZSYlhxYklUTy16aUJhNlZkNk0wT2xkdXFoTHpuQURlM2JtYi1TSS1NY0tCeE4zM1N3ZlkwRHllSGpn?oc=5"
+        }
+      ],
       "announcements": [],
       "weight_pct": 0.53
     },
@@ -154,6 +167,12 @@
       },
       "news": [
         {
+          "title": "Royal Enfield maker Eicher Motors invests ₹43 crore in Bounce as EV startup raises ₹225 crore: What the deal means",
+          "source": "Livemint",
+          "published": "24 Dec 2026, 06:36 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU3pOUF84bzhGb1o2dDFwX18wUndqMF9Fd2tNbC03Z0ZjTFVZQ2tVNVZBS3UzYjNjdUpscTU2OHVZTlZwazVIZ1dEVjRJUGh3a0xwOUlVR1U5ZnFlTUlXN25pRW1tb1lxbVJlLWJZS05SeVpRSDJQd2s1aHBKSjJ4NzlzLWFWY1hPdnNWbDlCMkd4bWJ2eEpzUW9yRDZoUlNpTWVzd2YtLUxTZFh4eFJ3Rnh4VlBEZl9fb3E2UTlHYkFndFRRZk45YmZ1SnJBT2oza2l0Q2JtMFZRNVhpUjY1aW1pM0prVWZGNUZlb0pxVEVZT1NJYl9qS3VKQ2xCTDFN0gGGAkFVX3lxTE1FN2FkNllERGZVVGI5UkZwRmFZNGt0Z0RBaGMtTlE3ekctUTdibUhITlA2T3NEeEY4UXFUbHZ0ZTB2S1I2REtzb081eGIxRFN3dXpyV29tQVhhdWw5LTlFYkVEbllJX1dUdklWdTB4ZmY1T0dwY0NTSE5FRUM2RnoyTUlqOHRXMGQ5b2RGYXhwZkIzVS1vNkpqX21fd2hpTG1iQzRmY0IzLW1UZkF4LVZDQ1pnR0dMYklKLVo3T1FOWVg2RDlMZG04U2Q2ZzdTZTRzUlB5ZmhucEhQQk40cHJuVXN2c0pKeGZwYndfVkUxRjZCbU9LaWxSX29UdXdYRWd1NUZZaFE?oc=5"
+        },
+        {
           "title": "'I Pay Road Tax, I Expect Reimbursement': Royal Enfield Owner Builds App To Fight Pothole Damage",
           "source": "NDTV Profit",
           "published": "24 Dec 2026, 12:30 PM IST",
@@ -166,22 +185,16 @@
           "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece"
         },
         {
+          "title": "Eicher Motors - Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+          "source": "The Economic Times",
+          "published": "24 Dec 2026, 10:35 AM IST",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObWJIZHVPcDVkYnU5SUgzTndNWjYxNEFSdUFDWTlDZmxNZ2pEOVhTazRYYWxveHJsZzNNeFBNbkFxUUhMMkVQcVZuM1pQNk5pWURydjNhSExETFRPeE12MkppX1AwMUdKek9QcTZYLTNqTVVocmVuc3M3Slk3eFN5dEVYNUdiOWJLa3VsOWdTcVFYWmNySGExN2U0T2pHSmtpMjR3T0ZFR25ERFI4Rm9rbFZkMmZpRkhoQ3dLd0M3S09YRFhsNGxrTHlTUkx0STRWeXRxTnhmOHlPQVdkRjFIcDROVTFSRElYY3lFRldBWlVaQmdpWmljaVFseEpzYnN3ZUswTnR5ZENnWjQ?oc=5"
+        },
+        {
           "title": "Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts",
           "source": "NDTV Profit",
           "published": "24 Dec 2026, 08:16 AM IST",
           "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNLUk1Y0xUWEZtYk1lM1lZeFR1MjFJSk1HX3YyMS1EQ0puQlZGMWxfYUlZa0FGZVFLeGF0a05pSndHZFlyWnlIaS13aFotX3A1Zl9OUVBEeThaNndXdnFPOVRyV3gtY0dJa3NJYm5qMmlkd183a1JpU3NBRVVEcVZVd2xleUFNbXJSZ21wMnRNNFc0d3ZqSGVSc0x6YTByUzV2aHFKVDZlQkdJQjFvQ0I0a2RwenQtT3pDcnl4enRoS1ZKV01LMmMyb0gwRHJYRlBlQjhXRENJWnpIUVFNRFpLQWRNOXZXZmdfUlNrdFpQWTVTeDk5UVdrMmFXeTBGeGp5RzVBRkV4dFVLMmdhNmpMajhpRGhkenZ0TnFpUGY2NNIBpwJBVV95cUxNRTFKbXJFRmRwaWotanZmdGthcUFPQU56ZWxZZVhyN0lyQnlxYTRqU1VHR1NEWEc2Y2FoR0IwX0prcE9vU0I5dlpQZ1ZwU1VKRm96U2k5WnRlMW5oNVZLXzc0MVJtcDVGNjVIMjdpZUNEY0F0SlJFaVRvUzhyTXlsMC1uVEJDdG43UGMxYkRLU1Q1X0JXVGlKVmNGaWZPQldMcDF1RDlRdXlKOWYxRHdtbkE2OGhFVkxDTG5LNVJybnNVcjQ5RFVuakhEa3g4dnlrb1FmTzltR1dMSGJ4eUNrQlhDTk9VVTRkUXltaDFCcDl4dURMTThldmxHYmNqSlppcl8tZUhpN1ZBQUJwRHJwWDBadkZoNTQ0eUNtbnRQQXkySThwMThr?oc=5"
-        },
-        {
-          "title": "Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24 | Full list here",
-          "source": "Livemint",
-          "published": "24 Dec 2026, 07:21 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTWZZZG9WVU9FbmhZWm10SE5RVmxsQVBwQzNEZUZvS0J6eVV1YU5wdDhNaXBVNWJnYlJFRnZPaEpUZ2YyWTBsbXdxdWpicERlYWo3MWZHZkxtbWRGcXlwXzk1c3JHQUhzcDJNTHdGNGVacFJOUlJ3eFFhWXc1OW51dDl3YmR4dGlDY19iaVdmN1Y5Rmh5MV9WbDd0bTJzQnVqVFpJRWdNM19nTDc1UXhQOUVjRmU5ckpGaDdWeFhMeTlOUHJyTno5SGlkOTFvdWU3cmd0SllmbTRNa25KemNmTm5Ld1JqWkV2TEc2c2lPbWVHYWlYTFduMTdqZ9IBgAJBVV95cUxOVk9lNlREckh4VzJxZ2VicEs1alBWb3RKelBneThySWl1ZEFMMU1tLUlaWTZvZndRS0tWNHF0UkZwZFJDcU1fTUtUa0kzQXIxTjRfU3dhSXZ4MmtOcGdpTFRFZzZnNTdkaUY4Mi0yb056cFdybGh3d1lvdk9EV2hLU1V2VFZVUGRwMlBoQjZWeDJMRjBYem1JRHZVLUZuX1RsVVRWZ2hCSlpEbUJuUXllZ3laNzkwcmx2ak96YnhpRTF5bjlpYzFkRTF4bTdyWTF2Q0RIZFp3d2l0WjJYZ0VqTWxuM0pQbWdHaVFaVU9DMURuMV9HNnpfZXBReDJXSTlm?oc=5"
-        },
-        {
-          "title": "Stocks in news: TCS, Eicher Motors, TVS Motor, BEL and Chalet Hotels",
-          "source": "The Economic Times",
-          "published": "24 Dec 2026, 06:00 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVhFQ2lKRVRhTEhydzJCUTRvamdmR0tNWVdKejYwUzRFZ1lqbUQtSGljeGRseTE1S3NyeGt1ajVXc21ZeTVFX0NfdGJPNVVhZGZoMDQ1NnZieGxvZFdLdTZhcGlUWUk4UnRBNUdKc2lMVGM0b2R3a2RZaTB4amtZS1RNd29wcGRxYkprWng4N21RWVU4MEpzV2xEcFhMZ3BQVjY4REh1WGE1bFZReVVobmtIUndXS3JQVGlCWDd4TnlNMEJJb2M1MGlleUtfbk5NRFRUT9IB2gFBVV95cUxQT1ZLT2lYU3ZqSDNYb2FyZW9fQjhNeW1zdktCNkpKa2Q3dDBlS1VLTWVtU2IwajQ2bHI5dGRYMFUya1kyelNPZEZmOHhEbUdoVDhDbktWWGRMd3dCVkJUa2s0TU5MeTlZUHhvWWdPQ0Jnd0lEM2hxN1lUbW1MZGpOSUZwWEt1cVNsX1hKdlB1dVU0aTNTNEcxVlFMQkZ5Y0lodnd1bjJvc3p4MFg0bHhVRjdfYS1SVFFkVHlJaWMyMGdyNHhReVo0TEtDNVZpOG5nbjFkQ0R5Ykp1UQ?oc=5"
         }
       ],
       "announcements": [],
@@ -324,34 +337,34 @@
       },
       "news": [
         {
+          "title": "Bank of India Suspends Online Fund Transfers, QR Payments After Suspected Cyber Incident",
+          "source": "NDTV Profit",
+          "published": "24 Dec 2026, 09:54 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2FOc3pNS3lReFROa3pIQjVadFlQenVFaGsxcVBiamtNU3B3c1NzeEFON3hrdzI5bmt2QTI1cVl3T1h1X1hrV25lYTBqMmxldFBaQkRXU3hCcFR0TGhCSmliNVExQU1sRlhOLVg1YXpHMEw5MWdVc3FPX1NjZ1FLR2psVlZycEZjMlhkNlRNWXBYOW5SNS01MzdUNjRsdnlzR2gwTXFIZWtTR09hbzBnWjRWaF9EMXM1a0lDRdIBxAFBVV95cUxNMTQ3ZVl4a2ZPdzZrbHFabkxEby1JRXZPZkp1U0d5WDZhRExWeEJ0NjduR2VYSjJWY1pvVWwyOE9xWVN1US1lWnQ4YVVyT09NZ3hBX2FfOEI1ejVoQ1V1Z3pmUWZDcHQ4cGNzUmRHcnR3MlpIWGZxZkVBV1FBZlMxU19oMUZxelZWRkVUd2JITlQ5cDdjaW80YVE0eEVRZDJxMzRPaDlDSDFqcHoyaEhfM1JpVEV0cjlQY05VaGYxSWFNajRC?oc=5"
+        },
+        {
+          "title": "Bank of India temporarily suspends digital banking services amid suspected cyber breach",
+          "source": "Moneycontrol.com",
+          "published": "24 Dec 2026, 09:52 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWHd5cWhwSk56WUJRc0h2VDhLTFdJN3lNVHV1LVlxcXotcUlTNkp2YzFJZDhCUG95VVVDbk81Y1pvMmVVT1h0ZXNkX2Z6UU5PTkxsVEsyNVMwd2JfLXc1bG1HV3ZBeXUtSTFVMjlvdjVpRVpyNzQxclZnLWtNRGdzRnQtRWhzZTdrYVB0a1FXQ0ZldkNzRUlOMlMtMDdJUzdFamtTNTQ2anVfR2lETUlUUkVjaDQ3YlFKX2dKMEdlOXFaeUdPX05mazlMZkYwQXVEbE04OWxQZERPXzlCX2VsUXIzNzZWYkpxZlHSAeoBQVVfeXFMUFh3eXFocEpOellCUXNIdlQ4S0xXSTd5TVR1dS1ZcXF6LXFJUzZKdmMxSWQ4QlBveVVVQ25PNWNabzJlVU9YdGVzZF9melFOT05MbFRLMjVTMHdiXy13NWxtR1d2QXl1LUkxVTI5b3Y1aUVacjc0MXJWZy1rTURnc0Z0LUVoc2U3a2FQdGtRV0NGZXZDc0VJTjJTLTA3SVM3RWprUzU0Nmp1X0dpRE1JVFJFY2g0N2JRSl9nSjBHZTlxWnlHT19OZms5TGZGMEF1RGxNODlsUGRET185Ql9lbFFyMzc2VmJKcWZR?oc=5"
+        },
+        {
+          "title": "Bank of India suspends fund transfers, QR payments after suspected cyber attack: Which services are hit?",
+          "source": "Livemint",
+          "published": "24 Dec 2026, 09:42 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYk9NM1BMcWdKNkJDMFhqcWxlVV9QSnNvZ1lVdGc4TnFRTnBfaFRpM1UyWlJPZ1dmVkhJTlpZS3B0LUNxaDhyMkVxVjAxUEFmNDAzZ0M4amp4Y2hPSVppbnltRHJfSEpGVG9lNGVodDJYWEZGOE5WTVozcnRSVEloRDFBRmZyOWJXVjdGRDY5MW5XaFRIaVI1SUozRHF4YUQ3R0FDaFpIcGQ2TE5uYWFFNWZsRF8yYlduMWlnZkZJR1VBQktXaVlKRWExTmtvZkY1OTVMbVZqalo4YTIwSGhUZ1ZScVBacUxvOUVhMEozONIB9AFBVV95cUxNYmE5OHhsRDZ1VXR2VmdQaUNvR0tSZWFTNE95dnYwd0UzeTctME5KMldmQjIxZk5Ba0pDOU9yZThIZkNKc1dNSXMwWTJmVzJpR3h5Q3l2Y2c5d3lfdlhxQkYxWHlNc1V1ZEU4c3FzRjhSR3lmMnNFTW5xX2dUeXBoZExSMVk1ME5oTmczcEZNaHJTR1doaGxRSnl4SjZyQm80R2NRTnhtVVVyb1VwT2EyZDl5SDZ2SW4zb0VDQ054Vl8xOURqM0gwMXg3T0ZCTVc1QS0yN2NjQ0VSMEptVVE3MHZodWZBMjVlRHNLTUsyZ1A5N1Bt?oc=5"
+        },
+        {
+          "title": "Bank of India detects cyber incident, suspends online fund transfers and beneficiary additions",
+          "source": "The Economic Times",
+          "published": "24 Dec 2026, 08:33 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQ29oOFYzaTFOQ2pQOEY1ZkpPUndjRkUtMXhfRkZDay1sVG5yX3pPV1M4LXFLeVROZjUxWGJib25FbFVHZm5EeHJSR1h4UDRhbjFDSXRjTnc0bGpLdGc0a0NnWU9sNmVxQW9xcEd2SlVIaWtEU3RHRXdGUnRNaDF4NHdHWlh5ci04SXdXR2hFNW5lQmdISmVmUnUxczZkbmdfbzIwLTVpVUx4UGxvRm56NlFVbkN4dXJtakNwSGJkblM3bGxKUlpHcWJLNGNzVGZ1NmV1aVBybnhJRkQ3NmpQUXVSWnpRRG94b2NfSUpwWG93VGNHUU1LR0FfeXVYWW5FNFBBVk0wLV9tbkhU0gGSAkFVX3lxTE5PaTRSenZINVNPbnhSSUsxcThwclpjYVJXWmlZLU1QRWlDMHBCalBEaks1VGVqQU4wejFrcHZhMVFpUHBNRzVsTEJRd0dEMldZd3FqbmYxSzdRQ1ktM1Z3TXNIR1BZVTJxajhwUWc3VGlJa2llYWtlTHpBckdUcnFYU0lWUllKVmRKYzY1T25QQnRIaHJRcnFJai1JSDEyMTZNQ3JzQk1ueEoyZFlBSkVVUGljWlpHZUgtdkN6Z2RWZmpLN2EtM0hMSjFSSTdGbWVGbFZ1RlVZVldHY0Y4MmF1NWxMQzE1NW8wYldUeGsxaFFqbFBkemJlYk1PaGhNdjZnS0NnN1Bqd2RLRFVISGJYb3c?oc=5"
+        },
+        {
           "title": "Bank of India, Canara Bank to change cheque, SMS alert rules from 1 January: What customers should know",
           "source": "Livemint",
           "published": "23 Dec 2026, 10:55 PM IST",
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlpaMTFhWUFSYzgxMnVPZWV6QUtiNC01NldIZmVzQWJqVXVDSFlNNmxDTlozOXM0SmJLcjV0d1B2ZnRqVkRvNC1OZ1BPejZJMHY0bVRPNTU4ajRsMTZZQ1ljYnZqQ1pHYU10SVh4UzBYN01ibW50VVNGMm16dk11RkhwdmJoLU5ER09OdTk4SldmcUhSNGZuNURaLWtWZ2UtQzREMmg0OXpsSXgwTWRFS0ZmYWZUeDV6Ty1yMTBYV1dzTC1YVmJKeHFxanphNXRsWHB3Rmc2ZmxBcXFRS1JHbXBlTGMtVUF6dlpyUEVrLUpheUZI0gH6AUFVX3lxTE5HdnluZGl5aDFzYmx1eUd0aUpCYlMwTmlGX2tOZmJJR2pQNUpvOXk5LVZsSko0emJVeF9sYTRwS1VMaU83YmIwN1JtZl9odWY3clU0VHRCZFJHQ095anJEcm0ybFo5cjlCVGlZZGtCODRTaGZXdzJZX0lySzZDR0dONVVSNUdWSWFTMmZYQVRkTldzdzd5LVZfNUZac2VlNW9XdndQT1B0cTNWZG9Fa1NNMVVLMXA2RW5PQnBrVHQ2ZzFVX0ZDeTRvYWhFQTd2TTJfeWJiVDllLWNBTlNhdXVqV1dBUHhHRUN1VXhkUUQ1YzllVk1DNW1WeEE?oc=5"
-        },
-        {
-          "title": "Google Trends: Bank of India’s new 700-day Samriddhi FD offers up to 7.8%",
-          "source": "The Financial Express",
-          "published": "23 Dec 2026, 10:04 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDNjNlpHZlVJUUlFZzZWdVEwWW1uQXFXUm1tWVN5LUFLbkRuUnpwbnFhbS1MY2VRLXRyd3ZRejdRa2VzbThPRnJWVnpRXy1sU3Q0Q3JNMDd1NC14bV9TZUJ6a3diZk83ek8xSC1IcXhKcUs2QXpnM21BaG82VjZvNnByZUN6YnpOZFRkVmJPVG5IaHprQjc5ak4yaUdlc2NxNXd4d2Nob0hBek1FNnRiNmZ3QU9VYmNhUkc3ZNIBwwFBVV95cUxOdnlTMGVFbzRWV19rX2EybDZVNXZGNFBwenh6LUIzOGtkR1JuR0prZEtDS010akswTXRXbmI4RHc2THEySXBPZUlPd2JoMmtkVzE2aGhsdU5JTE9ZclhXVTdhZmJxZkpMNTgwTk5wX1FVVF9OMXBpR2JRTzRPY1NvRk95dHhPYU5ucmo3dUhLWG1aMUdtS2o4S0RXZFBYSXcwbkwtLTFwejlIcUJxajBrWERqU0RyaThBeHRMZWFNb2RJN0E?oc=5"
-        },
-        {
-          "title": "Union Bank of India’s NRI meet in Visakhapatnam",
-          "source": "The Hindu",
-          "published": "23 Dec 2026, 07:26 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOemVHOURPczRCak5GemZXWm9XLWttQWN3dm84TzdiNUNpYklMZU9uQ3haQmJRSE1PbGpXSjV0NWxhUFpZcnZ6QnBSazFySlNuYTFPb0dqenJDczc0NWVZUGJTUnF5Z1Izd1E5OEtVbG9Oelh2ZWJLdGxyVGE1U2lPalJhRk1SY25iM0I0aG1EMkY3ZVAwVUFSWkhEMjhCVFN3akVHQ29fSlJfcWNQb3Z0UlFzUUxNOWdQ0gG_AUFVX3lxTE1OOEtWQllBbURQT2E3SnhiSksweVpBVDdMQzRlVjVXR2NmMDRKTkdWOEVlSmgtcE42eGpoTEFncDBaMmotSFhBRk44Y2l1Vndya1VLOHhnWHBHalRLRlRfb1Zkc05mR3ZOaDEyRGRFR3hnaG44NkFzR0pJM1VOUU42aDZIX242VW5KZjFfR3hGTjJQNElUSk9WdXo3SFE0MGxWdmduX21faThYNTA5dWFiVEQtdUl0M1lCb0hsWUlr?oc=5"
-        },
-        {
-          "title": "Bank of India FD rates revised: New 700-day Samriddhi FD offers up to 7.8%",
-          "source": "Business Standard",
-          "published": "23 Dec 2026, 01:10 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUllqZmdfSjljMnAyQWlvcENORWhIMXh4b0djMHktU0lPX2xnZHJHdUNvWkZyQTFseGI5Y0RsYmV6ZGcxWkx2Ul9NdkFtcVp4dldYdUN2WjZSNEU0SDNJLUJQNnhfZ0RxbFY3bnRkcGctaDB0TFc4NVBTSkdhNzBQQmpKaWMtRzVtWjN0TFNSTE9fbzFhWENOTnBxVGVFVHpYV2NkQ0EtREV3WjdrZkNvQV9QZ3c5NURvWW1RRWl6QVV0TzdVdHkwbnQ1YWxyWENJbnBaeVNRUVhUV2VsMWhkSEVJX2Zld9IB6wFBVV95cUxPR1JuYVJZMkhoMXFlOGRUbTR6VlhsTTVrYURadnZ2VzlyNE1wUWF3aDA5QkgwUkM4ZnVJZEFoR1ZZMzRfY2o3WFU5OHFUZVFmZUwzNC1vWTNtZVpsSDRIMlNnQjdMYVhWRVkwSmJ0WW9tMnluQTFrMnV3RE1jSlM4V2tfYTRJTEJhWXQtRXhuRks5cFRvcXA1dWxNWGtBWnJId0RSM2VWQks1UTRNSERVSElHRHBiV0pBV2ctNVdjR2QwVVVJQWo1SlMxVHMzMURYOFQ0dldabDRQUUk2UE5CdEpaUHhHSmZIankw?oc=5"
-        },
-        {
-          "title": "Bank of India, Canara Bank rules from January 2027: Check new changes and banking rules from January 2027",
-          "source": "The Economic Times",
-          "published": "23 Dec 2026, 12:47 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRmJnZjVtU20tMkVla3o0OHdKT25pQ3RxUkhlYmNtRVdkZmxWVkFEOHFzdUFMZ0N2RWY1a3ZUS0FyV0dPSHZ0MjhvZTdTWEtUakhiY0xwX0FENWwtV2NXSmF0QzlLMDZfeTBqN3RhUnZuaVZBeTE2SWFZVi1LV1VMdVJrdXE0SDdCcklMUUx2NjV1dXhqUFZ5cnZubU9OYnRjTEpKRW43LUhlZU5fdFdoWTY1ODFiRUg0SkJyWnVacjNVbFc2LUtxaGJXalNqUk1BV24zY2Rycl9fd2ZxVEFYd3A0SDhJUndJbUVsdGxR0gHzAUFVX3lxTE5pel81MjQyRXh1empOdVJTMzFpZjVMcTRXbzNBc1NmZXBVTGtyVkNnN2NJWVpUeERMUGtfaWdCNFJxb0o0QXoyQzhsZHZvcEpyMC03QW0yamtJRTZGclNlb2NnX3F5SXNBSkFfSGhFb0VVMG82c2RIT244VVpWOVpUcGF1TTBWeTE5VUR3OURvUGxEM042WTdRNnZCajlQc3FZbHpxeEp5dk5PRi04MjFLYWYzQWtPMWQzdkZJRTFsNWZ5SWY4elZvMDFIWmhabS1iRi1MX2ZGdm5DQWRLNEI2anp5OU1lV2xXRWZCUnZxcjRVQQ?oc=5"
         }
       ],
       "announcements": [],
