@@ -2,11 +2,9 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 24 Dec 2026, 04:42 PM IST  |  **Market data as of:** 2026-12-24  |  **Start date:** 2026-10-16
+**Last updated:** 24 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-24  |  **Start date:** 2026-10-16
 
-**Snapshot type:** Live intraday snapshot
-
-_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
+**Snapshot type:** End-of-day final snapshot
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -33,14 +31,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,231.00 | - | ₹13,450.00 | -1.63% | ₹38,36,990 | 14.6% | ₹5,05,180 | +15.16% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹140.51 | - | ₹142.00 | -1.05% | ₹1,40,510 | 0.5% | -₹7,210 | -4.88% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,335.00 | - | ₹8,404.00 | -0.82% | ₹83,35,000 | 31.7% | ₹10,69,000 | +14.71% |
-| Linde India | 500 | ₹5,961.00 | ₹6,126.50 | - | ₹6,130.50 | -0.07% | ₹30,63,250 | 11.7% | ₹82,750 | +2.78% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹81.87 | - | ₹82.18 | -0.38% | ₹81,870 | 0.3% | -₹3,130 | -3.68% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,160.60 | - | ₹2,159.90 | +0.03% | ₹21,60,600 | 8.2% | ₹4,83,400 | +28.82% |
-| Bank of India | 1,000 | ₹131.33 | ₹162.20 | - | ₹164.80 | -1.58% | ₹1,62,200 | 0.6% | ₹30,870 | +23.51% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,361.90 | - | ₹1,360.50 | +0.10% | ₹13,61,900 | 5.2% | -₹77,300 | -5.37% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,231.00 | ₹13,231.00 | ₹13,450.00 | -1.63% | ₹38,36,990 | 14.6% | ₹5,05,180 | +15.16% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹140.51 | ₹140.51 | ₹142.00 | -1.05% | ₹1,40,510 | 0.5% | -₹7,210 | -4.88% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,335.00 | ₹8,335.00 | ₹8,404.00 | -0.82% | ₹83,35,000 | 31.7% | ₹10,69,000 | +14.71% |
+| Linde India | 500 | ₹5,961.00 | ₹6,126.50 | ₹6,126.50 | ₹6,130.50 | -0.07% | ₹30,63,250 | 11.7% | ₹82,750 | +2.78% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹81.87 | ₹81.87 | ₹82.18 | -0.38% | ₹81,870 | 0.3% | -₹3,130 | -3.68% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,160.60 | ₹2,160.60 | ₹2,159.90 | +0.03% | ₹21,60,600 | 8.2% | ₹4,83,400 | +28.82% |
+| Bank of India | 1,000 | ₹131.33 | ₹162.20 | ₹162.20 | ₹164.80 | -1.58% | ₹1,62,200 | 0.6% | ₹30,870 | +23.51% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,361.90 | ₹1,361.90 | ₹1,360.50 | +0.10% | ₹13,61,900 | 5.2% | -₹77,300 | -5.37% |
 
 **Best since buy:** Ather Energy (+28.82%)  ·  **Worst since buy:** Jio Platforms (-5.37%)  ·  **Biggest mover today:** Maruti Suzuki (-1.63%)
 
@@ -59,7 +57,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 24 Dec 2026, 04:42 PM IST)
+## Performance (as on 24 Dec 2026, 05:26 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -138,8 +136,8 @@ _▲ buy · ▼ sell_
 - [Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUFh0cEpLMFlUenJJYld1a2tTdy1QVVEtTEFrUl9YN1JadnN1MjJ1djRRX2VkTHlaWUVGRGlmY1hROTZpZXpJQ1hoNEpvOHR0M0lhckhXdGU3bFdFN21aaUFzWVN4dEljTkpYSWhCQlZZWU0tT0w4WDYtcS0tdHhKamIzUV9DLUtDSXEtZHlXemQ2dVQydS12LXpINjBVbHFWaUY2WDNyZkl2VHVidHhxR3JjMVExbWU1WnRwc0U0MFlMeDB1SWJ4eU50elhhdktHMnE2Tnh2MW1ZQW4wVFJhYUZnNXptSFF2eW1xd1MzU3lfc2FXODN6MHlSUEp1cUXSAYQCQVVfeXFMUHFNcE5sb3MzM0Q5SnJoT1haY084NzNqdHJCVDdyYkFhZkJWWVJoclNyVzVra1U3cTZtQlpibkZkSVBlUVhTYlp0cVVSU1ExRkdtaWhINlFGZzBqZWFhaWRsWGdRRG5GM3FYNkotWE1INl9CaUhTUHVWc1NHYTUxQVlNX00wQWJVb1RQME5PdGZ1dTNGeG5ZeERNWlVxQXhGSjRuTzhpSG8xUGs2VTZzalc5ODN4WXZ1ZXB3Tm50TDdZc2dYZEFibnZ0SVlieGw0R3RKUkg4SmU3Y1g0Q0E2MHZSX0I3a0JIV2FzdmJkMmIwcXpwb0R0YlRhd2pqYmZvZEtwS1U?oc=5) - _Moneycontrol.com, 24 Dec 2026, 01:00 PM IST_
 - [He handed over his Maruti 800, but the dealer never transferred it: Why a 74-year-old was dragged to court](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZkg3aHJxMkRISFl5cnpDN1JJMFk0Rlg1T2FUaHN2ODBxSkNFdkpHc0tzTU1fVFJ2U3h6ajZEUWtRSVg3QVhZRDBESUJOT1NfLUZ1SGt2X05feTVkcVhCV2tGUHpwQk1JLTlpWkdWcktFMV9xU3ZTSGJxVVRnVUlrTGxCdndSOGRFMkE2anlVOXNnQzJhLVlpYTF6NFE5a1JBSTJMdGhuTWNMZUgwSWxHMGMzcFJNSDMzX2dzOHptc0N6WjcwZnVIckZ1Q2FHazhfSXhEV0hrSkFPeEx0TGZndk91anh0RHhuRmNr0gHwAUFVX3lxTE41eFlhMnlVb1YzTFF2VjR5al90Qnl1OGFKUm1JMk5HQUFPdU1iMkN6UDlENUpqX1ZpNERkSHlyeGxVbHdTNDhvaDFhejNNLU9wYUthem9PZWZNMzA0WE1lRUExT2tsTC1tWXFMVHl6MHpXczgycWdLU3VmLUl5QXhSME1QMkJVVFRrcnJ4dGhuMWZ2NU9pZkw4b2pmaW04b2VnLWkxUmV4TVBCdFRGTHh3M3BmUUVpdTFIMUxkaE82cXZBNzh4aWtCUzQxTnBLZlFQMTl1MThjdEQxMXE1cVhSM1ZkVTJrT2d5VGFhU2NXUg?oc=5) - _Livemint, 24 Dec 2026, 12:41 PM IST_
 - [Buy, Sell Or Hold: NHPC, Tata Steel, IDFC First Bank, Maruti Suzuki, Jio Platforms And ONGC — Ask Profit](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVlNQajUzdDIxV1oxV0dsZ3ViclhsMzFnd0o2di1Lem9faXpDcDNZLXZUZkJoM2VJY085dDF1OVJ4TTdSdUkxUFFVQW9LemF4ekhoaUxyRHM1Y0x3S3dPel9zT1QzaUtZYU5kTnNJX1gxR3FxZUtBS1R4WUpWUnJUckwxRklndWhmUFN5SVdRcGZWZkxQY3B6NlhhN3hfcE1PVUdyaENwQ09tT3ppbHBIQU5FcnRFU2xYSDlrcUdMcVd3UEJGM0dYU2VkM0xxUF92LWN6WEZva9IB3wFBVV95cUxORHRhcDRlN0FGT0c5QXpKNXpreHdPRWhrNmZYWWJXcy1XUmtvV2hPS05LZDhHRWhNdi1aNTl5cVF4UVJyaERUZ2VBREpEbktrMGlwN0Z4bERMVXBmc0dFTzZ4Q2Rmb3JrSWt0cjdYbnZDdmVVYXN6M1RWc2taNEFhZVpNNnBsZUZOYkdCNjAtOXFXaFZ2SWVMeGh4czJ2amxJTkQ4OFlDQ3Y2d05zd2hwb0JIcXlmS0tRZEpzaG81X0Y2R2psRDZLMmhNRDUwcFFTelRVWTNQMnRnLVo4QWhF?oc=5) - _NDTV Profit, 23 Dec 2026, 10:30 PM IST_
+- [Stocks In News Today: Dish TV, D-Mart, Hindalco, Maruti Suzuki, TCS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbE9yRU51UDg3cFFFOTI0SXZab1NVdWpUVUhJWWp3LXNTRFBlMllkeU1rbThwSjBnaGFUZ0cxWjJpSnVwTU9jemRYT2tfel9GTkRmNC13Q21LVnYxX1h4dkNxUjhoaVZPYldhRHZqTHozSGIyNzhxR0hvbVpvcDVvTEFPamtJVVFpUzNBZlVTNXFGWlRBdEQ2MmJ1WmhLNUpOSTc3cHBXTnBRQQ?oc=5) - _NDTV Profit, 23 Dec 2026, 09:29 PM IST_
 - [Maruti Suzuki shares fall 2% as fire in supplier unit to hit FY27 production by 35,000 units](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQy1wT3pEUml4QnR4Um5CcVZIOHgxX05XVnVSQ3B2RERJNjQ1WWZON1RxX2tzZlM0QXQwUlRrdjZ4Q0x4UkkxRmFRMi1rS0E5X2gwVkpuQzRibUpLVmlIRWV0bEFCNHdiaEFCeHVEaFJ2ajVRTDJiMlZNSnJmdkVIYkVpa1F5cXlubHVTSVE0T2lkOHo1dElVQmtISFBwb0ZreWdrWW5kN293dDV5bUFoRTNQaGxza0c1NVpsUGhuaDhmTkZ6cU9GdkVuT1VfTkFPUXRIYkIyaEtXd25kSUN2bE95RTlsVnhiV2JNNtIB8gFBVV95cUxQWlU5dVJJM3kyNVVXMTUyVDdROS1WR3lkU2lBTFduQlNfU3hFLV9fNWdsSDJfTG42OEZUeGRiTlZ3SHZTVzc3R1cwZkI2VC11RU9GWmpGczhaVV92Smp6MllaMERTZ2xkU29rck1SNVM1dWZ3eE45bEJLYjVMMWtZcXBDNnF3ZWFuT3RkU2pSZnp1SkFvX2g2NlZGcWxfSTlvaXk5NzlMRlRmUEk0NHJQVHFNYWtrbzdRenRNVW9naDQ3YzNGamlWNTVVMlNXQ3ZOWU8xaDNSanRJc2g0WWxYN0ZLLWxFRzhQYXNLRFNVMnFhUQ?oc=5) - _Moneycontrol.com, 23 Dec 2026, 11:20 AM IST_
-- [Maruti Suzuki shares dip as fire incident may hurt production by 35k units](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaHR6WmphMTgyc25EQU5SOVJ4ZjRNTG5hamZFSjJSZGtuWTBFbEtOQktfUkhKWkthTG9OOEJLeHVhMm94d1JHTTRCVVNaYmg5bzBLWUxRUFBkVlBmS1JDOWRPSVRRNGtJWjRrVzdNN29OWkZHY1Y2M2IwSDFORnVjM2JJTDVDWk9LemtRV1NQZ2w2WEhJYUQzQzQ2bGY5dEtJM053VUlSb3REOVFQdEVmLVJiaTdJVlRmZ1BjNjlMZnE4UGRCSTREOUV0VmpEal9uUjhpZUwzV2XSAd4BQVVfeXFMUDJjcVdES3owQzNyaUFsck9rNW9nN1VaN1d1ZVE2NkR3TFh0SE12eHhxZ3UyNjBkSkFBMmZJdWRLOWlFYWwyTHg0N1FpelkteGN5OFd6ZTJOQVJhSkRqOWo4S2JHTHcwaC1GS0FnZ01ZS2tJRnZXYWJOcWtTRW15OW8tMVdkS0ZBalpiS19mNjhVczBBY3c2d193Vmw1MFYyUWxrVUpIanNfOHRYOXhhSEV2bm15cnZucWpnSVBuZEFEZVVMRC1aSE1FSm9LdTQ1MGJ5c1JZdDVmZzN3RmJB?oc=5) - _Business Standard, 23 Dec 2026, 10:20 AM IST_
 
 </details>
 
@@ -168,8 +166,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts](https://news.google.com/rss/articles/CBMinwJBVV95cUxNLUk1Y0xUWEZtYk1lM1lZeFR1MjFJSk1HX3YyMS1EQ0puQlZGMWxfYUlZa0FGZVFLeGF0a05pSndHZFlyWnlIaS13aFotX3A1Zl9OUVBEeThaNndXdnFPOVRyV3gtY0dJa3NJYm5qMmlkd183a1JpU3NBRVVEcVZVd2xleUFNbXJSZ21wMnRNNFc0d3ZqSGVSc0x6YTByUzV2aHFKVDZlQkdJQjFvQ0I0a2RwenQtT3pDcnl4enRoS1ZKV01LMmMyb0gwRHJYRlBlQjhXRENJWnpIUVFNRFpLQWRNOXZXZmdfUlNrdFpQWTVTeDk5UVdrMmFXeTBGeGp5RzVBRkV4dFVLMmdhNmpMajhpRGhkenZ0TnFpUGY2NNIBpwJBVV95cUxNRTFKbXJFRmRwaWotanZmdGthcUFPQU56ZWxZZVhyN0lyQnlxYTRqU1VHR1NEWEc2Y2FoR0IwX0prcE9vU0I5dlpQZ1ZwU1VKRm96U2k5WnRlMW5oNVZLXzc0MVJtcDVGNjVIMjdpZUNEY0F0SlJFaVRvUzhyTXlsMC1uVEJDdG43UGMxYkRLU1Q1X0JXVGlKVmNGaWZPQldMcDF1RDlRdXlKOWYxRHdtbkE2OGhFVkxDTG5LNVJybnNVcjQ5RFVuakhEa3g4dnlrb1FmTzltR1dMSGJ4eUNrQlhDTk9VVTRkUXltaDFCcDl4dURMTThldmxHYmNqSlppcl8tZUhpN1ZBQUJwRHJwWDBadkZoNTQ0eUNtbnRQQXkySThwMThr?oc=5) - _NDTV Profit, 24 Dec 2026, 08:16 AM IST_
-- [MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNREhyMTBPdExkbkVhdkJmaGp4eEdjMFpRUkNNMDJoTjhtOHdwZldGdnJhVFd5dl9ieUtTTFBrRmMzUmdVOXJmbEZnall5OUJTV0hxN1ZPY1owaE9uVENvREZMbDBmVEl4aFlyY2N1VTJsYW5Yd3paa3U2SU95V3RqQU5Rc20wMTZMZWNXaTl5RVR4RHhibEhtYnB5MUV4NFRvSmNfSlFmVjVKU0VNNk8zWDc4SXFMaGhTZnpaRl9kOHRlZW44aUNnUnRVNzdRX09tS2FUdVFVNmxWUG9hUV9F0gHmAUFVX3lxTE9US0dHSEtNSXZZcEUydWxQbUpJQUpjY3RDb1F4Vy1ENmJwUWp2emtoSmNGdkhpaV80di1YUW81Q0tsSHN4bTRFQkNXbkhlR0xZZlNyb0NyYkpRZXlpUW1VS1NURWF6Y0Z6UHZ0QkNhbnZNY05YMWs1ekdRWHFfMkJWandpNWhOM19QVHN4b0J1REFLb0dmWkJTeTU4Tm4ycHA1Q2xRbmV5bVJTWkZSYlhxYklUTy16aUJhNlZkNk0wT2xkdXFoTHpuQURlM2JtYi1TSS1NY0tCeE4zM1N3ZlkwRHllSGpn?oc=5) - _BusinessLine, 22 Dec 2026, 11:25 AM IST_
+- No fresh headlines from trusted sources in the last few days.
 
 </details>
 
@@ -198,7 +195,11 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- ['I Pay Road Tax, I Expect Reimbursement': Royal Enfield Owner Builds App To Fight Pothole Damage](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZndkVklWZGtlQkpGdU4yMTBFdzROVTBxbHBNWjdueUVheUxUdUloUGZoUFJZQi1EVGRkZl9FbVNISTljN3BQckJpdFRzLWRFUE9URU5xRFhOU3I0enVENUFIVS1UVHA1R2MtR2lfcHF4MFFLWFpqYlBiZ3ozUUpOcFF6OVZJam9YWkxwMDRhaDVUbDRQRkViODBsTldOUmF6Z1JDVnV1U2F3MG5uU0h3RDdvWHRNZU5vbjRzekFYa1ZpaW54WGdwOHJzRklrekRfQzlJ?oc=5) - _NDTV Profit, 24 Dec 2026, 12:30 PM IST_
 - [Stocks to watch, Dec 24: NHPC, Horizon Industrial, TVS Supply Chain, Eicher Motors](https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece) - _BusinessLine, 24 Dec 2026, 10:36 AM IST_
+- [Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts](https://news.google.com/rss/articles/CBMinwJBVV95cUxNLUk1Y0xUWEZtYk1lM1lZeFR1MjFJSk1HX3YyMS1EQ0puQlZGMWxfYUlZa0FGZVFLeGF0a05pSndHZFlyWnlIaS13aFotX3A1Zl9OUVBEeThaNndXdnFPOVRyV3gtY0dJa3NJYm5qMmlkd183a1JpU3NBRVVEcVZVd2xleUFNbXJSZ21wMnRNNFc0d3ZqSGVSc0x6YTByUzV2aHFKVDZlQkdJQjFvQ0I0a2RwenQtT3pDcnl4enRoS1ZKV01LMmMyb0gwRHJYRlBlQjhXRENJWnpIUVFNRFpLQWRNOXZXZmdfUlNrdFpQWTVTeDk5UVdrMmFXeTBGeGp5RzVBRkV4dFVLMmdhNmpMajhpRGhkenZ0TnFpUGY2NNIBpwJBVV95cUxNRTFKbXJFRmRwaWotanZmdGthcUFPQU56ZWxZZVhyN0lyQnlxYTRqU1VHR1NEWEc2Y2FoR0IwX0prcE9vU0I5dlpQZ1ZwU1VKRm96U2k5WnRlMW5oNVZLXzc0MVJtcDVGNjVIMjdpZUNEY0F0SlJFaVRvUzhyTXlsMC1uVEJDdG43UGMxYkRLU1Q1X0JXVGlKVmNGaWZPQldMcDF1RDlRdXlKOWYxRHdtbkE2OGhFVkxDTG5LNVJybnNVcjQ5RFVuakhEa3g4dnlrb1FmTzltR1dMSGJ4eUNrQlhDTk9VVTRkUXltaDFCcDl4dURMTThldmxHYmNqSlppcl8tZUhpN1ZBQUJwRHJwWDBadkZoNTQ0eUNtbnRQQXkySThwMThr?oc=5) - _NDTV Profit, 24 Dec 2026, 08:16 AM IST_
+- [Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24 | Full list here](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTWZZZG9WVU9FbmhZWm10SE5RVmxsQVBwQzNEZUZvS0J6eVV1YU5wdDhNaXBVNWJnYlJFRnZPaEpUZ2YyWTBsbXdxdWpicERlYWo3MWZHZkxtbWRGcXlwXzk1c3JHQUhzcDJNTHdGNGVacFJOUlJ3eFFhWXc1OW51dDl3YmR4dGlDY19iaVdmN1Y5Rmh5MV9WbDd0bTJzQnVqVFpJRWdNM19nTDc1UXhQOUVjRmU5ckpGaDdWeFhMeTlOUHJyTno5SGlkOTFvdWU3cmd0SllmbTRNa25KemNmTm5Ld1JqWkV2TEc2c2lPbWVHYWlYTFduMTdqZ9IBgAJBVV95cUxOVk9lNlREckh4VzJxZ2VicEs1alBWb3RKelBneThySWl1ZEFMMU1tLUlaWTZvZndRS0tWNHF0UkZwZFJDcU1fTUtUa0kzQXIxTjRfU3dhSXZ4MmtOcGdpTFRFZzZnNTdkaUY4Mi0yb056cFdybGh3d1lvdk9EV2hLU1V2VFZVUGRwMlBoQjZWeDJMRjBYem1JRHZVLUZuX1RsVVRWZ2hCSlpEbUJuUXllZ3laNzkwcmx2ak96YnhpRTF5bjlpYzFkRTF4bTdyWTF2Q0RIZFp3d2l0WjJYZ0VqTWxuM0pQbWdHaVFaVU9DMURuMV9HNnpfZXBReDJXSTlm?oc=5) - _Livemint, 24 Dec 2026, 07:21 AM IST_
+- [Stocks in news: TCS, Eicher Motors, TVS Motor, BEL and Chalet Hotels](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVhFQ2lKRVRhTEhydzJCUTRvamdmR0tNWVdKejYwUzRFZ1lqbUQtSGljeGRseTE1S3NyeGt1ajVXc21ZeTVFX0NfdGJPNVVhZGZoMDQ1NnZieGxvZFdLdTZhcGlUWUk4UnRBNUdKc2lMVGM0b2R3a2RZaTB4amtZS1RNd29wcGRxYkprWng4N21RWVU4MEpzV2xEcFhMZ3BQVjY4REh1WGE1bFZReVVobmtIUndXS3JQVGlCWDd4TnlNMEJJb2M1MGlleUtfbk5NRFRUT9IB2gFBVV95cUxQT1ZLT2lYU3ZqSDNYb2FyZW9fQjhNeW1zdktCNkpKa2Q3dDBlS1VLTWVtU2IwajQ2bHI5dGRYMFUya1kyelNPZEZmOHhEbUdoVDhDbktWWGRMd3dCVkJUa2s0TU5MeTlZUHhvWWdPQ0Jnd0lEM2hxN1lUbW1MZGpOSUZwWEt1cVNsX1hKdlB1dVU0aTNTNEcxVlFMQkZ5Y0lodnd1bjJvc3p4MFg0bHhVRjdfYS1SVFFkVHlJaWMyMGdyNHhReVo0TEtDNVZpOG5nbjFkQ0R5Ykp1UQ?oc=5) - _The Economic Times, 24 Dec 2026, 06:00 AM IST_
 
 </details>
 
