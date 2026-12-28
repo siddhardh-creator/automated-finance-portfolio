@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 28 Dec 2026, 01:32 PM IST  |  **Market data as of:** 2026-12-28  |  **Start date:** 2026-10-16
+**Last updated:** 28 Dec 2026, 02:32 PM IST  |  **Market data as of:** 2026-12-28  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,13 +14,13 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,63,68,132** |
-| Total P&L | **₹17,69,402 (+7.19%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹21,66,890 |
+| Current value | **₹2,63,76,582** |
+| Total P&L | **₹17,77,852 (+7.23%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹21,75,340 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | ₹83,330 (+0.32%) |
-| Nifty 50 since start (same money invested) | +9.96% |
+| Today's change | ₹91,780 (+0.35%) |
+| Nifty 50 since start (same money invested) | +10.00% |
 | Outperformance vs Nifty 50 | -2.77% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,209.00 | - | ₹13,231.00 | -0.17% | ₹38,30,610 | 14.5% | ₹4,98,800 | +14.97% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹138.50 | - | ₹140.51 | -1.43% | ₹1,38,500 | 0.5% | -₹9,220 | -6.24% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,383.00 | - | ₹8,335.00 | +0.58% | ₹83,83,000 | 31.8% | ₹11,17,000 | +15.37% |
-| Linde India | 500 | ₹5,961.00 | ₹6,186.00 | - | ₹6,126.50 | +0.97% | ₹30,93,000 | 11.7% | ₹1,12,500 | +3.77% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹83.00 | - | ₹81.87 | +1.38% | ₹83,000 | 0.3% | -₹2,000 | -2.35% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,167.00 | - | ₹2,160.60 | +0.30% | ₹21,67,000 | 8.2% | ₹4,89,800 | +29.20% |
-| Bank of India | 1,000 | ₹131.33 | ₹159.04 | - | ₹162.20 | -1.95% | ₹1,59,040 | 0.6% | ₹27,710 | +21.10% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,371.50 | - | ₹1,361.90 | +0.70% | ₹13,71,500 | 5.2% | -₹67,700 | -4.70% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,182.00 | - | ₹13,231.00 | -0.37% | ₹38,22,780 | 14.5% | ₹4,90,970 | +14.74% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹138.67 | - | ₹140.51 | -1.31% | ₹1,38,670 | 0.5% | -₹9,050 | -6.13% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,395.00 | - | ₹8,335.00 | +0.72% | ₹83,95,000 | 31.8% | ₹11,29,000 | +15.54% |
+| Linde India | 500 | ₹5,961.00 | ₹6,197.00 | - | ₹6,126.50 | +1.15% | ₹30,98,500 | 11.8% | ₹1,18,000 | +3.96% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹83.35 | - | ₹81.87 | +1.81% | ₹83,350 | 0.3% | -₹1,650 | -1.94% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,166.30 | - | ₹2,160.60 | +0.26% | ₹21,66,300 | 8.2% | ₹4,89,100 | +29.16% |
+| Bank of India | 1,000 | ₹131.33 | ₹158.80 | - | ₹162.20 | -2.10% | ₹1,58,800 | 0.6% | ₹27,470 | +20.92% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,370.70 | - | ₹1,361.90 | +0.65% | ₹13,70,700 | 5.2% | -₹68,500 | -4.76% |
 
-**Best since buy:** Ather Energy (+29.20%)  ·  **Worst since buy:** Ashok Leyland (-6.24%)  ·  **Biggest mover today:** Bank of India (-1.95%)
+**Best since buy:** Ather Energy (+29.16%)  ·  **Worst since buy:** Ashok Leyland (-6.13%)  ·  **Biggest mover today:** Bank of India (-2.10%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,45,19,110 | 55.1% |
+| Automobiles | ₹1,45,22,750 | 55.1% |
 | Cash | ₹71,42,482 | 27.1% |
-| Industrial Gases | ₹30,93,000 | 11.7% |
-| Telecom & Digital Services | ₹13,71,500 | 5.2% |
-| Financials | ₹1,59,040 | 0.6% |
-| Stationery & Writing Instruments | ₹83,000 | 0.3% |
+| Industrial Gases | ₹30,98,500 | 11.8% |
+| Telecom & Digital Services | ₹13,70,700 | 5.2% |
+| Financials | ₹1,58,800 | 0.6% |
+| Stationery & Writing Instruments | ₹83,350 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 28 Dec 2026, 01:32 PM IST)
+## Performance (as on 28 Dec 2026, 02:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,209.00 | -0.17% | ₹13,122.00 - ₹13,313.00 | 142,545 | 362,310 | 0.39x | 13.30% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,182.00 | -0.37% | ₹13,122.00 - ₹13,313.00 | 157,673 | 362,310 | 0.44x | 13.31% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -135,9 +135,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Maruti’s strategic charge in SUVs](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUU4wMkVBLUhSS3lVcTRfci1QNWdtMV9IcE5SMU01M1Z1Mll3WEdrRmZ1dDMxcVowQ1d1bl9nZGE3eXF1UnB0NVRyNUMwWTFaY2dnelk1QkV1dTJkRUxEZFJ4UHR4UjFhcmliN05FM1V2OXRUZ2luSS11bnluZVdMMWNOUG1qZFBETVZVNGhLVHYxX3NUdXY2UFR5bWNRLUXSAaYBQVVfeXFMTU4zSU5tN1NGVkZJR0c4U2trd3dhS2RKRGp5UHNBb2VhVm1sbWwxTUsyOGRaZmc5QXZvRFRlbEpDZUxGTUsxeXFrbFp3OXhadVJMWGM3bFUzOS0wbEVsS0pUS1JRXzhKZkJ2QUIzZElrUi1scVBqVHpwTzRsdkV2MzJaS2s4R0s3MGxycEhYRUk0c2FVaUZUUmZLYjFocVJvTjRReUptQQ?oc=5) - _BusinessLine, 28 Dec 2026, 06:26 AM IST_
-- [Maruti Suzuki - Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list](https://news.google.com/rss/articles/CBMilAJBVV95cUxORGUyVXFBX1pKWlFJS1doWEZjem4xUFZhb01xMHI0QnN1WWdqcTZpY0RsYXVUa1I3ZmU1emFSM0VXWFFPSGo5S1V0QTNWSnVGbzVUVlBfc1NPWmVqZjVBZkl0WURTRlAxTWhrR05nMS1VVnhRU28wSFZGbkQ1ZG5nLUZSYzFTVmZrd3Q1ZXdkT1FWQXV4VGFWTDNUZ3oxNnFkT1hmZ2Q5bndVekJ5ek5idkEwdzU0Nmh6WFpsTXJOVUVzdE9LcFk1b3AtbGVwVllac1RFbnhFRDVLTmE0cG9jalJSdjc4R2pEbkdLa21DQk1aSHVQQXAzbl9TTkprUzBsb0J2RDE0VUVrOHgzaGlOMGVSdno?oc=5) - _The Economic Times, 26 Dec 2026, 11:17 AM IST_
-- [Maruti e Vitara, Toyota Urban Cruiser Ebella get discounts of up to ₹7 lakh: Check prices and year-end offers](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeWo2V1NlZXhVQnQ5NGtWbG0tbmZJYVJ0bjNvSWtmUExsa055b294eWJpNGt1eDc4Mlh3NDJlSHh2WVJRTVFuSmtRXzVldjRnZ1AwNzM4eFVMV1Zhd1l3WUlYRmdrUVQ2NjdPVHdFX3ZNcGE4VnJXN0hVMTZReFFRMFdLb0Y3NWZOMkJfQk85NmtlaExpeXh1MlkxR2JqOTJvdkpiY2RwcTZtOVhkLUY0eXZEbk1lMjdINnl4RlhKV1doYU5JT01kVVFONmV3UWhNZEZaaG5ubEFpQXpyUHdLcjJCMmVJbXVkWFRCTVNHX3U5NnPSAfgBQVVfeXFMT2JwaFlXUTJqNmd0YW1IMV9LQ01scUMxaUFEV0RHYzlPRkN5YTBfUF9sUUFkcEVJWm1ZOEZGMkh6M0htLUhjRldPZ1lWT2FIRUN1YkFuZ2pwVjNiaGlEeVIyZjM5MTkzZDBrX0JfZDZxSU9zcWhEUkNNTTNtXzA2WnZzOTZhdkZUTHBsMDhLOXd5c3Badl9hbXlYUElMSGNKcXhRSFRpM0NkZ0kzRDZMZG5TVF9BWGJLeVBMV3pZRE15ckVuTVFfOHdMaUlDT0U3YVF1djdpYmpEUUN5VkJ2TzBTcHlIM1kxT0k0UGU3Y19ldTlZcFNFWjc?oc=5) - _Livemint, 25 Dec 2026, 09:33 PM IST_
+- No fresh headlines from trusted sources in the last few days.
 
 </details>
 
@@ -151,7 +149,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹138.50 | -1.43% | ₹138.00 - ₹140.90 | 11,318,560 | 21,907,665 | 0.52x | 21.85% | ₹138.50 - ₹211.92 |
+| ₹138.67 | -1.31% | ₹138.00 - ₹140.90 | 16,366,734 | 21,907,665 | 0.75x | 21.78% | ₹138.58 - ₹211.92 |
 
 **Research reports**
 
@@ -180,7 +178,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,383.00 | +0.58% | ₹8,261.50 - ₹8,434.50 | 179,860 | 442,548 | 0.41x | 11.59% | ₹6,586.00 - ₹8,460.00 |
+| ₹8,395.00 | +0.72% | ₹8,261.50 - ₹8,434.50 | 209,839 | 442,548 | 0.47x | 11.65% | ₹6,586.00 - ₹8,460.00 |
 
 **Research reports**
 
@@ -209,7 +207,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,186.00 | +0.97% | ₹6,096.00 - ₹6,234.00 | 11,941 | 16,943 | 0.7x | 17.75% | ₹5,632.50 - ₹7,847.50 |
+| ₹6,197.00 | +1.15% | ₹6,096.00 - ₹6,234.00 | 14,726 | 16,943 | 0.87x | 17.97% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -237,7 +235,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹83.00 | +1.38% | ₹81.00 - ₹83.49 | 1,618 | 6,589 | 0.25x | 15.43% | ₹76.41 - ₹122.12 |
+| ₹83.35 | +1.81% | ₹81.00 - ₹83.49 | 1,894 | 6,589 | 0.29x | 16.04% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -265,7 +263,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,167.00 | +0.30% | ₹2,112.00 - ₹2,173.90 | 718,937 | 1,599,867 | 0.45x | 38.44% | ₹601.35 - ₹2,205.00 |
+| ₹2,166.30 | +0.26% | ₹2,112.00 - ₹2,174.90 | 835,762 | 1,599,867 | 0.52x | 38.44% | ₹601.35 - ₹2,205.00 |
 
 **Research reports**
 
@@ -279,8 +277,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [M&M, Hyundai, Ather Energy And Three More: Why Nomura Is Betting On These Six Auto Stocks Ahead Of December Auto Sales](https://news.google.com/rss/articles/CBMinwJBVV95cUxPYXVFd3RMa3JTdzdhcWYycGZ3LVUzRzBJbFg2MzdwOWduc3RCcDI0MkZiSzlXU1p6RFNoWnctZkdHNDNRQmVmazRTSVJPRFF6YlMzQm1ubEpYTGxRaXUwQlJoOFdXb3B6bVhaSDRNNU43eFhMa09RXzBtTHJYaEdiZHRsdk12QlozNzB0d2xqTlp2TzNDeXo3OG9acmpWd1MwdzRTQnhXc0VCUXRBRkpTSWFBV0k1UVpDWFMtUTVpV2hqbWVLaExqc0EzR0xvcFAySDQ3ZGxuUTNEMDNUMkJqelNoaEhhV0ZlV2lQanJNQk8yZWRTQnAta2N1R2ZLQ3FwMGZPV1NFLUZ5ZFA1OTdsUXB6eVJqWTh2ODluNnJZONIBpwJBVV95cUxQenhIbzEzVElhbHdwd2pCdHpMc25lTUlhZ2FweXFicjBUcS1zNDVETnk1R0NQRFlJU005ZnFZZno3SjE5WTZyRFVfWUdjaDRCVmxYN1NjbU9meEtPWm9vTURPeXdlUEFRNjR1Sm5WU25BTm8zcnVFd3VXRUhVRDVKZ3pxNVVHTUxjREpBU0RNYWpzR0I3akFaeEhBa0w2T3MyeHdUU3Z5S2VCUWtIekkzNWZmVzRrNVJQdWxWTEljeDNyazdDRVEzdEpuTWI4bFFuUDhxTHRab1RwX2xXd3V1TjdtRjQxT21CYmZCVjRaSTVNbWdYcjZxZGxxejBiSnBfVnlMbDlSVGltRktLblJ1MmsxR0pZR05wMmJPaWRVVndKbUdYN1c0?oc=5) - _NDTV Profit, 28 Dec 2026, 08:00 AM IST_
-- [Ather Energy - Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness](https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVpwTDlvTld4R0VyaUQzdlQwU0VBTk05Nm9JN1pvMS1HcmJPWi04a2FSR3dHNjVoVElScEZCSURERk5BeUJIMnZSNmpjQmRyODMyOEt3R0tjUldYSTFicE5xY2dsbGZPTjMwLWhzbjU5SjhZZU55d3AwOE5ENmR4alpKZlYwTV9NeUt0THlQTFYxVFl3eUk1Y0Y0NjFHYXRhQllPSERtWTVDbWh4RmVSR3lNMFpzRDBiWXo2aVlJT0QxQlZsLWNXamdZRkgwLWhFVW5Sd1ZDWlMxQzc0SlMxLTVNMzRkSklGT2gxUFJOekdtelpZOUJNUWJDZkhsaW1KbWJRb2pkRVktbEVFOFE?oc=5) - _The Economic Times, 27 Dec 2026, 10:15 AM IST_
+- No fresh headlines from trusted sources in the last few days.
 
 </details>
 
@@ -294,7 +291,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹159.04 | -1.95% | ₹154.68 - ₹160.36 | 12,098,909 | 14,505,585 | 0.83x | 49.09% | ₹126.32 - ₹181.57 |
+| ₹158.80 | -2.10% | ₹154.68 - ₹160.36 | 13,045,324 | 14,505,585 | 0.9x | 49.17% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -308,11 +305,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Bank of India shares fall 5% after cyber incident after likely data breach](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnN3RDRKdks0bEFXTFdoMnZUY3hrTzRHTnM0QlMyM05QU2VUUXBhQlkwR01MWjRFeWU1dE54SHE4NUNIZzdNY3RIOTZleFNmdl9uanMzUDhiLTVrLVpaTTVtUWVNM2NibUtzNzFhMkxQaEVEZU9UMzltV25XT296MTdiOXp3Uk9LNWNHZFVSLUJkTVlIcTJiaFNzb1MwN3laRWIzQU5HZEdUMGxmV3NhYk5qZ1ZkZ1BZaGhzLTJ6X3ZQTTZKT1Nja0NUbmg0V2RZQ2ZLT9IB2gFBVV95cUxQcGZrbzIxbDdpSXA3cGRYdW9pOGg2X0MwMDYwVW92enJHWGNzNDdsZS1rc3h2YldXOEJUd1lmNklHT2VoOW9BQ21nQ0ZHdk5qYjB2dVpiRENFNjR4SnZQQy1reFo4UGdwTUREMjlLOV91ZGxOTi1uOGxlVEl6X1ZhRFBlNHA5LXNrbVBYNDF2TV95OEE0UWFWbHJVSG5JYTFoOHFoR3QtUTFTaXc3OG9sRTJPczB1SGpmMG9RZWJRcnBBMDBDWlhXd1pwVUtSeVZJN0xIRE5LeFBOQQ?oc=5) - _Business Standard, 28 Dec 2026, 02:19 PM IST_
 - [Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?](https://news.google.com/rss/articles/CBMilgJBVV95cUxNb2N6S0VEMklLcGRzNXozYS02NktwekpkYVRvemZ4b0NRV3A0anZLSmFnLU1KRHNRVzJ1QWRmb3dNR0JWQ3lJck02LUYzMnRwZ040WTlVUUlTTzA0RmpPdzdEUy1iVERJbTU5WGFDTTJxYVVDc1JubmZhTjlwYmplX3pDZ0dxOERWVjNPVDJOdnIwb3J1VTJOejBiRDJGWmJtS25JclN1WFBXaVg1NXI4M0JkOWxKbTI0Q1VhMWMtSUhpeGhZcXE3aENjNi1wTGVPRGVxdi1kYkxCdXVFYS05OXYzOUZudEpRcm42YXMxcTJTbnB2Z3dGMGE0NGNCVjlwSUpYX3JwbkREMlZmOFB0N3FsR2s0d9IBmwJBVV95cUxPNTB0OFNjZ0Y0cDEycmQ4NHpJRlk4TDhVS2luU3VLbU50Q0NEWmZGX2stSFVmX2gzaUhWRkR2bnJUcFluelRTZ3RfQzZBd0FCVkNWV1pHMlVTSElIbnVXMW01YWRJVHZwWlEyanJPSWhtSXR3SzNqV2hGYjlkYjBGU1BBUmZrZmQ1OUxpQnBmaUtqZG00VU1ZeS1WUTNsbUFibzNPbU1GQ0F0YW9ucjlUNHJ0a0otbU5teVBIMFF0OF9ZdHZSOHo3RVg2R3NjbUJJZEw0aWg0VHZFSUVONnIyNVVVcmxFVnJNeTZieGdUZ0tfSzBnRXpWVUZ2a0ZrTEhSVXNGN2ZBaW4waVpRMUw5RzdzWFJZN2owTGRB?oc=5) - _Livemint, 28 Dec 2026, 12:40 PM IST_
 - [Bank of India stock tumble 5% after cyber incident; halts online transfers, beneficiary additions](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNX3RzS2lrMDlOcmxINHo5YnpaTmNjeVAtTG9QNGpveERKSWY0NGh3R3FyYTh4dllRM2RzY1dDWkpzZmhaUHNrMXNVTjkwVEMxTTRwV2MtT0R2R294ekU1VkxLQWR2ald4TXdlYlplb2pRYUZZRTQzWmlMWE1EaVVwTFBGZmRrbHNEc2M4bVVfRUxpUXFBSWsxalRlaU5qNmNFTTFEZlB5dDN2MHRDUGIyak9hR3pEVEE1c2ZmaEVZN1d4T1NlWUxIbURnX2xLcnFaMGsyTDlxN3ZDaS1Yc3pUbHBCWmE5OW53NEFRQ0tsVnZvU0F2NTc2NmZvb1bSAYICQVVfeXFMUGFZaTVuNGdNZTR3VEQ1RHlYd2RUb0Fia3FZcXVFSHUtWHA3clFyWmZpUGU4ZVJhak5Ydi01Z0p6RURPVHNJckpGZUI5cFI0dDl6QVN6YUxNNkIwWk1wY1BLb1lPQ2xpWUxmREZZUjNQeFpYTGVzcmxKODJTOUpudVpoQktoakloUV9mekUzV2NPYVAtVDhCSTZmRzFYUVRmRjJhaERwam9Oc0NpT1IyS1hYc3JCZWd4QmdQOUZLajJsWGY2eFNWLVlTT2dNczBmOWdjX2JJUENsYnV0SFlqd2cyTDhJM001OEc3UnJUSEpiSU0xYU5MbUNnQVNlVjdRXzhR?oc=5) - _The Economic Times, 28 Dec 2026, 11:49 AM IST_
-- [Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI — Best stock to buy amid incidents](https://news.google.com/rss/articles/CBMijgJBVV95cUxPdmRVeEdXRlZ5b1VPZGl6TWJ6U2E0Q2xUNFBta2J5UjZqeDVxUU0xZ21pZmd3a3ZfX3VOMFVSM2NrUU1Gb2cwTXBQQjlmWDQ5bXlGa1pNbldBQVpQWGNHS241ZkFVMHJldHFaN3J1cnRqb0hHbndqNGlMbUxUc1g1ME5McnVIdDB0YUxLWVlmbkNIZFgwSTVDTFNLdUFXSVRuMkdSeTlRUXc5YTFSX1BneGJyWS1Mcm52YmhHV2N3WV9ET2d5VEt3ZnU5U2plbzJEMDFPRGZkY3ZQRnlDRWFOTEFfZGQ2NTkwLWRJMTg4YUlnZmM4RUNRSUQ5TzlEcTBnX244Nm55WkRuSjZwWGfSAZMCQVVfeXFMTWV4enB1ejJaeUJxNDllZkVYRUUydzdqa0JQbmVZUGY5blBJaDM2X0VXVFhGNmNveW1SUERPaWhPb3JBdU5zX0d6bnRfbU9WMkhlT0xnN3JMYkZXY0tYSDhvekhlZEFDcWVjWExDV2lzZDJKQWlnTTVlUFdOWWlfSmNQWGU5MnFmVUtnbkh4MkxHQV91Nnh3T2FLZmRMdnYzbWNtcnRydTlybEJGcFgyM05mVDZ0elR2UzBaalZKa2gxbUJrSXE3RnZmSVVTRTg4ZTU5V3F3R2c3SGxqamREM1FFSi14STVsbmpjdXpEN0Fza1VuS0VXUUwzdnBjcW5fNTRpQlRkaEFvY1VpbGdsSnZXRjA?oc=5) - _Livemint, 28 Dec 2026, 10:30 AM IST_
+- [Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI - Best stock to buy amid hackers strike?](https://news.google.com/rss/articles/CBMijgJBVV95cUxPdmRVeEdXRlZ5b1VPZGl6TWJ6U2E0Q2xUNFBta2J5UjZqeDVxUU0xZ21pZmd3a3ZfX3VOMFVSM2NrUU1Gb2cwTXBQQjlmWDQ5bXlGa1pNbldBQVpQWGNHS241ZkFVMHJldHFaN3J1cnRqb0hHbndqNGlMbUxUc1g1ME5McnVIdDB0YUxLWVlmbkNIZFgwSTVDTFNLdUFXSVRuMkdSeTlRUXc5YTFSX1BneGJyWS1Mcm52YmhHV2N3WV9ET2d5VEt3ZnU5U2plbzJEMDFPRGZkY3ZQRnlDRWFOTEFfZGQ2NTkwLWRJMTg4YUlnZmM4RUNRSUQ5TzlEcTBnX244Nm55WkRuSjZwWGfSAZMCQVVfeXFMTWV4enB1ejJaeUJxNDllZkVYRUUydzdqa0JQbmVZUGY5blBJaDM2X0VXVFhGNmNveW1SUERPaWhPb3JBdU5zX0d6bnRfbU9WMkhlT0xnN3JMYkZXY0tYSDhvekhlZEFDcWVjWExDV2lzZDJKQWlnTTVlUFdOWWlfSmNQWGU5MnFmVUtnbkh4MkxHQV91Nnh3T2FLZmRMdnYzbWNtcnRydTlybEJGcFgyM05mVDZ0elR2UzBaalZKa2gxbUJrSXE3RnZmSVVTRTg4ZTU5V3F3R2c3SGxqamREM1FFSi14STVsbmpjdXpEN0Fza1VuS0VXUUwzdnBjcW5fNTRpQlRkaEFvY1VpbGdsSnZXRjA?oc=5) - _Livemint, 28 Dec 2026, 10:30 AM IST_
 - [Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZENTT0FzVjVjd3VCSFd2N0xkcG9WM3pwUlZNMWFyTFI5SnhZanQ5X3FKODVJOWRKc2ZZY3BtZGJSbVJib3I4eENnWkZ1MFphUFhKZ1Z4c0lYVVI4aUtUSG95RXY4VnB2UmZQbnlpamlzWU04eE1TZW9fY201a1F6dFB6M1RTNXlnd1hTUTlYZi1rTTkzLWZ2ZDBFNmY0V3hXRHFGay03V29QaHNVcHUyRUtZV3NybTk0UWpHVFh3ME1lRlJCXzVaR3NBZnZUUVhSdlVDeThja0NpdEh2TG1ZX3ZRSmdOSGs0U3J4Y052MEpuZWpBN3hwd3pR0gH_AUFVX3lxTE91STItVGlsbmdINUtxUy12QnNnV2VjX3M1SWJMV0tlano3RWtNREp6cTVJS3ZCNm5aU0N4ZjAySGdMOE9vNV8yZjhMTUZoTk9VR3c4WHpOTVFZMjgtemJDNFBiV2I4d244bnVsVV9UbkhEaEc2ck5KeGo3dUprUnBNd2tMVmNoUnh6cTY5VG8xckpGYndrMVY5b18yZ2c0aG53WVFGOG9COVZqMUZGQUtFYVZRZHo3NlFuTTJwZG4yWVpkRGJET2RMdkVLcW5wRE9FQVVQb3YzZjlpVG1qVkMwNVJMLXBKS3g3QzFQRUxGcTVDSEdsbjcxaEM3dEdhcw?oc=5) - _Moneycontrol.com, 28 Dec 2026, 09:45 AM IST_
-- [Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,...](https://news.google.com/rss/articles/CBMisAJBVV95cUxOQVRsMjhnTVpodjhkNzdVVkdlWk1vLVZqYVdhd0ZOWG5neUpHUGQ5bmJxdWo3T3ZoUENtT2ktdFBLaUJfM0hMZWtXbFlqX2FmOWd2ZE9kUEJFSlhUcU04UVRjX3gzN0VnVUVSRDN6UG9EZ3ZGU3lkNlNYaEhaWWtrTmVSMmxyN1hGR193ZDNwZ3RNWE0tVzFja2haU09OSHVFSFBCRFJ5bk1pNXlPbHU1NVBkbmJ1b3BSVU91S05kaTBXSERhenFCbnQ5VWpuSzlEZ3ZLWGhhR3lWVmkzQmJkRFhsOVk1aFNDbU50RDd0QWJ6WnFjbXM5WFZTTkZsU01kdTdkbDFZM0s1YS02Wl9qUTFGZzZIazhfcDN3SUJZX1dQcGpTUGhRVVNMZ01pUWFx0gG2AkFVX3lxTE9mc0E3V2tiR3EwWTNMTTBaSjFSaFQ5WWZoTTZzWGN1SU51WVl4ZVNxY3BvWlVnU2pfT3BHZi0xX1h3R292bUUzZmNYcG9FbzdIcVo1VWVsNE1LdFZIMy00SXFSN3FKbDBYczR5Nm43NWdoVWpmWHp3YklCbzZSWnk4N0JtZmVRTWtxbEhRcVI3QllzWlhSQjNyVHJqOU1Qa0xxdU8wUjFIRk9BazV0RW1XMGRId1NzdXlwSG11WGxrNG83cG5lM0hFcFdNOUpfSUN6Q085Wm41ZzRkdG9Dd2UwNzRTLURNakx0WjZqZjVrUnA0NjJ1VnBkelRTR2FNTklmUHJ5VDA1RzhPeS16c1Vkc0ttWHNWdFdNeWE1QlF6RHVpQ1M1SkViZE5oclRZLWgxX1gxSWc?oc=5) - _Moneycontrol.com, 28 Dec 2026, 08:37 AM IST_
 
 </details>
 
@@ -326,7 +323,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,371.50 | +0.70% | ₹1,358.00 - ₹1,373.50 | 1,314,963 | 3,240,586 | 0.41x | 13.59% | ₹1,360.50 - ₹1,437.40 |
+| ₹1,370.70 | +0.65% | ₹1,358.00 - ₹1,373.80 | 1,534,707 | 3,240,586 | 0.47x | 13.55% | ₹1,360.50 - ₹1,437.40 |
 
 **Research reports**
 

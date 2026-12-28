@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "28 Dec 2026, 01:32 PM IST",
+  "generated_at_ist": "28 Dec 2026, 02:32 PM IST",
   "as_of": "2026-12-28",
   "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
@@ -7,23 +7,23 @@
     "capital": 24598730.0,
     "initial_capital": 10000000,
     "invested": 17058760.0,
-    "holdings_value": 19225649.99,
+    "holdings_value": 19234100.0,
     "cash": 7142481.89,
-    "value": 26368131.88,
-    "pnl_inr": 1769401.88,
-    "pnl_pct": 7.19,
-    "unrealised_pnl_inr": 2166889.99,
+    "value": 26376581.89,
+    "pnl_inr": 1777851.89,
+    "pnl_pct": 7.23,
+    "unrealised_pnl_inr": 2175340.0,
     "realised_pnl_inr": -398488.11,
     "dividends_received_inr": 1000.0,
-    "day_pnl_inr": 83329.88,
-    "day_pnl_pct": 0.32,
+    "day_pnl_inr": 91779.88,
+    "day_pnl_pct": 0.35,
     "open_positions": 8
   },
   "benchmark": {
     "name": "Nifty 50",
-    "close": 25305.8,
-    "return_pct": 9.96,
-    "day_change_pct": 0.1
+    "close": 25313.2,
+    "return_pct": 10.0,
+    "day_change_pct": 0.13
   },
   "stocks": [
     {
@@ -36,47 +36,28 @@
       "first_buy": "2026-10-16",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 13209.0,
+        "close": 13182.0,
         "prev_close": 13231.0,
-        "day_change_pct": -0.17,
+        "day_change_pct": -0.37,
         "open": 13264.0,
         "high": 13313.0,
         "low": 13122.0,
         "intraday_range_pct": 1.44,
-        "volume": 142545,
+        "volume": 157673,
         "avg_volume_20d": 362310,
-        "volume_vs_avg": 0.39,
-        "volatility_20d_annualised_pct": 13.3,
+        "volume_vs_avg": 0.44,
+        "volatility_20d_annualised_pct": 13.31,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
         "shares": 290,
         "base_price": 11489.0,
-        "market_value": 3830610.0,
-        "pnl_inr": 498800.0,
-        "pnl_pct": 14.97
+        "market_value": 3822780.0,
+        "pnl_inr": 490970.0,
+        "pnl_pct": 14.74
       },
-      "news": [
-        {
-          "title": "Maruti’s strategic charge in SUVs",
-          "source": "BusinessLine",
-          "published": "28 Dec 2026, 06:26 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUU4wMkVBLUhSS3lVcTRfci1QNWdtMV9IcE5SMU01M1Z1Mll3WEdrRmZ1dDMxcVowQ1d1bl9nZGE3eXF1UnB0NVRyNUMwWTFaY2dnelk1QkV1dTJkRUxEZFJ4UHR4UjFhcmliN05FM1V2OXRUZ2luSS11bnluZVdMMWNOUG1qZFBETVZVNGhLVHYxX3NUdXY2UFR5bWNRLUXSAaYBQVVfeXFMTU4zSU5tN1NGVkZJR0c4U2trd3dhS2RKRGp5UHNBb2VhVm1sbWwxTUsyOGRaZmc5QXZvRFRlbEpDZUxGTUsxeXFrbFp3OXhadVJMWGM3bFUzOS0wbEVsS0pUS1JRXzhKZkJ2QUIzZElrUi1scVBqVHpwTzRsdkV2MzJaS2s4R0s3MGxycEhYRUk0c2FVaUZUUmZLYjFocVJvTjRReUptQQ?oc=5"
-        },
-        {
-          "title": "Maruti Suzuki - Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
-          "source": "The Economic Times",
-          "published": "26 Dec 2026, 11:17 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORGUyVXFBX1pKWlFJS1doWEZjem4xUFZhb01xMHI0QnN1WWdqcTZpY0RsYXVUa1I3ZmU1emFSM0VXWFFPSGo5S1V0QTNWSnVGbzVUVlBfc1NPWmVqZjVBZkl0WURTRlAxTWhrR05nMS1VVnhRU28wSFZGbkQ1ZG5nLUZSYzFTVmZrd3Q1ZXdkT1FWQXV4VGFWTDNUZ3oxNnFkT1hmZ2Q5bndVekJ5ek5idkEwdzU0Nmh6WFpsTXJOVUVzdE9LcFk1b3AtbGVwVllac1RFbnhFRDVLTmE0cG9jalJSdjc4R2pEbkdLa21DQk1aSHVQQXAzbl9TTkprUzBsb0J2RDE0VUVrOHgzaGlOMGVSdno?oc=5"
-        },
-        {
-          "title": "Maruti e Vitara, Toyota Urban Cruiser Ebella get discounts of up to ₹7 lakh: Check prices and year-end offers",
-          "source": "Livemint",
-          "published": "25 Dec 2026, 09:33 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeWo2V1NlZXhVQnQ5NGtWbG0tbmZJYVJ0bjNvSWtmUExsa055b294eWJpNGt1eDc4Mlh3NDJlSHh2WVJRTVFuSmtRXzVldjRnZ1AwNzM4eFVMV1Zhd1l3WUlYRmdrUVQ2NjdPVHdFX3ZNcGE4VnJXN0hVMTZReFFRMFdLb0Y3NWZOMkJfQk85NmtlaExpeXh1MlkxR2JqOTJvdkpiY2RwcTZtOVhkLUY0eXZEbk1lMjdINnl4RlhKV1doYU5JT01kVVFONmV3UWhNZEZaaG5ubEFpQXpyUHdLcjJCMmVJbXVkWFRCTVNHX3U5NnPSAfgBQVVfeXFMT2JwaFlXUTJqNmd0YW1IMV9LQ01scUMxaUFEV0RHYzlPRkN5YTBfUF9sUUFkcEVJWm1ZOEZGMkh6M0htLUhjRldPZ1lWT2FIRUN1YkFuZ2pwVjNiaGlEeVIyZjM5MTkzZDBrX0JfZDZxSU9zcWhEUkNNTTNtXzA2WnZzOTZhdkZUTHBsMDhLOXd5c3Badl9hbXlYUElMSGNKcXhRSFRpM0NkZ0kzRDZMZG5TVF9BWGJLeVBMV3pZRE15ckVuTVFfOHdMaUlDT0U3YVF1djdpYmpEUUN5VkJ2TzBTcHlIM1kxT0k0UGU3Y19ldTlZcFNFWjc?oc=5"
-        }
-      ],
+      "news": [],
       "announcements": [],
-      "weight_pct": 14.53
+      "weight_pct": 14.49
     },
     {
       "key": "ashok",
@@ -88,24 +69,24 @@
       "first_buy": "2026-10-19",
       "dividends_received_inr": 1000.0,
       "metrics": {
-        "close": 138.5,
+        "close": 138.67,
         "prev_close": 140.51,
-        "day_change_pct": -1.43,
+        "day_change_pct": -1.31,
         "open": 140.51,
         "high": 140.9,
         "low": 138.0,
         "intraday_range_pct": 2.06,
-        "volume": 11318560,
+        "volume": 16366734,
         "avg_volume_20d": 21907665,
-        "volume_vs_avg": 0.52,
-        "volatility_20d_annualised_pct": 21.85,
+        "volume_vs_avg": 0.75,
+        "volatility_20d_annualised_pct": 21.78,
         "high_52w": 211.92,
-        "low_52w": 138.5,
+        "low_52w": 138.58,
         "shares": 1000,
         "base_price": 147.72,
-        "market_value": 138500.0,
-        "pnl_inr": -9220.0,
-        "pnl_pct": -6.24
+        "market_value": 138670.0,
+        "pnl_inr": -9050.0,
+        "pnl_pct": -6.13
       },
       "news": [
         {
@@ -128,28 +109,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 8383.0,
+        "close": 8395.0,
         "prev_close": 8335.0,
-        "day_change_pct": 0.58,
+        "day_change_pct": 0.72,
         "open": 8365.0,
         "high": 8434.5,
         "low": 8261.5,
         "intraday_range_pct": 2.08,
-        "volume": 179860,
+        "volume": 209839,
         "avg_volume_20d": 442548,
-        "volume_vs_avg": 0.41,
-        "volatility_20d_annualised_pct": 11.59,
+        "volume_vs_avg": 0.47,
+        "volatility_20d_annualised_pct": 11.65,
         "high_52w": 8460.0,
         "low_52w": 6586.0,
         "shares": 1000,
         "base_price": 7266.0,
-        "market_value": 8383000.0,
-        "pnl_inr": 1117000.0,
-        "pnl_pct": 15.37
+        "market_value": 8395000.0,
+        "pnl_inr": 1129000.0,
+        "pnl_pct": 15.54
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 31.79
+      "weight_pct": 31.83
     },
     {
       "key": "linde",
@@ -161,28 +142,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 6186.0,
+        "close": 6197.0,
         "prev_close": 6126.5,
-        "day_change_pct": 0.97,
+        "day_change_pct": 1.15,
         "open": 6149.0,
         "high": 6234.0,
         "low": 6096.0,
         "intraday_range_pct": 2.25,
-        "volume": 11941,
+        "volume": 14726,
         "avg_volume_20d": 16943,
-        "volume_vs_avg": 0.7,
-        "volatility_20d_annualised_pct": 17.75,
+        "volume_vs_avg": 0.87,
+        "volatility_20d_annualised_pct": 17.97,
         "high_52w": 7847.5,
         "low_52w": 5632.5,
         "shares": 500,
         "base_price": 5961.0,
-        "market_value": 3093000.0,
-        "pnl_inr": 112500.0,
-        "pnl_pct": 3.77
+        "market_value": 3098500.0,
+        "pnl_inr": 118000.0,
+        "pnl_pct": 3.96
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 11.73
+      "weight_pct": 11.75
     },
     {
       "key": "linc",
@@ -194,28 +175,28 @@
       "first_buy": "2026-10-22",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 83.0,
+        "close": 83.35,
         "prev_close": 81.87,
-        "day_change_pct": 1.38,
+        "day_change_pct": 1.81,
         "open": 83.49,
         "high": 83.49,
         "low": 81.0,
         "intraday_range_pct": 3.04,
-        "volume": 1618,
+        "volume": 1894,
         "avg_volume_20d": 6589,
-        "volume_vs_avg": 0.25,
-        "volatility_20d_annualised_pct": 15.43,
+        "volume_vs_avg": 0.29,
+        "volatility_20d_annualised_pct": 16.04,
         "high_52w": 122.12,
         "low_52w": 76.41,
         "shares": 1000,
         "base_price": 85.0,
-        "market_value": 83000.0,
-        "pnl_inr": -2000.0,
-        "pnl_pct": -2.35
+        "market_value": 83350.0,
+        "pnl_inr": -1650.0,
+        "pnl_pct": -1.94
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 0.31
+      "weight_pct": 0.32
     },
     {
       "key": "ather",
@@ -227,41 +208,28 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 2167.0,
+        "close": 2166.3,
         "prev_close": 2160.6,
-        "day_change_pct": 0.3,
+        "day_change_pct": 0.26,
         "open": 2160.6,
-        "high": 2173.9,
+        "high": 2174.9,
         "low": 2112.0,
-        "intraday_range_pct": 2.86,
-        "volume": 718937,
+        "intraday_range_pct": 2.91,
+        "volume": 835762,
         "avg_volume_20d": 1599867,
-        "volume_vs_avg": 0.45,
+        "volume_vs_avg": 0.52,
         "volatility_20d_annualised_pct": 38.44,
         "high_52w": 2205.0,
         "low_52w": 601.35,
         "shares": 1000,
         "base_price": 1677.2,
-        "market_value": 2167000.0,
-        "pnl_inr": 489800.0,
-        "pnl_pct": 29.2
+        "market_value": 2166300.05,
+        "pnl_inr": 489100.05,
+        "pnl_pct": 29.16
       },
-      "news": [
-        {
-          "title": "M&M, Hyundai, Ather Energy And Three More: Why Nomura Is Betting On These Six Auto Stocks Ahead Of December Auto Sales",
-          "source": "NDTV Profit",
-          "published": "28 Dec 2026, 08:00 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPYXVFd3RMa3JTdzdhcWYycGZ3LVUzRzBJbFg2MzdwOWduc3RCcDI0MkZiSzlXU1p6RFNoWnctZkdHNDNRQmVmazRTSVJPRFF6YlMzQm1ubEpYTGxRaXUwQlJoOFdXb3B6bVhaSDRNNU43eFhMa09RXzBtTHJYaEdiZHRsdk12QlozNzB0d2xqTlp2TzNDeXo3OG9acmpWd1MwdzRTQnhXc0VCUXRBRkpTSWFBV0k1UVpDWFMtUTVpV2hqbWVLaExqc0EzR0xvcFAySDQ3ZGxuUTNEMDNUMkJqelNoaEhhV0ZlV2lQanJNQk8yZWRTQnAta2N1R2ZLQ3FwMGZPV1NFLUZ5ZFA1OTdsUXB6eVJqWTh2ODluNnJZONIBpwJBVV95cUxQenhIbzEzVElhbHdwd2pCdHpMc25lTUlhZ2FweXFicjBUcS1zNDVETnk1R0NQRFlJU005ZnFZZno3SjE5WTZyRFVfWUdjaDRCVmxYN1NjbU9meEtPWm9vTURPeXdlUEFRNjR1Sm5WU25BTm8zcnVFd3VXRUhVRDVKZ3pxNVVHTUxjREpBU0RNYWpzR0I3akFaeEhBa0w2T3MyeHdUU3Z5S2VCUWtIekkzNWZmVzRrNVJQdWxWTEljeDNyazdDRVEzdEpuTWI4bFFuUDhxTHRab1RwX2xXd3V1TjdtRjQxT21CYmZCVjRaSTVNbWdYcjZxZGxxejBiSnBfVnlMbDlSVGltRktLblJ1MmsxR0pZR05wMmJPaWRVVndKbUdYN1c0?oc=5"
-        },
-        {
-          "title": "Ather Energy - Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-          "source": "The Economic Times",
-          "published": "27 Dec 2026, 10:15 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVpwTDlvTld4R0VyaUQzdlQwU0VBTk05Nm9JN1pvMS1HcmJPWi04a2FSR3dHNjVoVElScEZCSURERk5BeUJIMnZSNmpjQmRyODMyOEt3R0tjUldYSTFicE5xY2dsbGZPTjMwLWhzbjU5SjhZZU55d3AwOE5ENmR4alpKZlYwTV9NeUt0THlQTFYxVFl3eUk1Y0Y0NjFHYXRhQllPSERtWTVDbWh4RmVSR3lNMFpzRDBiWXo2aVlJT0QxQlZsLWNXamdZRkgwLWhFVW5Sd1ZDWlMxQzc0SlMxLTVNMzRkSklGT2gxUFJOekdtelpZOUJNUWJDZkhsaW1KbWJRb2pkRVktbEVFOFE?oc=5"
-        }
-      ],
+      "news": [],
       "announcements": [],
-      "weight_pct": 8.22
+      "weight_pct": 8.21
     },
     {
       "key": "boi",
@@ -273,26 +241,32 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 159.04,
+        "close": 158.8,
         "prev_close": 162.2,
-        "day_change_pct": -1.95,
+        "day_change_pct": -2.1,
         "open": 158.98,
         "high": 160.36,
         "low": 154.68,
         "intraday_range_pct": 3.5,
-        "volume": 12098909,
+        "volume": 13045324,
         "avg_volume_20d": 14505585,
-        "volume_vs_avg": 0.83,
-        "volatility_20d_annualised_pct": 49.09,
+        "volume_vs_avg": 0.9,
+        "volatility_20d_annualised_pct": 49.17,
         "high_52w": 181.57,
         "low_52w": 126.32,
         "shares": 1000,
         "base_price": 131.33,
-        "market_value": 159039.99,
-        "pnl_inr": 27709.99,
-        "pnl_pct": 21.1
+        "market_value": 158800.0,
+        "pnl_inr": 27470.0,
+        "pnl_pct": 20.92
       },
       "news": [
+        {
+          "title": "Bank of India shares fall 5% after cyber incident after likely data breach",
+          "source": "Business Standard",
+          "published": "28 Dec 2026, 02:19 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnN3RDRKdks0bEFXTFdoMnZUY3hrTzRHTnM0QlMyM05QU2VUUXBhQlkwR01MWjRFeWU1dE54SHE4NUNIZzdNY3RIOTZleFNmdl9uanMzUDhiLTVrLVpaTTVtUWVNM2NibUtzNzFhMkxQaEVEZU9UMzltV25XT296MTdiOXp3Uk9LNWNHZFVSLUJkTVlIcTJiaFNzb1MwN3laRWIzQU5HZEdUMGxmV3NhYk5qZ1ZkZ1BZaGhzLTJ6X3ZQTTZKT1Nja0NUbmg0V2RZQ2ZLT9IB2gFBVV95cUxQcGZrbzIxbDdpSXA3cGRYdW9pOGg2X0MwMDYwVW92enJHWGNzNDdsZS1rc3h2YldXOEJUd1lmNklHT2VoOW9BQ21nQ0ZHdk5qYjB2dVpiRENFNjR4SnZQQy1reFo4UGdwTUREMjlLOV91ZGxOTi1uOGxlVEl6X1ZhRFBlNHA5LXNrbVBYNDF2TV95OEE0UWFWbHJVSG5JYTFoOHFoR3QtUTFTaXc3OG9sRTJPczB1SGpmMG9RZWJRcnBBMDBDWlhXd1pwVUtSeVZJN0xIRE5LeFBOQQ?oc=5"
+        },
         {
           "title": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
           "source": "Livemint",
@@ -306,7 +280,7 @@
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNX3RzS2lrMDlOcmxINHo5YnpaTmNjeVAtTG9QNGpveERKSWY0NGh3R3FyYTh4dllRM2RzY1dDWkpzZmhaUHNrMXNVTjkwVEMxTTRwV2MtT0R2R294ekU1VkxLQWR2ald4TXdlYlplb2pRYUZZRTQzWmlMWE1EaVVwTFBGZmRrbHNEc2M4bVVfRUxpUXFBSWsxalRlaU5qNmNFTTFEZlB5dDN2MHRDUGIyak9hR3pEVEE1c2ZmaEVZN1d4T1NlWUxIbURnX2xLcnFaMGsyTDlxN3ZDaS1Yc3pUbHBCWmE5OW53NEFRQ0tsVnZvU0F2NTc2NmZvb1bSAYICQVVfeXFMUGFZaTVuNGdNZTR3VEQ1RHlYd2RUb0Fia3FZcXVFSHUtWHA3clFyWmZpUGU4ZVJhak5Ydi01Z0p6RURPVHNJckpGZUI5cFI0dDl6QVN6YUxNNkIwWk1wY1BLb1lPQ2xpWUxmREZZUjNQeFpYTGVzcmxKODJTOUpudVpoQktoakloUV9mekUzV2NPYVAtVDhCSTZmRzFYUVRmRjJhaERwam9Oc0NpT1IyS1hYc3JCZWd4QmdQOUZLajJsWGY2eFNWLVlTT2dNczBmOWdjX2JJUENsYnV0SFlqd2cyTDhJM001OEc3UnJUSEpiSU0xYU5MbUNnQVNlVjdRXzhR?oc=5"
         },
         {
-          "title": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI — Best stock to buy amid incidents",
+          "title": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI - Best stock to buy amid hackers strike?",
           "source": "Livemint",
           "published": "28 Dec 2026, 10:30 AM IST",
           "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdmRVeEdXRlZ5b1VPZGl6TWJ6U2E0Q2xUNFBta2J5UjZqeDVxUU0xZ21pZmd3a3ZfX3VOMFVSM2NrUU1Gb2cwTXBQQjlmWDQ5bXlGa1pNbldBQVpQWGNHS241ZkFVMHJldHFaN3J1cnRqb0hHbndqNGlMbUxUc1g1ME5McnVIdDB0YUxLWVlmbkNIZFgwSTVDTFNLdUFXSVRuMkdSeTlRUXc5YTFSX1BneGJyWS1Mcm52YmhHV2N3WV9ET2d5VEt3ZnU5U2plbzJEMDFPRGZkY3ZQRnlDRWFOTEFfZGQ2NTkwLWRJMTg4YUlnZmM4RUNRSUQ5TzlEcTBnX244Nm55WkRuSjZwWGfSAZMCQVVfeXFMTWV4enB1ejJaeUJxNDllZkVYRUUydzdqa0JQbmVZUGY5blBJaDM2X0VXVFhGNmNveW1SUERPaWhPb3JBdU5zX0d6bnRfbU9WMkhlT0xnN3JMYkZXY0tYSDhvekhlZEFDcWVjWExDV2lzZDJKQWlnTTVlUFdOWWlfSmNQWGU5MnFmVUtnbkh4MkxHQV91Nnh3T2FLZmRMdnYzbWNtcnRydTlybEJGcFgyM05mVDZ0elR2UzBaalZKa2gxbUJrSXE3RnZmSVVTRTg4ZTU5V3F3R2c3SGxqamREM1FFSi14STVsbmpjdXpEN0Fza1VuS0VXUUwzdnBjcW5fNTRpQlRkaEFvY1VpbGdsSnZXRjA?oc=5"
@@ -316,12 +290,6 @@
           "source": "Moneycontrol.com",
           "published": "28 Dec 2026, 09:45 AM IST",
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZENTT0FzVjVjd3VCSFd2N0xkcG9WM3pwUlZNMWFyTFI5SnhZanQ5X3FKODVJOWRKc2ZZY3BtZGJSbVJib3I4eENnWkZ1MFphUFhKZ1Z4c0lYVVI4aUtUSG95RXY4VnB2UmZQbnlpamlzWU04eE1TZW9fY201a1F6dFB6M1RTNXlnd1hTUTlYZi1rTTkzLWZ2ZDBFNmY0V3hXRHFGay03V29QaHNVcHUyRUtZV3NybTk0UWpHVFh3ME1lRlJCXzVaR3NBZnZUUVhSdlVDeThja0NpdEh2TG1ZX3ZRSmdOSGs0U3J4Y052MEpuZWpBN3hwd3pR0gH_AUFVX3lxTE91STItVGlsbmdINUtxUy12QnNnV2VjX3M1SWJMV0tlano3RWtNREp6cTVJS3ZCNm5aU0N4ZjAySGdMOE9vNV8yZjhMTUZoTk9VR3c4WHpOTVFZMjgtemJDNFBiV2I4d244bnVsVV9UbkhEaEc2ck5KeGo3dUprUnBNd2tMVmNoUnh6cTY5VG8xckpGYndrMVY5b18yZ2c0aG53WVFGOG9COVZqMUZGQUtFYVZRZHo3NlFuTTJwZG4yWVpkRGJET2RMdkVLcW5wRE9FQVVQb3YzZjlpVG1qVkMwNVJMLXBKS3g3QzFQRUxGcTVDSEdsbjcxaEM3dEdhcw?oc=5"
-        },
-        {
-          "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,...",
-          "source": "Moneycontrol.com",
-          "published": "28 Dec 2026, 08:37 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQVRsMjhnTVpodjhkNzdVVkdlWk1vLVZqYVdhd0ZOWG5neUpHUGQ5bmJxdWo3T3ZoUENtT2ktdFBLaUJfM0hMZWtXbFlqX2FmOWd2ZE9kUEJFSlhUcU04UVRjX3gzN0VnVUVSRDN6UG9EZ3ZGU3lkNlNYaEhaWWtrTmVSMmxyN1hGR193ZDNwZ3RNWE0tVzFja2haU09OSHVFSFBCRFJ5bk1pNXlPbHU1NVBkbmJ1b3BSVU91S05kaTBXSERhenFCbnQ5VWpuSzlEZ3ZLWGhhR3lWVmkzQmJkRFhsOVk1aFNDbU50RDd0QWJ6WnFjbXM5WFZTTkZsU01kdTdkbDFZM0s1YS02Wl9qUTFGZzZIazhfcDN3SUJZX1dQcGpTUGhRVVNMZ01pUWFx0gG2AkFVX3lxTE9mc0E3V2tiR3EwWTNMTTBaSjFSaFQ5WWZoTTZzWGN1SU51WVl4ZVNxY3BvWlVnU2pfT3BHZi0xX1h3R292bUUzZmNYcG9FbzdIcVo1VWVsNE1LdFZIMy00SXFSN3FKbDBYczR5Nm43NWdoVWpmWHp3YklCbzZSWnk4N0JtZmVRTWtxbEhRcVI3QllzWlhSQjNyVHJqOU1Qa0xxdU8wUjFIRk9BazV0RW1XMGRId1NzdXlwSG11WGxrNG83cG5lM0hFcFdNOUpfSUN6Q085Wm41ZzRkdG9Dd2UwNzRTLURNakx0WjZqZjVrUnA0NjJ1VnBkelRTR2FNTklmUHJ5VDA1RzhPeS16c1Vkc0ttWHNWdFdNeWE1QlF6RHVpQ1M1SkViZE5oclRZLWgxX1gxSWc?oc=5"
         }
       ],
       "announcements": [],
@@ -337,24 +305,24 @@
       "first_buy": "2026-11-04",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 1371.5,
+        "close": 1370.7,
         "prev_close": 1361.9,
-        "day_change_pct": 0.7,
+        "day_change_pct": 0.65,
         "open": 1365.0,
-        "high": 1373.5,
+        "high": 1373.8,
         "low": 1358.0,
-        "intraday_range_pct": 1.14,
-        "volume": 1314963,
+        "intraday_range_pct": 1.16,
+        "volume": 1534707,
         "avg_volume_20d": 3240586,
-        "volume_vs_avg": 0.41,
-        "volatility_20d_annualised_pct": 13.59,
+        "volume_vs_avg": 0.47,
+        "volatility_20d_annualised_pct": 13.55,
         "high_52w": 1437.4,
         "low_52w": 1360.5,
         "shares": 1000,
         "base_price": 1439.2,
-        "market_value": 1371500.0,
-        "pnl_inr": -67700.0,
-        "pnl_pct": -4.7
+        "market_value": 1370699.95,
+        "pnl_inr": -68500.05,
+        "pnl_pct": -4.76
       },
       "news": [],
       "announcements": [],
@@ -364,79 +332,79 @@
   "allocation_by_sector": [
     {
       "sector": "Automobiles",
-      "value": 14519110.0,
+      "value": 14522750.05,
       "weight_pct": 55.06
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.09
+      "weight_pct": 27.08
     },
     {
       "sector": "Industrial Gases",
-      "value": 3093000.0,
-      "weight_pct": 11.73
+      "value": 3098500.0,
+      "weight_pct": 11.75
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1371500.0,
+      "value": 1370699.95,
       "weight_pct": 5.2
     },
     {
       "sector": "Financials",
-      "value": 159039.99,
+      "value": 158800.0,
       "weight_pct": 0.6
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 83000.0,
-      "weight_pct": 0.31
+      "value": 83350.0,
+      "weight_pct": 0.32
     }
   ],
   "sectors": [
     {
       "sector": "Automobiles",
-      "value": 14519110.0,
+      "value": 14522750.05,
       "weight_pct": 55.06
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.09
+      "weight_pct": 27.08
     },
     {
       "sector": "Industrial Gases",
-      "value": 3093000.0,
-      "weight_pct": 11.73
+      "value": 3098500.0,
+      "weight_pct": 11.75
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1371500.0,
+      "value": 1370699.95,
       "weight_pct": 5.2
     },
     {
       "sector": "Financials",
-      "value": 159039.99,
+      "value": 158800.0,
       "weight_pct": 0.6
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 83000.0,
-      "weight_pct": 0.31
+      "value": 83350.0,
+      "weight_pct": 0.32
     }
   ],
   "performers": {
     "best_since_buy": {
       "name": "Ather Energy",
-      "pct": 29.2
+      "pct": 29.16
     },
     "worst_since_buy": {
       "name": "Ashok Leyland",
-      "pct": -6.24
+      "pct": -6.13
     },
     "top_mover_today": {
       "name": "Bank of India",
-      "pct": -1.95
+      "pct": -2.1
     }
   },
   "transactions": [
