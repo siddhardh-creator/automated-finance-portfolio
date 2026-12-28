@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 28 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-28  |  **Start date:** 2026-10-16
+**Last updated:** 28 Dec 2026, 06:20 PM IST  |  **Market data as of:** 2026-12-28  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,150.00 | ₹13,150.00 | ₹13,231.00 | -0.61% | ₹38,13,500 | 14.4% | ₹4,81,690 | +14.46% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹138.90 | ₹138.90 | ₹140.51 | -1.15% | ₹1,38,900 | 0.5% | -₹8,820 | -5.97% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,439.50 | ₹8,439.50 | ₹8,335.00 | +1.25% | ₹84,39,500 | 31.9% | ₹11,73,500 | +16.15% |
-| Linde India | 500 | ₹5,961.00 | ₹6,200.00 | ₹6,200.00 | ₹6,126.50 | +1.20% | ₹31,00,000 | 11.7% | ₹1,19,500 | +4.01% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹82.60 | ₹82.60 | ₹81.87 | +0.89% | ₹82,600 | 0.3% | -₹2,400 | -2.82% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,160.00 | ₹2,160.00 | ₹2,160.60 | -0.03% | ₹21,60,000 | 8.2% | ₹4,82,800 | +28.79% |
-| Bank of India | 1,000 | ₹131.33 | ₹159.21 | ₹159.21 | ₹162.20 | -1.84% | ₹1,59,210 | 0.6% | ₹27,880 | +21.23% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,375.80 | ₹1,375.80 | ₹1,361.90 | +1.02% | ₹13,75,800 | 5.2% | -₹63,400 | -4.41% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,150.00 | - | ₹13,231.00 | -0.61% | ₹38,13,500 | 14.4% | ₹4,81,690 | +14.46% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹138.90 | - | ₹140.51 | -1.15% | ₹1,38,900 | 0.5% | -₹8,820 | -5.97% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,439.50 | - | ₹8,335.00 | +1.25% | ₹84,39,500 | 31.9% | ₹11,73,500 | +16.15% |
+| Linde India | 500 | ₹5,961.00 | ₹6,200.00 | - | ₹6,126.50 | +1.20% | ₹31,00,000 | 11.7% | ₹1,19,500 | +4.01% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹82.60 | - | ₹81.87 | +0.89% | ₹82,600 | 0.3% | -₹2,400 | -2.82% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,160.00 | - | ₹2,160.60 | -0.03% | ₹21,60,000 | 8.2% | ₹4,82,800 | +28.79% |
+| Bank of India | 1,000 | ₹131.33 | ₹159.21 | - | ₹162.20 | -1.84% | ₹1,59,210 | 0.6% | ₹27,880 | +21.23% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,375.80 | - | ₹1,361.90 | +1.02% | ₹13,75,800 | 5.2% | -₹63,400 | -4.41% |
 
 **Best since buy:** Ather Energy (+28.79%)  ·  **Worst since buy:** Ashok Leyland (-5.97%)  ·  **Biggest mover today:** Bank of India (-1.84%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 28 Dec 2026, 05:26 PM IST)
+## Performance (as on 28 Dec 2026, 06:20 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -164,7 +166,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss](https://news.google.com/rss/articles/CBMijAJBVV95cUxOSzVmNzI5bzhMUzZNRFh1c0pDMjNsUl80YVBrX3RvUHR3OGdnY2duSTdmR0NEdFZUSkZ2a1RDZ0R2eDNGTS05Qnp2VXh2Q0laWVgwQlRja2NYbjd1VldkMEZ3RGNUWmozWWxtbktxdHVjSHNya0FRVEdtSmYwbHpJNy1uYS1PSFJmZUVsM0xpT0ZITGtMbHBVcFdQUy1pT2FEUzZGeGlmSzhXQVNOMVpaeEF4cUJoQUFlMUd6MXZ3NGxjS1hXMkJYRU9FLUdrNXphWUh2TXVvMWJvTnJzaFE2S1dUendpTjhTNXhsWE1oVk1ITTlJUlcwN1BwMU50cHhQSGpJbzByeFlHVUM20gGSAkFVX3lxTE02V2h4NnVacDcwdHhzQ3gzb05MN1doM2hfNTdjVHpVcGRRU2VSOWtLVEw4OHJLdXpmOXBlVDJwbUs3dW55Ql8wQmUyQXByN0pmckRLOU0zLUNVeGFMTUJqcUtwQTh2Y3JGOW16QmRuakNZN2NUVU53alRnOUZKLWozZ3ZtcHBlSnRFRnVnWDNEYWtqYWZFZUZTN1NtYWRaYUFTQmJHZVAzdjZrcWtzM3B6MmROSzJoOEttS2Y2OHh4cXNESkItQzJkTURKa3VtRnR4aWJpVllxekxBUUJ1OHFET3IyS1ZWX3YzYWVjRU9XcEowSy02V2E4bDlaRjZQcTVWRnJxZnNVNHh4c0F2QjEwS0E?oc=5) - _Livemint, 27 Dec 2026, 10:02 AM IST_
 
 </details>
 
@@ -277,7 +279,8 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- No fresh headlines from trusted sources in the last few days.
+- [M&M, Hyundai, Ather Energy And Three More: Why Nomura Is Betting On These Six Auto Stocks Ahead Of December Auto Sales](https://news.google.com/rss/articles/CBMinwJBVV95cUxPYXVFd3RMa3JTdzdhcWYycGZ3LVUzRzBJbFg2MzdwOWduc3RCcDI0MkZiSzlXU1p6RFNoWnctZkdHNDNRQmVmazRTSVJPRFF6YlMzQm1ubEpYTGxRaXUwQlJoOFdXb3B6bVhaSDRNNU43eFhMa09RXzBtTHJYaEdiZHRsdk12QlozNzB0d2xqTlp2TzNDeXo3OG9acmpWd1MwdzRTQnhXc0VCUXRBRkpTSWFBV0k1UVpDWFMtUTVpV2hqbWVLaExqc0EzR0xvcFAySDQ3ZGxuUTNEMDNUMkJqelNoaEhhV0ZlV2lQanJNQk8yZWRTQnAta2N1R2ZLQ3FwMGZPV1NFLUZ5ZFA1OTdsUXB6eVJqWTh2ODluNnJZONIBpwJBVV95cUxQenhIbzEzVElhbHdwd2pCdHpMc25lTUlhZ2FweXFicjBUcS1zNDVETnk1R0NQRFlJU005ZnFZZno3SjE5WTZyRFVfWUdjaDRCVmxYN1NjbU9meEtPWm9vTURPeXdlUEFRNjR1Sm5WU25BTm8zcnVFd3VXRUhVRDVKZ3pxNVVHTUxjREpBU0RNYWpzR0I3akFaeEhBa0w2T3MyeHdUU3Z5S2VCUWtIekkzNWZmVzRrNVJQdWxWTEljeDNyazdDRVEzdEpuTWI4bFFuUDhxTHRab1RwX2xXd3V1TjdtRjQxT21CYmZCVjRaSTVNbWdYcjZxZGxxejBiSnBfVnlMbDlSVGltRktLblJ1MmsxR0pZR05wMmJPaWRVVndKbUdYN1c0?oc=5) - _NDTV Profit, 28 Dec 2026, 08:00 AM IST_
+- [Ather Energy - Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness](https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVpwTDlvTld4R0VyaUQzdlQwU0VBTk05Nm9JN1pvMS1HcmJPWi04a2FSR3dHNjVoVElScEZCSURERk5BeUJIMnZSNmpjQmRyODMyOEt3R0tjUldYSTFicE5xY2dsbGZPTjMwLWhzbjU5SjhZZU55d3AwOE5ENmR4alpKZlYwTV9NeUt0THlQTFYxVFl3eUk1Y0Y0NjFHYXRhQllPSERtWTVDbWh4RmVSR3lNMFpzRDBiWXo2aVlJT0QxQlZsLWNXamdZRkgwLWhFVW5Sd1ZDWlMxQzc0SlMxLTVNMzRkSklGT2gxUFJOekdtelpZOUJNUWJDZkhsaW1KbWJRb2pkRVktbEVFOFE?oc=5) - _The Economic Times, 27 Dec 2026, 10:15 AM IST_
 
 </details>
 
