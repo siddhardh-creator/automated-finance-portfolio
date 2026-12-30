@@ -1,29 +1,29 @@
 {
-  "generated_at_ist": "30 Dec 2026, 03:32 PM IST",
+  "generated_at_ist": "30 Dec 2026, 05:06 PM IST",
   "as_of": "2026-12-30",
-  "snapshot_type": "End-of-day final snapshot",
+  "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
     "initial_capital": 10000000,
     "invested": 17058760.0,
-    "holdings_value": 18990120.1,
+    "holdings_value": 18788139.97,
     "cash": 7142481.89,
-    "value": 26132601.99,
-    "pnl_inr": 1533871.99,
-    "pnl_pct": 6.24,
-    "unrealised_pnl_inr": 1931360.1,
+    "value": 25930621.85,
+    "pnl_inr": 1331891.85,
+    "pnl_pct": 5.41,
+    "unrealised_pnl_inr": 1729379.97,
     "realised_pnl_inr": -398488.11,
     "dividends_received_inr": 1000.0,
-    "day_pnl_inr": -129419.93,
-    "day_pnl_pct": -0.49,
+    "day_pnl_inr": -331400.06,
+    "day_pnl_pct": -1.26,
     "open_positions": 8
   },
   "benchmark": {
     "name": "Nifty 50",
-    "close": 25148.0,
-    "return_pct": 9.28,
-    "day_change_pct": -0.5
+    "close": 25078.65,
+    "return_pct": 8.98,
+    "day_change_pct": -0.78
   },
   "stocks": [
     {
@@ -36,24 +36,24 @@
       "first_buy": "2026-10-16",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 13060.0,
+        "close": 12802.0,
         "prev_close": 12963.0,
-        "day_change_pct": 0.75,
+        "day_change_pct": -1.24,
         "open": 12982.0,
         "high": 13262.0,
-        "low": 12928.0,
-        "intraday_range_pct": 2.58,
-        "volume": 220413,
+        "low": 12802.0,
+        "intraday_range_pct": 3.55,
+        "volume": 304284,
         "avg_volume_20d": 347342,
-        "volume_vs_avg": 0.63,
+        "volume_vs_avg": 0.88,
         "volatility_20d_annualised_pct": 12.36,
         "high_52w": 17292.0,
         "low_52w": 11170.0,
         "shares": 290,
         "base_price": 11489.0,
-        "market_value": 3787400.0,
-        "pnl_inr": 455590.0,
-        "pnl_pct": 13.67
+        "market_value": 3712580.0,
+        "pnl_inr": 380770.0,
+        "pnl_pct": 11.43
       },
       "news": [
         {
@@ -76,7 +76,7 @@
         }
       ],
       "announcements": [],
-      "weight_pct": 14.49
+      "weight_pct": 14.32
     },
     {
       "key": "ashok",
@@ -88,26 +88,32 @@
       "first_buy": "2026-10-19",
       "dividends_received_inr": 1000.0,
       "metrics": {
-        "close": 132.3,
+        "close": 130.9,
         "prev_close": 134.25,
-        "day_change_pct": -1.45,
+        "day_change_pct": -2.5,
         "open": 135.11,
         "high": 136.9,
         "low": 130.72,
         "intraday_range_pct": 4.6,
-        "volume": 33899974,
+        "volume": 36864616,
         "avg_volume_20d": 20460366,
-        "volume_vs_avg": 1.66,
-        "volatility_20d_annualised_pct": 22.64,
+        "volume_vs_avg": 1.8,
+        "volatility_20d_annualised_pct": 23.48,
         "high_52w": 211.92,
-        "low_52w": 132.3,
+        "low_52w": 130.9,
         "shares": 1000,
         "base_price": 147.72,
-        "market_value": 132300.0,
-        "pnl_inr": -15420.0,
-        "pnl_pct": -10.44
+        "market_value": 130899.99,
+        "pnl_inr": -16820.01,
+        "pnl_pct": -11.39
       },
       "news": [
+        {
+          "title": "Ashok Leyland announces completion of Hinduja Leyland Finance’s merger with NDL Ventures",
+          "source": "BusinessLine",
+          "published": "30 Dec 2026, 04:20 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObk1UUGYtVWRYc212N2JRVnN1N2hoa0Y3cTl0YzZfWGIybzB2TVhwWl8xaXgxcXRha05DOTZfUGNRZEd6ZzVZMndJSWdKeUF1UlBDZ2UzUUQtTDExQVQ2TkloUHhvcldzckdNVEFpYW5uRnhqVG1xTkxiOVJCNnhZS1l0cHBYZlhLQVRieE5vSE1jTE1iMWlyMDlqRm9jRS16RG5LX1Jva19fbnRHTDJBOFV3R3BLWXhGQlgzbzFtbC1XaGItaU1jbnQ2NzV4S0NZS2t1cDlXb2ZWcTdYd0Z0dndoalFHRkEzQ1HSAfABQVVfeXFMTjFheFptVDM0dWpaYjVTYVA5TzZoTzBEaGxCSTdkclZnWGJRWjZ1aEZma3B3RGJINFNoTHV2SmFUZElGWnl0bjEwalVOMGlIVWFNOUp0dXN0VGhiS2RHYnNOa0hNUXVYWDBzdEJxekFnM1VHeVFYR1N2UEVyYjNwd3l1SWN6S2pkZVhacXRPMWFGMUhRb2NBQkYzU3FSc3NqelZmUENrTzBMb0pldjVld0lQME5yR0htWk5oZ0hmMFhubGg0LURDUHJiN1pIWV95MkNnTjExbWVlUFA3NF8tdTVOb1YwekFWc0hjX1M0QWVm?oc=5"
+        },
         {
           "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
           "source": "Livemint",
@@ -134,7 +140,7 @@
         }
       ],
       "announcements": [],
-      "weight_pct": 0.51
+      "weight_pct": 0.5
     },
     {
       "key": "eicher",
@@ -146,24 +152,24 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 8434.0,
+        "close": 8362.5,
         "prev_close": 8400.0,
-        "day_change_pct": 0.4,
+        "day_change_pct": -0.45,
         "open": 8421.0,
         "high": 8524.0,
-        "low": 8390.5,
-        "intraday_range_pct": 1.59,
-        "volume": 231907,
+        "low": 8362.5,
+        "intraday_range_pct": 1.92,
+        "volume": 290608,
         "avg_volume_20d": 377209,
-        "volume_vs_avg": 0.61,
-        "volatility_20d_annualised_pct": 12.16,
+        "volume_vs_avg": 0.77,
+        "volatility_20d_annualised_pct": 12.37,
         "high_52w": 8460.0,
         "low_52w": 6586.0,
         "shares": 1000,
         "base_price": 7266.0,
-        "market_value": 8434000.0,
-        "pnl_inr": 1168000.0,
-        "pnl_pct": 16.07
+        "market_value": 8362500.0,
+        "pnl_inr": 1096500.0,
+        "pnl_pct": 15.09
       },
       "news": [
         {
@@ -180,7 +186,7 @@
         }
       ],
       "announcements": [],
-      "weight_pct": 32.27
+      "weight_pct": 32.25
     },
     {
       "key": "linde",
@@ -192,28 +198,28 @@
       "first_buy": "2026-10-21",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 5826.0,
+        "close": 5771.5,
         "prev_close": 6106.5,
-        "day_change_pct": -4.59,
+        "day_change_pct": -5.49,
         "open": 6066.0,
         "high": 6102.0,
         "low": 5751.0,
         "intraday_range_pct": 5.75,
-        "volume": 65459,
+        "volume": 65458,
         "avg_volume_20d": 16269,
         "volume_vs_avg": 4.02,
-        "volatility_20d_annualised_pct": 22.03,
+        "volatility_20d_annualised_pct": 24.2,
         "high_52w": 7847.5,
         "low_52w": 5632.5,
         "shares": 500,
         "base_price": 5961.0,
-        "market_value": 2913000.0,
-        "pnl_inr": -67500.0,
-        "pnl_pct": -2.26
+        "market_value": 2885750.0,
+        "pnl_inr": -94750.0,
+        "pnl_pct": -3.18
       },
       "news": [],
       "announcements": [],
-      "weight_pct": 11.15
+      "weight_pct": 11.13
     },
     {
       "key": "linc",
@@ -225,24 +231,24 @@
       "first_buy": "2026-10-22",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 80.32,
+        "close": 80.84,
         "prev_close": 80.9,
-        "day_change_pct": -0.72,
+        "day_change_pct": -0.07,
         "open": 81.29,
         "high": 82.8,
         "low": 80.2,
         "intraday_range_pct": 3.21,
-        "volume": 6560,
+        "volume": 6548,
         "avg_volume_20d": 6097,
-        "volume_vs_avg": 1.08,
-        "volatility_20d_annualised_pct": 13.27,
+        "volume_vs_avg": 1.07,
+        "volatility_20d_annualised_pct": 13.26,
         "high_52w": 122.12,
         "low_52w": 76.41,
         "shares": 1000,
         "base_price": 85.0,
-        "market_value": 80320.0,
-        "pnl_inr": -4680.0,
-        "pnl_pct": -5.51
+        "market_value": 80840.0,
+        "pnl_inr": -4160.0,
+        "pnl_pct": -4.89
       },
       "news": [],
       "announcements": [],
@@ -258,26 +264,32 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 2126.1,
+        "close": 2100.0,
         "prev_close": 2160.0,
-        "day_change_pct": -1.57,
+        "day_change_pct": -2.78,
         "open": 2160.0,
         "high": 2169.3,
         "low": 2096.0,
         "intraday_range_pct": 3.39,
-        "volume": 1630414,
+        "volume": 1774939,
         "avg_volume_20d": 1559813,
-        "volume_vs_avg": 1.05,
-        "volatility_20d_annualised_pct": 32.13,
+        "volume_vs_avg": 1.14,
+        "volatility_20d_annualised_pct": 33.39,
         "high_52w": 2205.0,
         "low_52w": 601.35,
         "shares": 1000,
         "base_price": 1677.2,
-        "market_value": 2126100.1,
-        "pnl_inr": 448900.1,
-        "pnl_pct": 26.76
+        "market_value": 2100000.0,
+        "pnl_inr": 422800.0,
+        "pnl_pct": 25.21
       },
       "news": [
+        {
+          "title": "Laurus Labs shares plunge 9%, Ather Energy falls 3% after NSE places both under long-term ASM-I; what it...",
+          "source": "Moneycontrol.com",
+          "published": "30 Dec 2026, 01:31 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUG41NWYxbGtKMm1LdzNwSzRJQnZZRVJheVpBMl8yYjBlVXNVa0N1cV9EUjRGUmxmOUtkM3JMeW1rU2dwazMtVHJjOFY2dDhZVmpQVXVCZTE2dWFhNG5SMEFhT19OSlV4dC1CUzZ2Mkg5UTljR1pNSzR2NlcyRUhncjhpaFE2M24tQXNJdkV2Z0ZvUUxSM0F4eldBTmtxaEN1NnBOcHF0d0lKN1d3YmY2WTZrZ0R4QzZsbHloeDNIZVpUYlp0clRwbldXdzZXcW5lMGlTb2lkWEZOVFFMcXZoR3B6S0ZZWFE1LXVnejlTUnNyWTZmQW9rb2lyQUpLNnBQaGpuVUJuVnJPcEZYbnFuY1ZIcFdaRWRtSFpEN9IBogJBVV95cUxOVmktSVFQN283NloyUXJaNjg2ekUxV3JWNWNBOWF1RjktelhDVWh2V19pQ0JYb3V0Y0VVM1d5MlV2SzVDXy1Bc0hFYjN1bDBJYTNKRllUS1lKYjNndmNwRnlUNTFiak5XNFNFc2ZvRUNPTHpKWFp4bGtTZnd0bF9peW5aTjBKSjNKSG1kbFlNX3pZLWpqc3JGVGRMeGlFeVp5OFpFTDNLUWNfZGFKUUxDRkFmVjlaZG12LV82QTFYTFI2ZGtwVzVFZ3p1cjRDUFJ1REdpS0pBbWt2aXpfZ3NBLWE2RHYySzlmZEtYZU83aUQyUEpHa1BEQVVMRkcweG9nU0JVTzc2MWRFSG5tS2JWRVhXOFM5dzRNNE9WTUZFdXYtdw?oc=5"
+        },
         {
           "title": "‘India comes first for now’: CEO Tarun Mehta wants to make Ather Energy the country’s ‘best product brand’ in 5 years",
           "source": "Livemint",
@@ -298,7 +310,7 @@
         }
       ],
       "announcements": [],
-      "weight_pct": 8.14
+      "weight_pct": 8.1
     },
     {
       "key": "boi",
@@ -310,26 +322,32 @@
       "first_buy": "2026-10-27",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 159.0,
+        "close": 157.47,
         "prev_close": 159.97,
-        "day_change_pct": -0.61,
+        "day_change_pct": -1.56,
         "open": 159.8,
         "high": 161.71,
-        "low": 157.7,
-        "intraday_range_pct": 2.51,
-        "volume": 6513336,
+        "low": 157.47,
+        "intraday_range_pct": 2.65,
+        "volume": 7306948,
         "avg_volume_20d": 13962777,
-        "volume_vs_avg": 0.47,
-        "volatility_20d_annualised_pct": 48.88,
+        "volume_vs_avg": 0.52,
+        "volatility_20d_annualised_pct": 49.12,
         "high_52w": 181.57,
         "low_52w": 126.32,
         "shares": 1000,
         "base_price": 131.33,
-        "market_value": 159000.0,
-        "pnl_inr": 27670.0,
-        "pnl_pct": 21.07
+        "market_value": 157470.0,
+        "pnl_inr": 26140.0,
+        "pnl_pct": 19.9
       },
       "news": [
+        {
+          "title": "Bank of India Cheque Book Update: Check If Your Cheque Leaves Will Remain Valid From January 1",
+          "source": "NDTV Profit",
+          "published": "30 Dec 2026, 03:55 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSUROa0QzNml3aXFfSUxiMnBFekpBYnUxRFFsSEY3VEwwWGpHTk1BWTBUanU4WE5hdGV5eGpUVFRzWDE0THZwcXo5NzN5SHJNcjNqNkZsQ1ZzWWdfbFJ6NkREVThvTTZNbzhXZG5za2o0Nm93Nkg1N0dtd3M2YXo3RS1qWkE3WWZZMThjV3FxWl9YWHM1WmoybDMwZmdkdlJtaDFPUktSZEN1TWFoQzF4a3NsT0xIMEVuUXJ4ZHlscnNIQVZGWGg5MXctTFNaQjUzXzd4V0k0STJDVzJOOU1N0gHnAUFVX3lxTE1iWWg4dk0yZUVGV0thcnJGTEc5YnNSNGhNUVBOYURva09JZDROMjhSNjZraWRUWkJVeGU2VzAxMlVfSkRjc2xsWlZIcWxYWVA3TVpqdy1vd3R0MFlrWkFsS3pGakhyS3lHUFl5dXozd205S1ZGSDUxU0VWS3ozOXVON1NCbVpyVnpRZV9WRWxpbGQyYXJidFJENGtodmN1cThfblVyNzFER08wakI2NHBBZ1c2TUxkX2tLRHJuU25xWkxHQ2VjTmRtSTUzcWJLajdpNWhZRjI1UXlLNUh3b0xFWEhTN2JFUQ?oc=5"
+        },
         {
           "title": "Stocks To Watch Today: Ashoka Buildcon, Mazagon Dock, Waaree Energies, State Bank of India and JK Cement",
           "source": "NDTV Profit",
@@ -347,12 +365,6 @@
           "source": "BusinessLine",
           "published": "29 Dec 2026, 09:12 AM IST",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVHBDQUoyTDZNeGdLeXJCRzdYcXF1QV9QVms4Qm9wSXJxMmliQVlRWVMwUXNkRGZwTWVzVllpbTdDdUhucWlFd3pJcmEzNTlqUUlyU0FKUUswMVM5bTFaUnJNX2xWSGNybGpMa3JnaTJLSl9zaUMwVFBISEszQ3k4RTNjMmkwSmxobDZwWjhOSHczUFNxdkVDTXBzeGJ5TDF0Zy1MamVud0lxY1BXTzJwckw2Sm5DemRDZ2x3MXFvbkdEU2ZZTklNVkt0VkMxelBMTFI0Z09RY0ZXaXQ4SnI4WWFMSdIB6gFBVV95cUxNYjEycDJGWi1YMXBHU2NUcEU2LUJlSEwxbGRCQkxkeTN5MHRtUGFMQ1g4dm5DWW1zUFM3Mmpoc0ExLXFNUThqOUVtbGNia1dCMTVudEUzQ0pRaDh1cHI2Q1UwUVdSWnhyX2RNRUttMVIzdm1kZmpzTWZ6aVQxWEsyLVg5THV5ajZ2WUZGWHFmeHAwZVRFNm9BNnY1cTJzbTlZUmNlR3ZxLUdWOFVUdXc5a21yVm9ocGRYcGxpQ09GS0d0X1NoRy1CbkYtRVhMNEpqc04zVlBBcnRzaWFyUFljczBjSVNFYklkbVE?oc=5"
-        },
-        {
-          "title": "Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold?",
-          "source": "Moneycontrol.com",
-          "published": "28 Dec 2026, 04:14 PM IST",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNelF0b0I0UE9GLVZ2ejRyazgxOTRqLVBvcmJ2VHUyY1A0cGhnczYtV1JKbUMzX1RROE9aMlJrNlRqeXltalltc2xIS0xpY0o0dTNuTXRMQlpFZk9MbC1BdE92RzNOWnJyVWlaQjRfSjE1SGw0bjhnYWlXOS16NjVJcnVpWmtUdGdsdjd5Y184dGhhVlVSZ0RUQ3gyVDFnamhnd19ERGQwWTR0Z2FoYnUwenZabjZoSHJsZVpqNFFCRXlaLTdHLUpFZzNMemc0QjgyQWo5cTBMOWNxX0d2b1pVeTRUX0tLdy1zcXJF0gHwAUFVX3lxTE4tT1JVcXBsSXg0V3JnQUVOeDlMbDVNeTRZOUtSWFNVbzN6bDBsTV9EVmNPUU5KZmtNa1FoMHROVnVHLXJrM2hKdTRQWm5kREFTMUhOX1FGSzJlaktNT21Gd190YjNOWjhkcWo5TEk4RUhOU2tTV1NnRlhhNDF4RFFoRGIzRXpKOXJQYW1UZUpwTXMxZGM1T3VaR0Fyd2R4c2RHT192cktQaUM4Vm5JYWludy1zWnJ2RnVoOGE4cjVkUnBFb2ZhekkwVnE3RFM0ZlkwUVdDWUppZTNzbjY5VmMyNF9xN1hCdjM3SDREWGNwZA?oc=5"
         },
         {
           "title": "Bank of India shares fall 5% after cyber incident after likely data breach",
@@ -374,31 +386,31 @@
       "first_buy": "2026-11-04",
       "dividends_received_inr": 0.0,
       "metrics": {
-        "close": 1358.0,
+        "close": 1358.1,
         "prev_close": 1371.9,
         "day_change_pct": -1.01,
         "open": 1371.9,
         "high": 1373.4,
         "low": 1343.0,
         "intraday_range_pct": 2.22,
-        "volume": 4839182,
+        "volume": 4839162,
         "avg_volume_20d": 2691690,
         "volume_vs_avg": 1.8,
-        "volatility_20d_annualised_pct": 10.46,
+        "volatility_20d_annualised_pct": 10.45,
         "high_52w": 1437.4,
-        "low_52w": 1358.0,
+        "low_52w": 1358.1,
         "shares": 1000,
         "base_price": 1439.2,
-        "market_value": 1358000.0,
-        "pnl_inr": -81200.0,
+        "market_value": 1358099.98,
+        "pnl_inr": -81100.02,
         "pnl_pct": -5.64
       },
       "news": [
         {
-          "title": "Sensex today | Stock Market Live: Sensex falls 650 pts, Nifty trades near 25,000; BSE, Jio Finance top losers",
-          "source": "BusinessLine",
-          "published": "30 Dec 2026, 03:18 PM IST",
-          "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece"
+          "title": "Jio Financial Services shares drop 4%, hit lifetime low after confirming cyber incident at Jio Payments Ba",
+          "source": "The Economic Times",
+          "published": "30 Dec 2026, 03:30 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPekl4bW1scmpZMlRlaWQ2cEFnVkp2eE5PcW92WXJoN0Z4TElEV3h4azBMV3ZQSldVTXAxemI0WUx5ck9NZFZVTG5WQ3FycXExZS1yelRpYV8waWt4YVZVR2RfX1pCUjhoQ3JyYnVyNDd3OEp5aG8tbHdKdnAtWF81WHVRUHFpdkQyMDZBWDJIc2pJUFllUS1zcThZdnFtX21FWExXU1NnRHRFWjhZbkk4eG0xcmprYWxqUU91ZEF2SmU4ZE93bWUyMmpnYXlIUDFYSnZwN3VaTlUzaTAtMnY0d00xeVpxcTVuRFFnNUcwUk1DT3VxYnhqYUZ1WTltbkVZNlBzSnRkX3MwUWlvM0RpY1VR0gGSAkFVX3lxTE96SXhtbWxyalkyVGVpZDZwQWdWSnZ4Tk9xb3ZZcmg3RnhMSURXeHhrMExXdlBKV1VNcDF6YjRZTHlyT01kVlVMblZDcXJxcTFlLXJ6VGlhXzBpa3hhVlVHZF9fWkJSOGhDcnJidXI0N3c4Snloby1sd0p2cC1YXzVYdVFQcWl2RDIwNkFYMkhzaklQWWVRLXNxOFl2cW1fbUVYTFdTU2dEdEVaOFluSTh4bTFyamthbGpRT3VkQXZKZThkT3dtZTIyamdheUhQMVhKdnA3dVpOVTNpMC0ydjR3TTF5WnFxNW5EUWc1RzBSTUNPdXFieGphRnVZOW1uRVk2UHNKdGRfczBRaW8zRGljVVE?oc=5"
         },
         {
           "title": "Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident",
@@ -419,92 +431,92 @@
           "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMlhwWVdnSEJwbHVrdlU5RHlsa0dWbV9TQWRKc3h6RTMxdExEb2xXRFNIMF82RVJJYUxOLXZyRWtnRGkxUnhsR3poWUV4MHJYbnFXOXp3MWVEamRiLWJGYjV5VlZ1OUFEUXpFUHlRTFVRVkZnUEpuOTE0YjQyQVFHbWdnNW1DWVZJT2FCZlBwRlZzTXJzVDBLLXZEb1BMREVQNGhTeUstSThVVzlxSmt1YUdPRHZlY0JWaWY1d3pRLVJyUkZfNnI3MVB0akhOYnp1bEl2QTloamhfNzBPSHpVTnZFSW96ZW5qQmRVQmxGVTY0XzNWdFJmX0VaM043aTMtY29GeVA1MnUwckk1ODYtSkNIYkfSAZoCQVVfeXFMTzQtNUpJNnpxOWRSYVBndWlGLWNhUkxlbGtWSFVnYjFtMGlVSU55WktjaVIyd2xvdEJOT3hXZ1RVZGZkUVdmZ0tfSUg4bU0waVpEWkVxcDRYXy1NMlhfSmFFVVl1cDNUWmhiZDBhS19iblJ4cm5pYzR4VUlNQUp6dmlGS092V2dSX1dxZ0NJUlVRMDhvV3B0ZDdzV0JOMWlqb2xHTDYxUlZKck1vN200T1FKM01ZVlBLUE0xcFZFM3hPd0hYdjRLLUVheFdxNU14Y0pXOGViNGRXVVh5YVM4T0cwTDROU2hLbHExdS1hdFBTQUM5dlJsOXFxdmZ1LWRnajRlZjR4czAwVmF6MmpjdXQ4bTFQTFItMEd3?oc=5"
         },
         {
-          "title": "Jio Financial Services shares rise 2% as IRDAI approves entry into general insurance market with Allianz",
-          "source": "The Economic Times",
-          "published": "30 Dec 2026, 09:39 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdDlIazVKVlhfTDMzbEstd2t4R1pXbjNLQ05fdHJ6djdyemNSRjZnUjVUTnk3aGxaVG5MdkVfWHBCMGM1c2xseWluWDhmd3Fka1hBbnBuN0pJTlFqRHh4aEZVemg1ejYyZmpUV1VPeUxsTnQzRXRhMll2NlpZY25ERGxvWERzOEtDUDBtS0J4M3JraEprNk1MUzVPN3haMFd0aGlzSWJDQy1aUkhqQk9nUTNRMGdweEFDcXpxTnZDdGp6TEJOY3J3MExodVVlYTlmV0FLYnBVdVRtdVhkekdfdml4c09odjN2dTRiMEczU1ZUNjNabzBuQW1yZG9MLXluMVhCTmNrX01ZYlMxSkHSAY4CQVVfeXFMTXQ5SGs1SlZYX0wzM2xLLXdreEdaV24zS0NOX3RyenY3cnpjUkY2Z1I1VE55N2hsWlRuTHZFX1hwQjBjNXNsbHlpblg4ZndxZGtYQW5wbjdKSU5RakR4eGhGVXpoNXo2MmZqVFdVT3lMbE50M0V0YTJZdjZaWWNuRERsb1hEczhLQ1AwbUtCeDNya2hKazZNTFM1Tzd4WjBXdGhpc0liQ0MtWlJIakJPZ1EzUTBncHhBQ3F6cU52Q3RqekxCTmNydzBMaHVVZWE5ZldBS2JwVXVUbXVYZHpHX3ZpeHNPaHYzdnU0YjBHM1NWVDYzWm8wbkFtcmRvTC15bjFYQk5ja19NWWJTMUpB?oc=5"
+          "title": "Stocks to watch: RBL Bank, Jio Financial Services, InterGlobe, LIC, IRFC",
+          "source": "Business Standard",
+          "published": "30 Dec 2026, 07:47 AM IST",
+          "link": "https://www.business-standard.com/markets/news/stocks-to-watch-rbl-bank-jio-financial-services-interglobe-lic-irfc-126123000079_1.html"
         }
       ],
       "announcements": [],
-      "weight_pct": 5.2
+      "weight_pct": 5.24
     }
   ],
   "allocation_by_sector": [
     {
       "sector": "Automobiles",
-      "value": 14479800.1,
-      "weight_pct": 55.41
+      "value": 14305979.99,
+      "weight_pct": 55.17
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.33
+      "weight_pct": 27.54
     },
     {
       "sector": "Industrial Gases",
-      "value": 2913000.0,
-      "weight_pct": 11.15
+      "value": 2885750.0,
+      "weight_pct": 11.13
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1358000.0,
-      "weight_pct": 5.2
+      "value": 1358099.98,
+      "weight_pct": 5.24
     },
     {
       "sector": "Financials",
-      "value": 159000.0,
+      "value": 157470.0,
       "weight_pct": 0.61
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 80320.0,
+      "value": 80840.0,
       "weight_pct": 0.31
     }
   ],
   "sectors": [
     {
       "sector": "Automobiles",
-      "value": 14479800.1,
-      "weight_pct": 55.41
+      "value": 14305979.99,
+      "weight_pct": 55.17
     },
     {
       "sector": "Cash",
       "value": 7142481.89,
-      "weight_pct": 27.33
+      "weight_pct": 27.54
     },
     {
       "sector": "Industrial Gases",
-      "value": 2913000.0,
-      "weight_pct": 11.15
+      "value": 2885750.0,
+      "weight_pct": 11.13
     },
     {
       "sector": "Telecom & Digital Services",
-      "value": 1358000.0,
-      "weight_pct": 5.2
+      "value": 1358099.98,
+      "weight_pct": 5.24
     },
     {
       "sector": "Financials",
-      "value": 159000.0,
+      "value": 157470.0,
       "weight_pct": 0.61
     },
     {
       "sector": "Stationery & Writing Instruments",
-      "value": 80320.0,
+      "value": 80840.0,
       "weight_pct": 0.31
     }
   ],
   "performers": {
     "best_since_buy": {
       "name": "Ather Energy",
-      "pct": 26.76
+      "pct": 25.21
     },
     "worst_since_buy": {
       "name": "Ashok Leyland",
-      "pct": -10.44
+      "pct": -11.39
     },
     "top_mover_today": {
       "name": "Linde India",
-      "pct": -4.59
+      "pct": -5.49
     }
   },
   "transactions": [
