@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 30 Dec 2026, 09:32 AM IST  |  **Market data as of:** 2026-12-30  |  **Start date:** 2026-10-16
+**Last updated:** 30 Dec 2026, 10:32 AM IST  |  **Market data as of:** 2026-12-30  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,63,10,292** |
-| Total P&L | **₹17,11,562 (+6.96%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹21,09,050 |
+| Current value | **₹2,62,77,152** |
+| Total P&L | **₹16,78,422 (+6.82%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹20,75,910 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | -₹4,830 (-0.02%) |
-| Nifty 50 since start (same money invested) | +10.50% |
-| Outperformance vs Nifty 50 | -3.54% |
+| Today's change | -₹37,970 (-0.14%) |
+| Nifty 50 since start (same money invested) | +10.33% |
+| Outperformance vs Nifty 50 | -3.51% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,129.00 | - | ₹12,963.00 | +1.28% | ₹38,07,410 | 14.5% | ₹4,75,600 | +14.27% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹136.55 | - | ₹138.90 | -1.69% | ₹1,36,550 | 0.5% | -₹11,170 | -7.56% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,458.50 | - | ₹8,400.00 | +0.70% | ₹84,58,500 | 32.1% | ₹11,92,500 | +16.41% |
-| Linde India | 500 | ₹5,961.00 | ₹6,021.00 | - | ₹6,200.00 | -2.89% | ₹30,10,500 | 11.4% | ₹30,000 | +1.01% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹81.30 | - | ₹82.60 | -1.57% | ₹81,300 | 0.3% | -₹3,700 | -4.35% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,140.90 | - | ₹2,160.00 | -0.88% | ₹21,40,900 | 8.1% | ₹4,63,700 | +27.65% |
-| Bank of India | 1,000 | ₹131.33 | ₹161.05 | - | ₹159.97 | +0.68% | ₹1,61,050 | 0.6% | ₹29,720 | +22.63% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,371.60 | - | ₹1,371.90 | -0.02% | ₹13,71,600 | 5.2% | -₹67,600 | -4.70% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,130.00 | - | ₹12,963.00 | +1.29% | ₹38,07,700 | 14.5% | ₹4,75,890 | +14.28% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹135.18 | - | ₹138.90 | -2.68% | ₹1,35,180 | 0.5% | -₹12,540 | -8.49% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,479.00 | - | ₹8,400.00 | +0.94% | ₹84,79,000 | 32.3% | ₹12,13,000 | +16.69% |
+| Linde India | 500 | ₹5,961.00 | ₹5,965.50 | - | ₹6,200.00 | -3.78% | ₹29,82,750 | 11.3% | ₹2,250 | +0.08% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹81.21 | - | ₹82.60 | -1.68% | ₹81,210 | 0.3% | -₹3,790 | -4.46% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,124.00 | - | ₹2,160.00 | -1.67% | ₹21,24,000 | 8.1% | ₹4,46,800 | +26.64% |
+| Bank of India | 1,000 | ₹131.33 | ₹160.53 | - | ₹159.97 | +0.35% | ₹1,60,530 | 0.6% | ₹29,200 | +22.23% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,364.30 | - | ₹1,371.90 | -0.55% | ₹13,64,300 | 5.2% | -₹74,900 | -5.20% |
 
-**Best since buy:** Ather Energy (+27.65%)  ·  **Worst since buy:** Ashok Leyland (-7.56%)  ·  **Biggest mover today:** Linde India (-2.89%)
+**Best since buy:** Ather Energy (+26.64%)  ·  **Worst since buy:** Ashok Leyland (-8.49%)  ·  **Biggest mover today:** Linde India (-3.78%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,45,43,360 | 55.3% |
-| Cash | ₹71,42,482 | 27.1% |
-| Industrial Gases | ₹30,10,500 | 11.4% |
-| Telecom & Digital Services | ₹13,71,600 | 5.2% |
-| Financials | ₹1,61,050 | 0.6% |
-| Stationery & Writing Instruments | ₹81,300 | 0.3% |
+| Automobiles | ₹1,45,45,880 | 55.4% |
+| Cash | ₹71,42,482 | 27.2% |
+| Industrial Gases | ₹29,82,750 | 11.3% |
+| Telecom & Digital Services | ₹13,64,300 | 5.2% |
+| Financials | ₹1,60,530 | 0.6% |
+| Stationery & Writing Instruments | ₹81,210 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 30 Dec 2026, 09:32 AM IST)
+## Performance (as on 30 Dec 2026, 10:32 AM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,129.00 | +1.28% | ₹12,928.00 - ₹13,165.00 | 21,100 | 347,342 | 0.06x | 13.03% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,130.00 | +1.29% | ₹12,928.00 - ₹13,262.00 | 71,116 | 347,342 | 0.2x | 13.04% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -136,6 +136,7 @@ _▲ buy · ▼ sell_
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
 - [Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms) - _Economic Times, 29 Dec 2026, 07:03 AM IST_
+- [December auto sales preview: 2W to outperform PVs; Maruti Suzuki volumes under pressure](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSjJ2N3llSDh0SF9FUGN1dWg1d2VrQm85X0FkODJHMjREUS1WaW5hdjFEUnBTcHQyNXN4QlExQlV4QWNMVS16OTFZVGczQmVwdXFKOWpHeTI4cEdXTUVZWVZCZVduQ1pBQmdfc2NocUJuOXJqQkNSY2RVUVYxZjREZFlTRkF2anJ4Ul9BVU5lbG5ENEQ5R2xZNVNZdkhuTDk3anJ5OGx4TC1UT1Mzb01Pa0szV09YSFdDZDBfdGpBZU5VMGlSX1BBVVhfWFJOTTBVMkFRM1JRS2hvMDjSAeIBQVVfeXFMT3lHTkZndmxTeDdyVTZnUTNhcHBQUTBIUlBDUFpWTXN1ZW14c0hzX3NReGIyZm1GcFBxREJvREdIaTRYT21rakl1Z3hjeTR3Z3FwZllnVUtodkc0TWpRbV9fRVVraFh5cE41QXhEeXFKX1ptQ3JUZ2FBRlJBelhOa2dYVXBzcGhWazFWRkMyemRoTl9QZlF3X2E0QUd2WkNMaUNKQ2xWVzQxOEt3VXlURjdsRWFEVkZTVEttTWJEdVRYeU9UcnJHRmxMVlFmT2tkV2Z0MlFpT3kxbXNRMkxnWW16Zw?oc=5) - _The Financial Express, 28 Dec 2026, 07:08 PM IST_
 
 </details>
 
@@ -149,7 +150,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹136.55 | -1.69% | ₹134.65 - ₹136.90 | 1,857,657 | 21,101,669 | 0.09x | 21.84% | ₹136.55 - ₹211.92 |
+| ₹135.18 | -2.68% | ₹134.65 - ₹136.90 | 4,795,937 | 21,101,669 | 0.23x | 22.79% | ₹135.18 - ₹211.92 |
 
 **Research reports**
 
@@ -166,7 +167,6 @@ _▲ buy · ▼ sell_
 
 - [Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNVBwWWdFblN1c28tcXI4Wkl5cXJmVV9pbjl6RjFpQ1VzeEY4Tm5YbmdXRzhkNWF6NXBiX0JDTTF0ZEhKb180T2xyNU1kRTVISlg3aGZ0VUJ2UDhnbjZ3UXNHQkhtOWlQVzhCMjJLWW5VQmJ4ZWxSYW8ycE9hQzhYU1lVam5rVng0UWhKaGs5bmJFaGkxQ0twTUdUVGZ1djBPV0RPcGxVNldRU0kxTUtUQW1neWwycnBtVmlRNmNXZ2hKWnljQXRLZTNJRlFmWTgyb3F1YXRQVUhWSkF1aVNXM0dCa3JnTmhkRklxdzIyWGlYTTZWZmhF?oc=5) - _The Economic Times, 29 Dec 2026, 06:04 PM IST_
 - [Ashok Leyland, Tata Motors PV, Indus Towers, Coal India hit 52-week lows](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFdYSHlYRENaV1FOQlY0Rkt4WlUxeTNhdkJ1OXJvemo1MzJMY1R1WW91Mm1aaFpyakdIYkRuQWtaX2pQX0pmdmhyWGROWktrMDYzdkhOVVRia1o2M3l6eXdyMW9uXzgtNVVVUjdXOFZzQ3MySGJ6dWhxamZQQXpRbUo3cTk0MU02S2pTRnpGaFhKM1hpanZjZGJBOUI3cHVvaFkzQi1jVVVCamZEMUtLWU9ZUkdDcXh2ZVJUT2J5RE5CZ0NUbmNVb2RMT2NKNTJy0gHWAUFVX3lxTE92TWVFUUtWQ3hWaTBnZzgzTTZSbVlrVkJCSjdUUjZuSHgtbF9UYk1FYk9qTzhqUDFFOEdsSlctMWpqVzh0UDMzZ3Y2c1NjNjdxWmtXa1dsSGJHdjZBX1VBVzk3YkFfaGhKWU1LX3FJOFJwN1RSZC1iSjJiOHJMbnNoemJnUm95OGdWTXljOTB5RGxTc2czMEdSZHMtNDNsR3hNcU4xam93VmVUVk5GbTYzZEJTdkVWeEJ4dXYyRUFFUlYwdUhFTG1QMkxKNmVMSnViQkpJYUE?oc=5) - _Business Standard, 29 Dec 2026, 03:30 PM IST_
-- [Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss](https://news.google.com/rss/articles/CBMijAJBVV95cUxOSzVmNzI5bzhMUzZNRFh1c0pDMjNsUl80YVBrX3RvUHR3OGdnY2duSTdmR0NEdFZUSkZ2a1RDZ0R2eDNGTS05Qnp2VXh2Q0laWVgwQlRja2NYbjd1VldkMEZ3RGNUWmozWWxtbktxdHVjSHNya0FRVEdtSmYwbHpJNy1uYS1PSFJmZUVsM0xpT0ZITGtMbHBVcFdQUy1pT2FEUzZGeGlmSzhXQVNOMVpaeEF4cUJoQUFlMUd6MXZ3NGxjS1hXMkJYRU9FLUdrNXphWUh2TXVvMWJvTnJzaFE2S1dUendpTjhTNXhsWE1oVk1ITTlJUlcwN1BwMU50cHhQSGpJbzByeFlHVUM20gGSAkFVX3lxTE02V2h4NnVacDcwdHhzQ3gzb05MN1doM2hfNTdjVHpVcGRRU2VSOWtLVEw4OHJLdXpmOXBlVDJwbUs3dW55Ql8wQmUyQXByN0pmckRLOU0zLUNVeGFMTUJqcUtwQTh2Y3JGOW16QmRuakNZN2NUVU53alRnOUZKLWozZ3ZtcHBlSnRFRnVnWDNEYWtqYWZFZUZTN1NtYWRaYUFTQmJHZVAzdjZrcWtzM3B6MmROSzJoOEttS2Y2OHh4cXNESkItQzJkTURKa3VtRnR4aWJpVllxekxBUUJ1OHFET3IyS1ZWX3YzYWVjRU9XcEowSy02V2E4bDlaRjZQcTVWRnJxZnNVNHh4c0F2QjEwS0E?oc=5) - _Livemint, 27 Dec 2026, 10:02 AM IST_
 
 </details>
 
@@ -180,7 +180,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,458.50 | +0.70% | ₹8,390.50 - ₹8,488.00 | 18,562 | 377,209 | 0.05x | 12.26% | ₹6,586.00 - ₹8,460.00 |
+| ₹8,479.00 | +0.94% | ₹8,390.50 - ₹8,524.00 | 49,610 | 377,209 | 0.13x | 12.41% | ₹6,586.00 - ₹8,479.00 |
 
 **Research reports**
 
@@ -195,7 +195,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [BSE, Eicher Motors To RIL, TCS: Nifty Stocks Record Highest Analyst Target Misses In Four Years](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV3huRnB2OVJ4ZE5FSGZ0SXJiV0JhMFp2MFhFUkFlbGY0X1Z0eXcwNUJwN1o4ZXNKZjdHX0habHZSN3JuU0gxQ2xkQ09MMEZ1ZGJNUmhkSU5sdEZ0Z3VZRzJlZnNIQ1pZQ0hkOWRXN0pVWHJ1RkFfQnJTc3BQbHQtZTB1M283WHZzamZvOEdJcVpNdVZjRnktQVJrbXZmWjhrRk5CU21FaDVTZ05DdGxyWVhXaXdrU0ZlSTdjaTVjMXZoZzBRNWNMQmFIUnpWNUlNOVNyT0g3VGNkdjlxemc0VW8xT3VERUnSAe8BQVVfeXFMTnYyOVRiZ25ib0djZWdGREtMWHV1c2VtSWpsVVlMUndHT3ZLTVVTSGx1RXY1dm1DaEZCbGc5OXNGRnAtaUJvaWM4UzRZbER5WmRuZXlFaE9aRmRLajlHNTFQQnFlOTRaRHo1bHQtbFJ0aHNUaWhadlRiNDFVWmNWaHZ0ZFJIT0FfZHJyTV9zM2NhVTRHT015QkZLYTVXYXZiSlk5Zlp5czA3WVJycTJUaV84LVNTSC11QURHS0dhTEMyeldOcFZtSE90ZEtJRWdWTGZpZW9BVkE4cDI5enBIdV8ySzlqaWZEV3hWQV9IdjQ?oc=5) - _NDTV Profit, 30 Dec 2026, 08:42 AM IST_
+- No fresh headlines from trusted sources in the last few days.
 
 </details>
 
@@ -209,7 +209,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹6,021.00 | -2.89% | ₹5,952.50 - ₹6,102.00 | 5,043 | 17,161 | 0.29x | 18.68% | ₹5,632.50 - ₹7,847.50 |
+| ₹5,965.50 | -3.78% | ₹5,951.00 - ₹6,102.00 | 10,502 | 17,161 | 0.61x | 20.33% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -237,7 +237,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹81.30 | -1.57% | ₹81.00 - ₹82.01 | 131 | 6,499 | 0.02x | 12.63% | ₹76.41 - ₹122.12 |
+| ₹81.21 | -1.68% | ₹81.00 - ₹82.80 | 196 | 6,499 | 0.03x | 12.78% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -265,7 +265,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,140.90 | -0.88% | ₹2,133.00 - ₹2,169.30 | 147,171 | 1,559,813 | 0.09x | 31.65% | ₹601.35 - ₹2,205.00 |
+| ₹2,124.00 | -1.67% | ₹2,122.00 - ₹2,169.30 | 345,253 | 1,559,813 | 0.22x | 32.21% | ₹601.35 - ₹2,205.00 |
 
 **Research reports**
 
@@ -279,10 +279,7 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [‘India comes first for now’: CEO Tarun Mehta wants to make Ather Energy the country’s ‘best product brand’ in 5 years](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRWtKaWllZkRuS1E0R3hwaVBmcE1KX1BscmYtd004S05Wdm1IaWF0anJDNmFpODZxaFBVYzdSemlXTlQ0T2ZxR2N0QUU3VEVEZTlRajJUR3lSOC1JS044N3RnUUc4d01aUXN3eVRwS3l4clVtZHVrMUttMl9yLUxNOXZ1cjlMZTFEVnY1NF8tcGJaRzVkSXZCbHkzZzg5U2lsREVPTHVTaWIxTmZuVmJCZHlsTHFOZHFjY1A1ZWV6a2F4QXItYmxVdzdtQjlkZlNuUjZFTjVJb3NRNTVGY2ZMNHNiRm41UnpwcjhhOTNOOUdGYnBaUUNtQVRma9IBgAJBVV95cUxPbWVqWnBVV0NtVGhvbUNqSkp2OGJMYVVKd1F2cnRhYUJZbDFXZ3JuMWE1YWlnZFBnQWJ5SDZVcWNCX2hiRXJJS0dpVnFQc0NwOEV5RHJ1OHAtY2JwMDJCYU5MTXFzcjI0M0h0R3p2aF9DMC1KYmRZc2YtN28yXzY3eHF0M25fNERVRkVEem90aU1kMFpXdjVuQTVPOVo0VkdMY0xIM25uVk5MRWZTOHlVY1NDalZOZlNkWUVHX0Z0Z0tWMW9rc2paQmtuU21PRzd4YXVNQ0lDZjNlNnV6dzYzc0lvc0tPUEp6bnZ6WldyNTlFMmRINDM0R1R3bWoyeklX?oc=5) - _Livemint, 29 Dec 2026, 07:39 PM IST_
 - [IndiGo shares edge up amid weather disruption, tax order](https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-edge-up-amid-weather-disruption-tax-order/article71867848.ece) - _BusinessLine, 29 Dec 2026, 01:01 PM IST_
-- [M&M, Hyundai, Ather Energy And Three More: Why Nomura Is Betting On These Six Auto Stocks Ahead Of December Auto Sales](https://news.google.com/rss/articles/CBMinwJBVV95cUxPYXVFd3RMa3JTdzdhcWYycGZ3LVUzRzBJbFg2MzdwOWduc3RCcDI0MkZiSzlXU1p6RFNoWnctZkdHNDNRQmVmazRTSVJPRFF6YlMzQm1ubEpYTGxRaXUwQlJoOFdXb3B6bVhaSDRNNU43eFhMa09RXzBtTHJYaEdiZHRsdk12QlozNzB0d2xqTlp2TzNDeXo3OG9acmpWd1MwdzRTQnhXc0VCUXRBRkpTSWFBV0k1UVpDWFMtUTVpV2hqbWVLaExqc0EzR0xvcFAySDQ3ZGxuUTNEMDNUMkJqelNoaEhhV0ZlV2lQanJNQk8yZWRTQnAta2N1R2ZLQ3FwMGZPV1NFLUZ5ZFA1OTdsUXB6eVJqWTh2ODluNnJZONIBpwJBVV95cUxQenhIbzEzVElhbHdwd2pCdHpMc25lTUlhZ2FweXFicjBUcS1zNDVETnk1R0NQRFlJU005ZnFZZno3SjE5WTZyRFVfWUdjaDRCVmxYN1NjbU9meEtPWm9vTURPeXdlUEFRNjR1Sm5WU25BTm8zcnVFd3VXRUhVRDVKZ3pxNVVHTUxjREpBU0RNYWpzR0I3akFaeEhBa0w2T3MyeHdUU3Z5S2VCUWtIekkzNWZmVzRrNVJQdWxWTEljeDNyazdDRVEzdEpuTWI4bFFuUDhxTHRab1RwX2xXd3V1TjdtRjQxT21CYmZCVjRaSTVNbWdYcjZxZGxxejBiSnBfVnlMbDlSVGltRktLblJ1MmsxR0pZR05wMmJPaWRVVndKbUdYN1c0?oc=5) - _NDTV Profit, 28 Dec 2026, 08:00 AM IST_
-- [Ather Energy - Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness](https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVpwTDlvTld4R0VyaUQzdlQwU0VBTk05Nm9JN1pvMS1HcmJPWi04a2FSR3dHNjVoVElScEZCSURERk5BeUJIMnZSNmpjQmRyODMyOEt3R0tjUldYSTFicE5xY2dsbGZPTjMwLWhzbjU5SjhZZU55d3AwOE5ENmR4alpKZlYwTV9NeUt0THlQTFYxVFl3eUk1Y0Y0NjFHYXRhQllPSERtWTVDbWh4RmVSR3lNMFpzRDBiWXo2aVlJT0QxQlZsLWNXamdZRkgwLWhFVW5Sd1ZDWlMxQzc0SlMxLTVNMzRkSklGT2gxUFJOekdtelpZOUJNUWJDZkhsaW1KbWJRb2pkRVktbEVFOFE?oc=5) - _The Economic Times, 27 Dec 2026, 10:15 AM IST_
 
 </details>
 
@@ -296,7 +293,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹161.05 | +0.68% | ₹159.46 - ₹161.71 | 731,046 | 13,962,777 | 0.05x | 48.94% | ₹126.32 - ₹181.57 |
+| ₹160.53 | +0.35% | ₹159.46 - ₹161.71 | 1,579,139 | 13,962,777 | 0.11x | 48.88% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -310,7 +307,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Stocks To Watch Today: Ashoka Buildcon, Mazagon Dock, Waaree Energies, State Bank of India and JK Cement](https://news.google.com/rss/articles/CBMi3AFBVV95cUxORWxLQm9TdnZEcWdrV0dZc2FoXzRiLTI4N3VULWwxOU9QY3NhcnhNTzJsVVVSZzJJNDlYNDdWbGY4cU9zbHJUUGZqTlh5NHM2X0RhaWZxWUVVeEFKdGoyQ3dvU080OENVeDZKZWU0SjIwSEVHLXVRZDJXeGRXb0dsU0U2d3pUcWRfWGZzaFo5SWJub2FrbGRPYjZvYk9lWmxIbVFSR09TX0JQU2ZZVTFOUWZ3S2tUUU5PaVBrMzVCM3kzeGNRSk5OdWF2QjlUT3ZBWE8xM3VuZXVIY0pi0gHkAUFVX3lxTE1ycHluenV4ODNaYjNEcDQ5cjdSZWJncmdKOC1HTF9GZmJPbk5hTzNNMjRSLTBKUC0tTnpXdDFCZUtPczhFclk3ajlBTkZ2OTl6UVV4NDU3cUw0LUJuZ0xsZUpfM0FVdGY3QXBlQTZCQXFCQnN6Z0tNN2lMSXBrcE44NFRId1VzXzVjbFJpOU42a20yWndtZFNfRGFFcGhDSzc2VWdreVBCWEczU3Q1eGgxbElRc2daVFJMNmJINkNSRy1ER1RuTjBvd1FqNVBiUU01eldqZlFUTE9JM0piSVk4MVAxbw?oc=5) - _NDTV Profit, 30 Dec 2026, 12:00 AM IST_
 - [Union Bank of India eyes $1 billion infrastructure bond sale, bankers say](https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms) - _Economic Times, 29 Dec 2026, 09:21 AM IST_
+- [Union Bank of India infrastructure bonds: Bank plans ₹10,000-crore 10-year issue in January](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVHBDQUoyTDZNeGdLeXJCRzdYcXF1QV9QVms4Qm9wSXJxMmliQVlRWVMwUXNkRGZwTWVzVllpbTdDdUhucWlFd3pJcmEzNTlqUUlyU0FKUUswMVM5bTFaUnJNX2xWSGNybGpMa3JnaTJLSl9zaUMwVFBISEszQ3k4RTNjMmkwSmxobDZwWjhOSHczUFNxdkVDTXBzeGJ5TDF0Zy1MamVud0lxY1BXTzJwckw2Sm5DemRDZ2x3MXFvbkdEU2ZZTklNVkt0VkMxelBMTFI0Z09RY0ZXaXQ4SnI4WWFMSdIB6gFBVV95cUxNYjEycDJGWi1YMXBHU2NUcEU2LUJlSEwxbGRCQkxkeTN5MHRtUGFMQ1g4dm5DWW1zUFM3Mmpoc0ExLXFNUThqOUVtbGNia1dCMTVudEUzQ0pRaDh1cHI2Q1UwUVdSWnhyX2RNRUttMVIzdm1kZmpzTWZ6aVQxWEsyLVg5THV5ajZ2WUZGWHFmeHAwZVRFNm9BNnY1cTJzbTlZUmNlR3ZxLUdWOFVUdXc5a21yVm9ocGRYcGxpQ09GS0d0X1NoRy1CbkYtRVhMNEpqc04zVlBBcnRzaWFyUFljczBjSVNFYklkbVE?oc=5) - _BusinessLine, 29 Dec 2026, 09:12 AM IST_
+- [Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold?](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNelF0b0I0UE9GLVZ2ejRyazgxOTRqLVBvcmJ2VHUyY1A0cGhnczYtV1JKbUMzX1RROE9aMlJrNlRqeXltalltc2xIS0xpY0o0dTNuTXRMQlpFZk9MbC1BdE92RzNOWnJyVWlaQjRfSjE1SGw0bjhnYWlXOS16NjVJcnVpWmtUdGdsdjd5Y184dGhhVlVSZ0RUQ3gyVDFnamhnd19ERGQwWTR0Z2FoYnUwenZabjZoSHJsZVpqNFFCRXlaLTdHLUpFZzNMemc0QjgyQWo5cTBMOWNxX0d2b1pVeTRUX0tLdy1zcXJF0gHwAUFVX3lxTE4tT1JVcXBsSXg0V3JnQUVOeDlMbDVNeTRZOUtSWFNVbzN6bDBsTV9EVmNPUU5KZmtNa1FoMHROVnVHLXJrM2hKdTRQWm5kREFTMUhOX1FGSzJlaktNT21Gd190YjNOWjhkcWo5TEk4RUhOU2tTV1NnRlhhNDF4RFFoRGIzRXpKOXJQYW1UZUpwTXMxZGM1T3VaR0Fyd2R4c2RHT192cktQaUM4Vm5JYWludy1zWnJ2RnVoOGE4cjVkUnBFb2ZhekkwVnE3RFM0ZlkwUVdDWUppZTNzbjY5VmMyNF9xN1hCdjM3SDREWGNwZA?oc=5) - _Moneycontrol.com, 28 Dec 2026, 04:14 PM IST_
+- [Bank of India shares fall 5% after cyber incident after likely data breach](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnN3RDRKdks0bEFXTFdoMnZUY3hrTzRHTnM0QlMyM05QU2VUUXBhQlkwR01MWjRFeWU1dE54SHE4NUNIZzdNY3RIOTZleFNmdl9uanMzUDhiLTVrLVpaTTVtUWVNM2NibUtzNzFhMkxQaEVEZU9UMzltV25XT296MTdiOXp3Uk9LNWNHZFVSLUJkTVlIcTJiaFNzb1MwN3laRWIzQU5HZEdUMGxmV3NhYk5qZ1ZkZ1BZaGhzLTJ6X3ZQTTZKT1Nja0NUbmg0V2RZQ2ZLT9IB2gFBVV95cUxQcGZrbzIxbDdpSXA3cGRYdW9pOGg2X0MwMDYwVW92enJHWGNzNDdsZS1rc3h2YldXOEJUd1lmNklHT2VoOW9BQ21nQ0ZHdk5qYjB2dVpiRENFNjR4SnZQQy1reFo4UGdwTUREMjlLOV91ZGxOTi1uOGxlVEl6X1ZhRFBlNHA5LXNrbVBYNDF2TV95OEE0UWFWbHJVSG5JYTFoOHFoR3QtUTFTaXc3OG9sRTJPczB1SGpmMG9RZWJRcnBBMDBDWlhXd1pwVUtSeVZJN0xIRE5LeFBOQQ?oc=5) - _Business Standard, 28 Dec 2026, 02:19 PM IST_
 
 </details>
 
@@ -324,7 +325,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,371.60 | -0.02% | ₹1,366.90 - ₹1,373.40 | 73,662 | 2,691,690 | 0.03x | 9.97% | ₹1,360.50 - ₹1,437.40 |
+| ₹1,364.30 | -0.55% | ₹1,362.70 - ₹1,373.40 | 215,043 | 2,691,690 | 0.08x | 10.08% | ₹1,360.50 - ₹1,437.40 |
 
 **Research reports**
 
@@ -338,11 +339,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?](https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html) - _Mint, 30 Dec 2026, 09:56 AM IST_
 - [Stocks to watch: RBL Bank, Jio Financial Services, InterGlobe, LIC, IRFC](https://www.business-standard.com/markets/news/stocks-to-watch-rbl-bank-jio-financial-services-interglobe-lic-irfc-126123000079_1.html) - _Business Standard, 30 Dec 2026, 07:47 AM IST_
 - [Top stocks to watch today: Jio Financial, IndiGo, LIC, IRFC, shares in focus on Wednesday, Dec 30 | Full list here](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-indigo-lic-irfc-shares-in-focus-on-wednesday-dec-30-full-list-here-11798593817075.html) - _Mint, 30 Dec 2026, 07:12 AM IST_
 - [From Jio to NSE: 10 biggest IPO stories that defined 2026](https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0VwQTAxZ3M5b01ucDRQT2xVY3lrTC00SUFxbGtXbVFtYWRVZTBYY3NtM1FIZENGMHY1c1RBZEFiOEhuczJYeW1yem8wcmhHRG5JVTYxQ2w0ZGFQQXJuV3p1MS1VMF9RUG92ZkEyQ3dWMEVQb0sxR1A2cF9yeWtmLVpkME40d29zV0lPUWlsWWxtNVFQQ1JDandPVnlUVENiVnJ0cWhfVnlsWXJ2cy1FWmVDNU95RXdpcGtBNXRJNNIBxgFBVV95cUxNT2djQ2lUemFCcl9VMU1iai1XM3dvYmRsSWN2YWtKcUdWTHVQNVJhNEF1VGt3X3pqYzJyQVVHNXY2amd6N25fMU83OXdQcE1Rc3pFNVkzcno4ZFpyQVFDN1BfbVZ4cFh2RVBJSzNHdGp4UnJObmhfODBEWGVSQWFBSnZVbVFnV2xQdnpBUXZ2OGhtd3VzckdTR2Nqc3oxLUdqZU1VMHpyQUdUOS1ra0czRUlwMXBPUW9PY1d5M2lXekVib0Yyc1E?oc=5) - _BusinessLine, 29 Dec 2026, 02:16 PM IST_
 - [NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN2lUcVFucXpBNmZCQWQxUWRKV05WbE1weHRkcW5MZDdTSTNSMlFHc2pXX1hBb1hZUkhBNVZ6YmYwTUF0TS04TFduU1R6MWV3c0liMzBnMENJcnMzNDN5ZmFlOUx0UVRpREFFbzIteFVGeTFFQi1RSU5oLVotMlI4V0Npd3FFWGVlQlBqOVZVdzRiektIUmF0NzI1NzVkUlZRT3pxb0s2TW16RjlLQlhtRVk2YmNGRHppYmh4ZUlDcExLaThXUi1KYk9iRGNHVVRiUVdSWHpQOWJMTERMdVN3YUtfeWNqcVpNVW5OcWJ1b3dFZF91QmRHNVNHX0M?oc=5) - _The Economic Times, 29 Dec 2026, 12:11 PM IST_
-- [IPO mopup hits record ₹1.98 trillion in 2026, led by Jio Platforms, NSE](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSnUwTzktZVVsckFuSFpnTGFiZlVZaUNlQjRQWXNUdEVZdjFiN2hJMUJlMHFzeWdxR0VkQ0c4UVdudldVRjVwS2dzdlFpTUZ2ZVFZMEkxcFZIeUt3ZmlIbENQZDg5dFhyR1lZS3B3VlR2TFZQallQVFhYQ0tTLVJMY0VxcFJoVHJLQzA2bWFhSGRLX2xwTG44SFJ3QThpeWxMVGpHZ1FuMm1vVDJDWktDSkJoMHRKejh0N0hQMXFhdXVXQXliM3dMX2NfMUprTnPSAdQBQVVfeXFMTWo1TWROY283bUN4SmpWaG1vdXJHWlBsemg0aHpGbHJfOTJRTzR4TTFHYk5tbzZydUNrR0d6Q0JCbThtNnA0UkVfME0xaTNFVzVSWWZLOHd0UWk5QUJwRUx3eUtUdk9RTDVDLUxVVF8zRUc4NmdfUlZTTDlNeFliQjNtX1hhbzBiTDExb3lWdWsxSHBMR0dpTDdXbzBTTmZhVDNKRy1ielh5eEd4U19mOHk1YWtPeUpTQzZqejRiQ1ZqMktwRVYxVzFabVZwcEFkYkFBOXY?oc=5) - _Business Standard, 28 Dec 2026, 11:31 PM IST_
 
 </details>
 
