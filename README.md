@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 30 Dec 2026, 12:32 PM IST  |  **Market data as of:** 2026-12-30  |  **Start date:** 2026-10-16
+**Last updated:** 30 Dec 2026, 01:32 PM IST  |  **Market data as of:** 2026-12-30  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,61,52,812** |
-| Total P&L | **₹15,54,082 (+6.32%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹19,51,570 |
+| Current value | **₹2,61,08,822** |
+| Total P&L | **₹15,10,092 (+6.14%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹19,07,580 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | -₹1,62,310 (-0.62%) |
-| Nifty 50 since start (same money invested) | +9.52% |
-| Outperformance vs Nifty 50 | -3.20% |
+| Today's change | -₹2,06,300 (-0.78%) |
+| Nifty 50 since start (same money invested) | +9.00% |
+| Outperformance vs Nifty 50 | -2.86% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,071.00 | - | ₹12,963.00 | +0.83% | ₹37,90,590 | 14.5% | ₹4,58,780 | +13.77% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹133.43 | - | ₹138.90 | -3.94% | ₹1,33,430 | 0.5% | -₹14,290 | -9.67% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,427.50 | - | ₹8,400.00 | +0.33% | ₹84,27,500 | 32.2% | ₹11,61,500 | +15.99% |
-| Linde India | 500 | ₹5,961.00 | ₹5,853.00 | - | ₹6,200.00 | -5.60% | ₹29,26,500 | 11.2% | -₹54,000 | -1.81% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹80.21 | - | ₹82.60 | -2.89% | ₹80,210 | 0.3% | -₹4,790 | -5.64% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,131.30 | - | ₹2,160.00 | -1.33% | ₹21,31,300 | 8.2% | ₹4,54,100 | +27.07% |
-| Bank of India | 1,000 | ₹131.33 | ₹158.90 | - | ₹159.97 | -0.67% | ₹1,58,900 | 0.6% | ₹27,570 | +20.99% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,361.90 | - | ₹1,371.90 | -0.73% | ₹13,61,900 | 5.2% | -₹77,300 | -5.37% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,026.00 | - | ₹12,963.00 | +0.49% | ₹37,77,540 | 14.5% | ₹4,45,730 | +13.38% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹131.83 | - | ₹138.90 | -5.09% | ₹1,31,830 | 0.5% | -₹15,890 | -10.76% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,416.50 | - | ₹8,400.00 | +0.20% | ₹84,16,500 | 32.2% | ₹11,50,500 | +15.83% |
+| Linde India | 500 | ₹5,961.00 | ₹5,854.50 | - | ₹6,200.00 | -5.57% | ₹29,27,250 | 11.2% | -₹53,250 | -1.79% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹81.79 | - | ₹82.60 | -0.98% | ₹81,790 | 0.3% | -₹3,210 | -3.78% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,113.10 | - | ₹2,160.00 | -2.17% | ₹21,13,100 | 8.1% | ₹4,35,900 | +25.99% |
+| Bank of India | 1,000 | ₹131.33 | ₹158.83 | - | ₹159.97 | -0.71% | ₹1,58,830 | 0.6% | ₹27,500 | +20.94% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,359.50 | - | ₹1,371.90 | -0.90% | ₹13,59,500 | 5.2% | -₹79,700 | -5.54% |
 
-**Best since buy:** Ather Energy (+27.07%)  ·  **Worst since buy:** Ashok Leyland (-9.67%)  ·  **Biggest mover today:** Linde India (-5.60%)
+**Best since buy:** Ather Energy (+25.99%)  ·  **Worst since buy:** Ashok Leyland (-10.76%)  ·  **Biggest mover today:** Linde India (-5.57%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,44,82,820 | 55.4% |
-| Cash | ₹71,42,482 | 27.3% |
-| Industrial Gases | ₹29,26,500 | 11.2% |
-| Telecom & Digital Services | ₹13,61,900 | 5.2% |
-| Financials | ₹1,58,900 | 0.6% |
-| Stationery & Writing Instruments | ₹80,210 | 0.3% |
+| Automobiles | ₹1,44,38,970 | 55.3% |
+| Cash | ₹71,42,482 | 27.4% |
+| Industrial Gases | ₹29,27,250 | 11.2% |
+| Telecom & Digital Services | ₹13,59,500 | 5.2% |
+| Financials | ₹1,58,830 | 0.6% |
+| Stationery & Writing Instruments | ₹81,790 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 30 Dec 2026, 12:32 PM IST)
+## Performance (as on 30 Dec 2026, 01:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹13,071.00 | +0.83% | ₹12,928.00 - ₹13,262.00 | 152,681 | 347,342 | 0.44x | 12.45% | ₹11,170.00 - ₹17,292.00 |
+| ₹13,026.00 | +0.49% | ₹12,928.00 - ₹13,262.00 | 161,052 | 347,342 | 0.46x | 12.13% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -151,7 +151,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹133.43 | -3.94% | ₹133.29 - ₹136.90 | 10,417,013 | 21,101,669 | 0.49x | 24.69% | ₹133.43 - ₹211.92 |
+| ₹131.83 | -5.09% | ₹131.29 - ₹136.90 | 16,297,046 | 21,101,669 | 0.77x | 26.96% | ₹131.83 - ₹211.92 |
 
 **Research reports**
 
@@ -183,7 +183,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,427.50 | +0.33% | ₹8,390.50 - ₹8,524.00 | 96,160 | 377,209 | 0.25x | 12.15% | ₹6,586.00 - ₹8,460.00 |
+| ₹8,416.50 | +0.20% | ₹8,390.50 - ₹8,524.00 | 130,140 | 377,209 | 0.35x | 12.14% | ₹6,586.00 - ₹8,460.00 |
 
 **Research reports**
 
@@ -213,7 +213,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹5,853.00 | -5.60% | ₹5,830.00 - ₹6,102.00 | 22,578 | 17,161 | 1.32x | 24.60% | ₹5,632.50 - ₹7,847.50 |
+| ₹5,854.50 | -5.57% | ₹5,830.00 - ₹6,102.00 | 26,222 | 17,161 | 1.53x | 24.54% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -241,7 +241,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹80.21 | -2.89% | ₹80.20 - ₹82.80 | 2,795 | 6,499 | 0.43x | 15.00% | ₹76.41 - ₹122.12 |
+| ₹81.79 | -0.98% | ₹80.20 - ₹82.80 | 2,870 | 6,499 | 0.44x | 12.01% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -269,7 +269,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,131.30 | -1.33% | ₹2,096.00 - ₹2,169.30 | 890,416 | 1,559,813 | 0.57x | 31.94% | ₹601.35 - ₹2,205.00 |
+| ₹2,113.10 | -2.17% | ₹2,096.00 - ₹2,169.30 | 1,066,399 | 1,559,813 | 0.68x | 32.69% | ₹601.35 - ₹2,205.00 |
 
 **Research reports**
 
@@ -299,7 +299,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹158.90 | -0.67% | ₹158.70 - ₹161.71 | 3,048,069 | 13,962,777 | 0.22x | 48.89% | ₹126.32 - ₹181.57 |
+| ₹158.83 | -0.71% | ₹158.48 - ₹161.71 | 3,684,350 | 13,962,777 | 0.26x | 48.90% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -331,7 +331,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,361.90 | -0.73% | ₹1,360.00 - ₹1,373.40 | 451,134 | 2,691,690 | 0.17x | 10.20% | ₹1,360.50 - ₹1,437.40 |
+| ₹1,359.50 | -0.90% | ₹1,358.50 - ₹1,373.40 | 786,380 | 2,691,690 | 0.29x | 10.35% | ₹1,359.50 - ₹1,437.40 |
 
 **Research reports**
 
@@ -345,11 +345,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [Sensex today | Stock Market Live: Sensex down 400 pts, Nifty trades at 25,116.40; BSE, Jio Finance top losers](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece) - _BusinessLine, 30 Dec 2026, 01:21 PM IST_
 - [Jio Platforms shares fall 3% in one month; HDFC Securities sees up to 18% upside in bull case. Check buyin](https://news.google.com/rss/articles/CBMilAJBVV95cUxNMlhwWVdnSEJwbHVrdlU5RHlsa0dWbV9TQWRKc3h6RTMxdExEb2xXRFNIMF82RVJJYUxOLXZyRWtnRGkxUnhsR3poWUV4MHJYbnFXOXp3MWVEamRiLWJGYjV5VlZ1OUFEUXpFUHlRTFVRVkZnUEpuOTE0YjQyQVFHbWdnNW1DWVZJT2FCZlBwRlZzTXJzVDBLLXZEb1BMREVQNGhTeUstSThVVzlxSmt1YUdPRHZlY0JWaWY1d3pRLVJyUkZfNnI3MVB0akhOYnp1bEl2QTloamhfNzBPSHpVTnZFSW96ZW5qQmRVQmxGVTY0XzNWdFJmX0VaM043aTMtY29GeVA1MnUwckk1ODYtSkNIYkfSAZoCQVVfeXFMTzQtNUpJNnpxOWRSYVBndWlGLWNhUkxlbGtWSFVnYjFtMGlVSU55WktjaVIyd2xvdEJOT3hXZ1RVZGZkUVdmZ0tfSUg4bU0waVpEWkVxcDRYXy1NMlhfSmFFVVl1cDNUWmhiZDBhS19iblJ4cm5pYzR4VUlNQUp6dmlGS092V2dSX1dxZ0NJUlVRMDhvV3B0ZDdzV0JOMWlqb2xHTDYxUlZKck1vN200T1FKM01ZVlBLUE0xcFZFM3hPd0hYdjRLLUVheFdxNU14Y0pXOGViNGRXVVh5YVM4T0cwTDROU2hLbHExdS1hdFBTQUM5dlJsOXFxdmZ1LWRnajRlZjR4czAwVmF6MmpjdXQ4bTFQTFItMEd3?oc=5) - _The Economic Times, 30 Dec 2026, 11:52 AM IST_
 - [Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?](https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html) - _Mint, 30 Dec 2026, 09:56 AM IST_
 - [Jio Financial Services shares rise 2% as IRDAI approves entry into general insurance market with Allianz](https://news.google.com/rss/articles/CBMijgJBVV95cUxNdDlIazVKVlhfTDMzbEstd2t4R1pXbjNLQ05fdHJ6djdyemNSRjZnUjVUTnk3aGxaVG5MdkVfWHBCMGM1c2xseWluWDhmd3Fka1hBbnBuN0pJTlFqRHh4aEZVemg1ejYyZmpUV1VPeUxsTnQzRXRhMll2NlpZY25ERGxvWERzOEtDUDBtS0J4M3JraEprNk1MUzVPN3haMFd0aGlzSWJDQy1aUkhqQk9nUTNRMGdweEFDcXpxTnZDdGp6TEJOY3J3MExodVVlYTlmV0FLYnBVdVRtdVhkekdfdml4c09odjN2dTRiMEczU1ZUNjNabzBuQW1yZG9MLXluMVhCTmNrX01ZYlMxSkHSAY4CQVVfeXFMTXQ5SGs1SlZYX0wzM2xLLXdreEdaV24zS0NOX3RyenY3cnpjUkY2Z1I1VE55N2hsWlRuTHZFX1hwQjBjNXNsbHlpblg4ZndxZGtYQW5wbjdKSU5RakR4eGhGVXpoNXo2MmZqVFdVT3lMbE50M0V0YTJZdjZaWWNuRERsb1hEczhLQ1AwbUtCeDNya2hKazZNTFM1Tzd4WjBXdGhpc0liQ0MtWlJIakJPZ1EzUTBncHhBQ3F6cU52Q3RqekxCTmNydzBMaHVVZWE5ZldBS2JwVXVUbXVYZHpHX3ZpeHNPaHYzdnU0YjBHM1NWVDYzWm8wbkFtcmRvTC15bjFYQk5ja19NWWJTMUpB?oc=5) - _The Economic Times, 30 Dec 2026, 09:39 AM IST_
 - [Stocks to watch: RBL Bank, Jio Financial Services, InterGlobe, LIC, IRFC](https://www.business-standard.com/markets/news/stocks-to-watch-rbl-bank-jio-financial-services-interglobe-lic-irfc-126123000079_1.html) - _Business Standard, 30 Dec 2026, 07:47 AM IST_
-- [Top stocks to watch today: Jio Financial, IndiGo, LIC, IRFC, shares in focus on Wednesday, Dec 30 | Full list here](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-indigo-lic-irfc-shares-in-focus-on-wednesday-dec-30-full-list-here-11798593817075.html) - _Mint, 30 Dec 2026, 07:12 AM IST_
 
 </details>
 
