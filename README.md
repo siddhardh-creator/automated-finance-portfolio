@@ -2,7 +2,7 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 31 Dec 2026, 12:32 PM IST  |  **Market data as of:** 2026-12-31  |  **Start date:** 2026-10-16
+**Last updated:** 31 Dec 2026, 01:32 PM IST  |  **Market data as of:** 2026-12-31  |  **Start date:** 2026-10-16
 
 **Snapshot type:** Live intraday snapshot
 
@@ -14,14 +14,14 @@ _Live snapshot: today's session is still in progress, so volume is partial and "
 
 | Metric | Value |
 |---|---|
-| Current value | **₹2,60,07,902** |
-| Total P&L | **₹14,09,172 (+5.73%)** |
-| &nbsp;&nbsp;Unrealised (open positions) | ₹18,06,660 |
+| Current value | **₹2,60,93,162** |
+| Total P&L | **₹14,94,432 (+6.08%)** |
+| &nbsp;&nbsp;Unrealised (open positions) | ₹18,91,920 |
 | &nbsp;&nbsp;Realised (shares already sold) | -₹3,98,488 |
 | &nbsp;&nbsp;Dividends received (already inside Total P&L) | ₹1,000 |
-| Today's change | -₹1,27,780 (-0.49%) |
-| Nifty 50 since start (same money invested) | +8.89% |
-| Outperformance vs Nifty 50 | -3.16% |
+| Today's change | -₹42,520 (-0.16%) |
+| Nifty 50 since start (same money invested) | +9.41% |
+| Outperformance vs Nifty 50 | -3.33% |
 | Cash (uninvested) | ₹71,42,482 |
 | Virtual money put in | ₹2,45,98,730 |
 
@@ -33,16 +33,16 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹12,796.00 | - | ₹12,802.00 | -0.05% | ₹37,10,840 | 14.3% | ₹3,79,030 | +11.38% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹133.79 | - | ₹130.90 | +2.21% | ₹1,33,790 | 0.5% | -₹13,930 | -9.43% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,444.00 | - | ₹8,400.00 | +0.52% | ₹84,44,000 | 32.5% | ₹11,78,000 | +16.21% |
-| Linde India | 500 | ₹5,961.00 | ₹5,821.50 | - | ₹6,106.50 | -4.67% | ₹29,10,750 | 11.2% | -₹69,750 | -2.34% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹80.90 | - | ₹80.90 | +0.00% | ₹80,900 | 0.3% | -₹4,100 | -4.82% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,068.90 | - | ₹2,100.00 | -1.48% | ₹20,68,900 | 8.0% | ₹3,91,700 | +23.35% |
-| Bank of India | 1,000 | ₹131.33 | ₹157.74 | - | ₹157.47 | +0.17% | ₹1,57,740 | 0.6% | ₹26,410 | +20.11% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,358.50 | - | ₹1,358.10 | +0.03% | ₹13,58,500 | 5.2% | -₹80,700 | -5.61% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹12,877.00 | - | ₹12,802.00 | +0.59% | ₹37,34,330 | 14.3% | ₹4,02,520 | +12.08% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹134.43 | - | ₹130.90 | +2.70% | ₹1,34,430 | 0.5% | -₹13,290 | -9.00% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,484.00 | - | ₹8,400.00 | +1.00% | ₹84,84,000 | 32.5% | ₹12,18,000 | +16.76% |
+| Linde India | 500 | ₹5,961.00 | ₹5,840.00 | - | ₹6,106.50 | -4.36% | ₹29,20,000 | 11.2% | -₹60,500 | -2.03% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹84.50 | - | ₹80.90 | +4.45% | ₹84,500 | 0.3% | -₹500 | -0.59% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,075.00 | - | ₹2,100.00 | -1.19% | ₹20,75,000 | 8.0% | ₹3,97,800 | +23.72% |
+| Bank of India | 1,000 | ₹131.33 | ₹159.52 | - | ₹157.47 | +1.30% | ₹1,59,520 | 0.6% | ₹28,190 | +21.47% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,358.90 | - | ₹1,358.10 | +0.06% | ₹13,58,900 | 5.2% | -₹80,300 | -5.58% |
 
-**Best since buy:** Ather Energy (+23.35%)  ·  **Worst since buy:** Ashok Leyland (-9.43%)  ·  **Biggest mover today:** Linde India (-4.67%)
+**Best since buy:** Ather Energy (+23.72%)  ·  **Worst since buy:** Ashok Leyland (-9.00%)  ·  **Biggest mover today:** Linc Ltd (+4.45%)
 
 ## Allocation
 
@@ -50,16 +50,16 @@ _▲ buy · ▼ sell_
 
 | Sector | Value | Share |
 |---|---:|---:|
-| Automobiles | ₹1,43,57,530 | 55.2% |
-| Cash | ₹71,42,482 | 27.5% |
-| Industrial Gases | ₹29,10,750 | 11.2% |
-| Telecom & Digital Services | ₹13,58,500 | 5.2% |
-| Financials | ₹1,57,740 | 0.6% |
-| Stationery & Writing Instruments | ₹80,900 | 0.3% |
+| Automobiles | ₹1,44,27,760 | 55.3% |
+| Cash | ₹71,42,482 | 27.4% |
+| Industrial Gases | ₹29,20,000 | 11.2% |
+| Telecom & Digital Services | ₹13,58,900 | 5.2% |
+| Financials | ₹1,59,520 | 0.6% |
+| Stationery & Writing Instruments | ₹84,500 | 0.3% |
 
 <a name="performance"></a>
 
-## Performance (as on 31 Dec 2026, 12:32 PM IST)
+## Performance (as on 31 Dec 2026, 01:32 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -120,7 +120,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹12,796.00 | -0.05% | ₹12,699.00 - ₹12,890.00 | 86,129 | 331,268 | 0.26x | 12.20% | ₹11,170.00 - ₹17,292.00 |
+| ₹12,877.00 | +0.59% | ₹12,699.00 - ₹12,920.00 | 111,279 | 331,268 | 0.34x | 12.59% | ₹11,170.00 - ₹17,292.00 |
 
 **Research reports**
 
@@ -151,7 +151,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹133.79 | +2.21% | ₹130.83 - ₹133.85 | 23,018,598 | 20,788,055 | 1.11x | 23.01% | ₹130.90 - ₹211.92 |
+| ₹134.43 | +2.70% | ₹130.83 - ₹134.85 | 25,992,143 | 20,788,055 | 1.25x | 23.86% | ₹130.90 - ₹211.92 |
 
 **Research reports**
 
@@ -184,7 +184,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹8,444.00 | +0.52% | ₹8,247.00 - ₹8,489.00 | 194,190 | 377,209 | 0.51x | 12.19% | ₹6,586.00 - ₹8,460.00 |
+| ₹8,484.00 | +1.00% | ₹8,247.00 - ₹8,521.00 | 275,724 | 377,209 | 0.73x | 12.46% | ₹6,586.00 - ₹8,484.00 |
 
 **Research reports**
 
@@ -214,7 +214,7 @@ _▲ buy · ▼ sell_
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹5,821.50 | -4.67% | ₹5,795.00 - ₹5,928.50 | 8,604 | 16,269 | 0.53x | 22.20% | ₹5,632.50 - ₹7,847.50 |
+| ₹5,840.00 | -4.36% | ₹5,795.00 - ₹5,928.50 | 11,849 | 16,269 | 0.73x | 21.51% | ₹5,632.50 - ₹7,847.50 |
 
 **Research reports**
 
@@ -242,7 +242,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹80.90 | +0.00% | ₹78.51 - ₹82.10 | 6,921 | 6,097 | 1.14x | 13.29% | ₹76.41 - ₹122.12 |
+| ₹84.50 | +4.45% | ₹78.51 - ₹85.01 | 13,645 | 6,097 | 2.24x | 21.65% | ₹76.41 - ₹122.12 |
 
 **Research reports**
 
@@ -270,7 +270,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹2,068.90 | -1.48% | ₹2,015.00 - ₹2,127.90 | 1,037,337 | 1,587,846 | 0.65x | 33.98% | ₹601.35 - ₹2,205.00 |
+| ₹2,075.00 | -1.19% | ₹2,015.00 - ₹2,127.90 | 1,143,843 | 1,587,846 | 0.72x | 33.79% | ₹601.35 - ₹2,205.00 |
 
 **Research reports**
 
@@ -302,7 +302,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹157.74 | +0.17% | ₹157.10 - ₹158.68 | 1,296,173 | 13,830,800 | 0.09x | 49.14% | ₹126.32 - ₹181.57 |
+| ₹159.52 | +1.30% | ₹157.10 - ₹159.85 | 1,807,312 | 13,830,800 | 0.13x | 49.41% | ₹126.32 - ₹181.57 |
 
 **Research reports**
 
@@ -333,7 +333,7 @@ _Research report coming soon._
 
 | Close | Day change | Day range | Volume | 20d avg volume | Volume vs 20d avg | 20d volatility (ann.) | 52w range |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| ₹1,358.50 | +0.03% | ₹1,355.50 - ₹1,366.00 | 1,396,881 | 2,732,830 | 0.51x | 10.39% | ₹1,358.10 - ₹1,437.40 |
+| ₹1,358.90 | +0.06% | ₹1,355.50 - ₹1,368.00 | 1,553,805 | 2,732,830 | 0.57x | 10.40% | ₹1,358.10 - ₹1,437.40 |
 
 **Research reports**
 
