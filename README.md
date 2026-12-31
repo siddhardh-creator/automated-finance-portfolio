@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 31 Dec 2026, 05:26 PM IST  |  **Market data as of:** 2026-12-31  |  **Start date:** 2026-10-16
+**Last updated:** 31 Dec 2026, 05:27 PM IST  |  **Market data as of:** 2026-12-31  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹12,878.00 | ₹12,878.00 | ₹12,802.00 | +0.59% | ₹37,34,620 | 14.3% | ₹4,02,810 | +12.09% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹133.44 | ₹133.44 | ₹130.90 | +1.94% | ₹1,33,440 | 0.5% | -₹14,280 | -9.67% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,485.50 | ₹8,485.50 | ₹8,362.50 | +1.47% | ₹84,85,500 | 32.5% | ₹12,19,500 | +16.78% |
-| Linde India | 500 | ₹5,961.00 | ₹5,858.00 | ₹5,858.00 | ₹5,771.50 | +1.50% | ₹29,29,000 | 11.2% | -₹51,500 | -1.73% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹82.47 | ₹82.47 | ₹80.84 | +2.02% | ₹82,470 | 0.3% | -₹2,530 | -2.98% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,097.70 | ₹2,097.70 | ₹2,100.00 | -0.11% | ₹20,97,700 | 8.0% | ₹4,20,500 | +25.07% |
-| Bank of India | 1,000 | ₹131.33 | ₹160.20 | ₹160.20 | ₹157.47 | +1.73% | ₹1,60,200 | 0.6% | ₹28,870 | +21.98% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,359.50 | ₹1,359.50 | ₹1,358.10 | +0.10% | ₹13,59,500 | 5.2% | -₹79,700 | -5.54% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹12,878.00 | - | ₹12,802.00 | +0.59% | ₹37,34,620 | 14.3% | ₹4,02,810 | +12.09% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹133.44 | - | ₹130.90 | +1.94% | ₹1,33,440 | 0.5% | -₹14,280 | -9.67% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,485.50 | - | ₹8,362.50 | +1.47% | ₹84,85,500 | 32.5% | ₹12,19,500 | +16.78% |
+| Linde India | 500 | ₹5,961.00 | ₹5,858.00 | - | ₹5,771.50 | +1.50% | ₹29,29,000 | 11.2% | -₹51,500 | -1.73% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹82.47 | - | ₹80.84 | +2.02% | ₹82,470 | 0.3% | -₹2,530 | -2.98% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,097.70 | - | ₹2,100.00 | -0.11% | ₹20,97,700 | 8.0% | ₹4,20,500 | +25.07% |
+| Bank of India | 1,000 | ₹131.33 | ₹160.20 | - | ₹157.47 | +1.73% | ₹1,60,200 | 0.6% | ₹28,870 | +21.98% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,359.50 | - | ₹1,358.10 | +0.10% | ₹13,59,500 | 5.2% | -₹79,700 | -5.54% |
 
 **Best since buy:** Ather Energy (+25.07%)  ·  **Worst since buy:** Ashok Leyland (-9.67%)  ·  **Biggest mover today:** Linc Ltd (+2.02%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 31 Dec 2026, 05:26 PM IST)
+## Performance (as on 31 Dec 2026, 05:27 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -196,7 +198,6 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Eicher Motors Limited (Buy) - Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks](https://news.google.com/rss/articles/CBMijgJBVV95cUxOa1huNHkwdnQtbDRkQUN1bjZWb2QyTkM0am9OMkN2aVliU3pqVXJzLUJIc0ZTb1hxRkRBOUJtb2h6aU1mdjVqWnRodFZOTWpnaGpBREVWd1BvWHFtMHZpaFNMX2UyV09rM01JSUtvcnJodlJHQzRLOXFhdk5Tc0pPMUtoSmVHemJvb1ltMzNoYWdlejBjTjdEVkloSENzYmV3NXJXTG02MXpuZW40VngzREdQS2FVQ1JaOWtaaUtfMzZTWjFsWG5OSldKbTNXNGlLUFVYakhRbjB1clZSUmp0MDNxd3BxNzFZSEM2bEFIeHVBVW14N3AyTUJYV0t3andqTVRfempzYVU1bl9lUGc?oc=5) - _The Economic Times, 31 Dec 2026, 11:15 AM IST_
 - [Royal Enfield Himalayan 750: Bigger, stronger and built to go the distance](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb05XbHpIeUxNYTFwQ1lnbl9GRGdNak0wcXVLaFNFcUc1OXZpbUVPOVkxeDg1akstWnJJelBvd1RNV01CMmpERm5uSzVvV0N1dW9WeHNpSGlCTW1sVnhkUXZRUmE2ZFJySUZOMGItR1lGTTF0enBCUVhmVWwyMUxnUUN5bGd1REF5OXVDdnpBd3hNdUxJQklJZTdsVmdod05Vcm5EclRqWHpqYVJKY0tKbDdCb0tRQTM0N21rTmV5LXFibDRkWDduT3A4ZmRVYUZMZURVcWlUZErSAd8BQVVfeXFMTi0zRGJ4RzVmemkxRFA0VWtMZ1FxUXpHNlA2Z2VFMnFMdW42MEM2WHAxTktGd19GWmp5V3BrS3hLYUpMLUotcWJxMnBxU2JHbVhTcWo0bWkzOXc0Um15YU5aSFdpUDlHYzRjekxNakY4NWZLOGtNVDhwQ29KbzFrNlBBenVMQW9pYnFYY050VlVpMERTdmdiTmVlMjk3X3VLWi02cGRJWEtrUzZsTnQzTlhZWWlmUXBkbWtlb0haaWxEelV0ZE9QZ2FaLVprQUNBb3A5NEtrcnhTU0dJaUpDbw?oc=5) - _The Hindu, 30 Dec 2026, 10:08 AM IST_
 - [BSE, Eicher Motors To RIL, TCS: Nifty Stocks Record Highest Analyst Target Misses In Four Years](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV3huRnB2OVJ4ZE5FSGZ0SXJiV0JhMFp2MFhFUkFlbGY0X1Z0eXcwNUJwN1o4ZXNKZjdHX0habHZSN3JuU0gxQ2xkQ09MMEZ1ZGJNUmhkSU5sdEZ0Z3VZRzJlZnNIQ1pZQ0hkOWRXN0pVWHJ1RkFfQnJTc3BQbHQtZTB1M283WHZzamZvOEdJcVpNdVZjRnktQVJrbXZmWjhrRk5CU21FaDVTZ05DdGxyWVhXaXdrU0ZlSTdjaTVjMXZoZzBRNWNMQmFIUnpWNUlNOVNyT0g3VGNkdjlxemc0VW8xT3VERUnSAe8BQVVfeXFMTnYyOVRiZ25ib0djZWdGREtMWHV1c2VtSWpsVVlMUndHT3ZLTVVTSGx1RXY1dm1DaEZCbGc5OXNGRnAtaUJvaWM4UzRZbER5WmRuZXlFaE9aRmRLajlHNTFQQnFlOTRaRHo1bHQtbFJ0aHNUaWhadlRiNDFVWmNWaHZ0ZFJIT0FfZHJyTV9zM2NhVTRHT015QkZLYTVXYXZiSlk5Zlp5czA3WVJycTJUaV84LVNTSC11QURHS0dhTEMyeldOcFZtSE90ZEtJRWdWTGZpZW9BVkE4cDI5enBIdV8ySzlqaWZEV3hWQV9IdjQ?oc=5) - _NDTV Profit, 30 Dec 2026, 08:42 AM IST_
 
@@ -345,11 +346,11 @@ _Research report coming soon._
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
+- [From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUN2b2dxR195dC00T3Z3OGlXN21VSHpHRzlZT1kta0tuTEpCYUdBTi12Ui1TakhRQnJ2RE9wbWZKeDhRbjZDZ05IU29CQWNoRE1IaXNNbzFvY2FGM204RGxuSnB2S0RSRTB0N2QwMmgyWDYya0ZVWE53bTRqOW5KWURNcXBaZlZHdDZIbmxGQ3FwM00tV1ZfMzJvdkEwTmYzQmk0WlJCZk8yQzhCdFN0NTNkNUdDaVhmei1mcWduZFNJSTUzRndBdWZvTC14NWtVbko4TW1kby0?oc=5) - _The Economic Times, 31 Dec 2026, 05:25 PM IST_
 - [IPO market 2026: 141 companies raise record ₹1.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOckxyNGpxRUx3MUVITngxMEpXVEdMa0RXeGVUZkZINWx4RGJWOWtpWEpGdlgtTjY4QnBtbHFtY29hbTk4TFZNcEdXa2dsQk5WN0VTTzUtUFMxa05UOWhKR0ZjNUFLVnlZVXlpWm5IRUM5T1E0RVZjMUxvT0JiR3hRWVV5N19TSFh6dXIydXhFRHIzNkl0X0JPM2xYcDFyWFhpbWx2QVFGeFBwN2JtSkFQLUYzTGdBWEFxRFNkcU1CMzBuUnhMbjFVdjVKTnpMWU9VcHpNaGhmZzVINWtvWWdFX25pUUZLSzNidExwbl8wNNIB9AFBVV95cUxQM1JOTzVicWNCdWdGQlk0b0NrTl9XalpnZG1JYkY2cU1xZjBsdHo3aUI2M0dHSlZTWDRGcFRLTlRyMmtjRU9MZ2VVaTVtZjdNUFBiaHB0MUhSd1NlV0l6cVA1MnA0V0VPVXVZZUx3Q29GeWJDczRMY25WQVNucVVDTVFKVVNDOFk0UVBkWUdHZFNHZktXcC15NnZEOWNLYWo0S1JQYksybUFDbzhvcFZ4VE90Skl5dEdfOUtqeFlXaEd5YjMzaDVxc3M0MFdhTFJoYmswaVU5eUYtZF84RFlBY1ZEbkNOZ01lY1g5WkdZUnRRdmJN?oc=5) - _Livemint, 31 Dec 2026, 03:57 PM IST_
 - [Jio Platforms: Can Home Tech & Global Deals Trigger a Breakout? HDFC Securities is bullish](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanhGS0Y3S2F6N1YzemgwYWd4cEJuUjZnZ1I2RFpPZkxEcmp5U05FSDZ6Z2hYVFhUWWFHalN2YWJqVVU3ejF0THFhdHpzQnlsLXg3VlF4NnNWX2RLUmZJUkhtMUNEVDJqcUx0VkIxSU1kMGZ6YzhZSmg5MDRyWGtjTDRpVXl5RDlQdkxEeTZjbzJfZGMxcEUzVFlvSy1zUG1XYzBlXzgwZEV1dmdBSFdMTUQyS3dvcS1Sb2ctU2tUbEZWR0RFMjk4ZV9UMURPcy1oNXkwbVpR0gHcAUFVX3lxTE5sMlRic0RmblFEZk9raUF1Z2tqQlloVW1jZWRLQUlpb0dxY2VhZ1ZrWXpfWkdHODByUjhwWVBoUUt1SFJXdDdYZ0tYbk1tZVZuQkJKUjNTRG1oNFFaZWIxbkJfM3M0cjZuaV9OeG85MG5kWHZIVFBiaVdBSjY1Qm9meVB0WDRFdHduM2NfaEJTUjZQOXhWMEYyQllmQ3ZoNVRVSTFYMHVsdWp0ZHhXQk95UDBJRGduRVJBSkVhVmlDUENQbmtIcEZDZ081eG9aNzV5c05xb3JWZTZaLUE?oc=5) - _The Financial Express, 31 Dec 2026, 07:23 AM IST_
 - [Broker’s Call: Jio Platforms (Buy)](https://www.thehindubusinessline.com/markets/brokers-call-jio-platforms-buy/article71872875.ece) - _BusinessLine, 30 Dec 2026, 09:08 PM IST_
 - [Jio Financial Services shares drop 4%, hit lifetime low after confirming cyber incident at Jio Payments Ba](https://news.google.com/rss/articles/CBMikgJBVV95cUxPekl4bW1scmpZMlRlaWQ2cEFnVkp2eE5PcW92WXJoN0Z4TElEV3h4azBMV3ZQSldVTXAxemI0WUx5ck9NZFZVTG5WQ3FycXExZS1yelRpYV8waWt4YVZVR2RfX1pCUjhoQ3JyYnVyNDd3OEp5aG8tbHdKdnAtWF81WHVRUHFpdkQyMDZBWDJIc2pJUFllUS1zcThZdnFtX21FWExXU1NnRHRFWjhZbkk4eG0xcmprYWxqUU91ZEF2SmU4ZE93bWUyMmpnYXlIUDFYSnZwN3VaTlUzaTAtMnY0d00xeVpxcTVuRFFnNUcwUk1DT3VxYnhqYUZ1WTltbkVZNlBzSnRkX3MwUWlvM0RpY1VR0gGSAkFVX3lxTE96SXhtbWxyalkyVGVpZDZwQWdWSnZ4Tk9xb3ZZcmg3RnhMSURXeHhrMExXdlBKV1VNcDF6YjRZTHlyT01kVlVMblZDcXJxcTFlLXJ6VGlhXzBpa3hhVlVHZF9fWkJSOGhDcnJidXI0N3c4Snloby1sd0p2cC1YXzVYdVFQcWl2RDIwNkFYMkhzaklQWWVRLXNxOFl2cW1fbUVYTFdTU2dEdEVaOFluSTh4bTFyamthbGpRT3VkQXZKZThkT3dtZTIyamdheUhQMVhKdnA3dVpOVTNpMC0ydjR3TTF5WnFxNW5EUWc1RzBSTUNPdXFieGphRnVZOW1uRVk2UHNKdGRfczBRaW8zRGljVVE?oc=5) - _The Economic Times, 30 Dec 2026, 03:30 PM IST_
-- [Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident](https://www.business-standard.com/markets/news/jio-financial-falls-3-5-after-jio-payments-bank-cybersecurity-incident-126123000517_1.html) - _Business Standard, 30 Dec 2026, 01:36 PM IST_
 
 </details>
 

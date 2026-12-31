@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "31 Dec 2026, 05:26 PM IST",
+  "generated_at_ist": "31 Dec 2026, 05:27 PM IST",
   "as_of": "2026-12-31",
-  "snapshot_type": "End-of-day final snapshot",
+  "snapshot_type": "Live intraday snapshot",
   "base_date": "2026-10-16",
   "portfolio": {
     "capital": 24598730.0,
@@ -166,12 +166,6 @@
         "pnl_pct": 16.78
       },
       "news": [
-        {
-          "title": "Eicher Motors Limited (Buy) - Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
-          "source": "The Economic Times",
-          "published": "31 Dec 2026, 11:15 AM IST",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOa1huNHkwdnQtbDRkQUN1bjZWb2QyTkM0am9OMkN2aVliU3pqVXJzLUJIc0ZTb1hxRkRBOUJtb2h6aU1mdjVqWnRodFZOTWpnaGpBREVWd1BvWHFtMHZpaFNMX2UyV09rM01JSUtvcnJodlJHQzRLOXFhdk5Tc0pPMUtoSmVHemJvb1ltMzNoYWdlejBjTjdEVkloSENzYmV3NXJXTG02MXpuZW40VngzREdQS2FVQ1JaOWtaaUtfMzZTWjFsWG5OSldKbTNXNGlLUFVYakhRbjB1clZSUmp0MDNxd3BxNzFZSEM2bEFIeHVBVW14N3AyTUJYV0t3andqTVRfempzYVU1bl9lUGc?oc=5"
-        },
         {
           "title": "Royal Enfield Himalayan 750: Bigger, stronger and built to go the distance",
           "source": "The Hindu",
@@ -414,6 +408,12 @@
       },
       "news": [
         {
+          "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+          "source": "The Economic Times",
+          "published": "31 Dec 2026, 05:25 PM IST",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUN2b2dxR195dC00T3Z3OGlXN21VSHpHRzlZT1kta0tuTEpCYUdBTi12Ui1TakhRQnJ2RE9wbWZKeDhRbjZDZ05IU29CQWNoRE1IaXNNbzFvY2FGM204RGxuSnB2S0RSRTB0N2QwMmgyWDYya0ZVWE53bTRqOW5KWURNcXBaZlZHdDZIbmxGQ3FwM00tV1ZfMzJvdkEwTmYzQmk0WlJCZk8yQzhCdFN0NTNkNUdDaVhmei1mcWduZFNJSTUzRndBdWZvTC14NWtVbko4TW1kby0?oc=5"
+        },
+        {
           "title": "IPO market 2026: 141 companies raise record ₹1.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list",
           "source": "Livemint",
           "published": "31 Dec 2026, 03:57 PM IST",
@@ -436,12 +436,6 @@
           "source": "The Economic Times",
           "published": "30 Dec 2026, 03:30 PM IST",
           "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPekl4bW1scmpZMlRlaWQ2cEFnVkp2eE5PcW92WXJoN0Z4TElEV3h4azBMV3ZQSldVTXAxemI0WUx5ck9NZFZVTG5WQ3FycXExZS1yelRpYV8waWt4YVZVR2RfX1pCUjhoQ3JyYnVyNDd3OEp5aG8tbHdKdnAtWF81WHVRUHFpdkQyMDZBWDJIc2pJUFllUS1zcThZdnFtX21FWExXU1NnRHRFWjhZbkk4eG0xcmprYWxqUU91ZEF2SmU4ZE93bWUyMmpnYXlIUDFYSnZwN3VaTlUzaTAtMnY0d00xeVpxcTVuRFFnNUcwUk1DT3VxYnhqYUZ1WTltbkVZNlBzSnRkX3MwUWlvM0RpY1VR0gGSAkFVX3lxTE96SXhtbWxyalkyVGVpZDZwQWdWSnZ4Tk9xb3ZZcmg3RnhMSURXeHhrMExXdlBKV1VNcDF6YjRZTHlyT01kVlVMblZDcXJxcTFlLXJ6VGlhXzBpa3hhVlVHZF9fWkJSOGhDcnJidXI0N3c4Snloby1sd0p2cC1YXzVYdVFQcWl2RDIwNkFYMkhzaklQWWVRLXNxOFl2cW1fbUVYTFdTU2dEdEVaOFluSTh4bTFyamthbGpRT3VkQXZKZThkT3dtZTIyamdheUhQMVhKdnA3dVpOVTNpMC0ydjR3TTF5WnFxNW5EUWc1RzBSTUNPdXFieGphRnVZOW1uRVk2UHNKdGRfczBRaW8zRGljVVE?oc=5"
-        },
-        {
-          "title": "Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident",
-          "source": "Business Standard",
-          "published": "30 Dec 2026, 01:36 PM IST",
-          "link": "https://www.business-standard.com/markets/news/jio-financial-falls-3-5-after-jio-payments-bank-cybersecurity-incident-126123000517_1.html"
         }
       ],
       "announcements": [],
