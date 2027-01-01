@@ -2,9 +2,11 @@
 
 > This is a **virtual (paper) portfolio built for learning and skill demonstration**. It is **not investment advice** and not a recommendation to buy, sell or hold any security.
 
-**Last updated:** 01 Jan 2027, 05:26 PM IST  |  **Market data as of:** 2027-01-01  |  **Start date:** 2026-10-16
+**Last updated:** 01 Jan 2027, 05:43 PM IST  |  **Market data as of:** 2027-01-01  |  **Start date:** 2026-10-16
 
-**Snapshot type:** End-of-day final snapshot
+**Snapshot type:** Live intraday snapshot
+
+_Live snapshot: today's session is still in progress, so volume is partial and "Volume vs 20d avg" will look low. The final end-of-day snapshot is published at 5:45 PM IST._
 
 **Jump to:** [Summary](#portfolio-summary) · [Holdings](#holdings) · [Allocation](#allocation) · [Performance](#performance) · [Trade book](#trade-book) · [Companies](#company-deep-dives) · [Method](#how-this-works--data-sources)
 
@@ -31,14 +33,14 @@ _▲ buy · ▼ sell_
 
 | Stock | Shares | Buy price | Current price | Today's close | Prev close | Day | Value | Weight | P&L | P&L % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,000.00 | ₹13,000.00 | ₹12,878.00 | +0.95% | ₹37,70,000 | 14.2% | ₹4,38,190 | +13.15% |
-| Ashok Leyland | 1,000 | ₹147.72 | ₹134.47 | ₹134.47 | ₹133.44 | +0.77% | ₹1,34,470 | 0.5% | -₹13,250 | -8.97% |
-| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,846.00 | ₹8,846.00 | ₹8,485.50 | +4.25% | ₹88,46,000 | 33.3% | ₹15,80,000 | +21.75% |
-| Linde India | 500 | ₹5,961.00 | ₹5,952.50 | ₹5,952.50 | ₹5,858.00 | +1.61% | ₹29,76,250 | 11.2% | -₹4,250 | -0.14% |
-| Linc Ltd | 1,000 | ₹85.00 | ₹82.16 | ₹82.16 | ₹82.47 | -0.38% | ₹82,160 | 0.3% | -₹2,840 | -3.34% |
-| Ather Energy | 1,000 | ₹1,677.20 | ₹2,104.00 | ₹2,104.00 | ₹2,097.70 | +0.30% | ₹21,04,000 | 7.9% | ₹4,26,800 | +25.45% |
-| Bank of India | 1,000 | ₹131.33 | ₹160.55 | ₹160.55 | ₹160.20 | +0.22% | ₹1,60,550 | 0.6% | ₹29,220 | +22.25% |
-| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,368.70 | ₹1,368.70 | ₹1,359.50 | +0.68% | ₹13,68,700 | 5.2% | -₹70,500 | -4.90% |
+| Maruti Suzuki | 290 | ₹11,489.00 | ₹13,000.00 | - | ₹12,878.00 | +0.95% | ₹37,70,000 | 14.2% | ₹4,38,190 | +13.15% |
+| Ashok Leyland | 1,000 | ₹147.72 | ₹134.47 | - | ₹133.44 | +0.77% | ₹1,34,470 | 0.5% | -₹13,250 | -8.97% |
+| Eicher Motors | 1,000 | ₹7,266.00 | ₹8,846.00 | - | ₹8,485.50 | +4.25% | ₹88,46,000 | 33.3% | ₹15,80,000 | +21.75% |
+| Linde India | 500 | ₹5,961.00 | ₹5,952.50 | - | ₹5,858.00 | +1.61% | ₹29,76,250 | 11.2% | -₹4,250 | -0.14% |
+| Linc Ltd | 1,000 | ₹85.00 | ₹82.16 | - | ₹82.47 | -0.38% | ₹82,160 | 0.3% | -₹2,840 | -3.34% |
+| Ather Energy | 1,000 | ₹1,677.20 | ₹2,104.00 | - | ₹2,097.70 | +0.30% | ₹21,04,000 | 7.9% | ₹4,26,800 | +25.45% |
+| Bank of India | 1,000 | ₹131.33 | ₹160.55 | - | ₹160.20 | +0.22% | ₹1,60,550 | 0.6% | ₹29,220 | +22.25% |
+| Jio Platforms | 1,000 | ₹1,439.20 | ₹1,368.70 | - | ₹1,359.50 | +0.68% | ₹13,68,700 | 5.2% | -₹70,500 | -4.90% |
 
 **Best since buy:** Ather Energy (+25.45%)  ·  **Worst since buy:** Ashok Leyland (-8.97%)  ·  **Biggest mover today:** Eicher Motors (+4.25%)
 
@@ -57,7 +59,7 @@ _▲ buy · ▼ sell_
 
 <a name="performance"></a>
 
-## Performance (as on 01 Jan 2027, 05:26 PM IST)
+## Performance (as on 01 Jan 2027, 05:43 PM IST)
 
 ![Returns](charts/returns.png)
 
@@ -198,7 +200,7 @@ _▲ buy · ▼ sell_
 
 <details><summary><b>Latest news (trusted publishers + official company newsroom)</b></summary>
 
-- [Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Friday](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYVZzT1R0ejZmZmRFaGY5OUc1Q3RZM2xzZ3RET01GeVp2VUwwRUZ6eHV2c1V2VkJacFltZGduU1hybHk2MEtBcTFvYWdFaHc2ZXhnWWpsQWZ5SDNabVR4dVotWjZPQW1fcnlQbnlDVmZBSU96dTgzYzIyX1U5RF9hc0J3ekpvNWNZeHljTjgwb3ZoRHhYamJhU3FHS05kVDdmMFNDMjh1YVhzZ2w5VTJYNzRKVE5ieHoxVWZoOU0wSVNab3pLLWFsYWdjb2diT0FWeGFUOV9ZakY2Z09aNjZtTUc2OUZHWEtUX2lBRklxdzZBaGZ0YmxkbEhqTzhpV0FWcU5Xbi12X0lCZw?oc=5) - _The Economic Times, 01 Jan 2027, 04:42 PM IST_
+- [Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Frida](https://news.google.com/rss/articles/CBMiigJBVV95cUxOYVZzT1R0ejZmZmRFaGY5OUc1Q3RZM2xzZ3RET01GeVp2VUwwRUZ6eHV2c1V2VkJacFltZGduU1hybHk2MEtBcTFvYWdFaHc2ZXhnWWpsQWZ5SDNabVR4dVotWjZPQW1fcnlQbnlDVmZBSU96dTgzYzIyX1U5RF9hc0J3ekpvNWNZeHljTjgwb3ZoRHhYamJhU3FHS05kVDdmMFNDMjh1YVhzZ2w5VTJYNzRKVE5ieHoxVWZoOU0wSVNab3pLLWFsYWdjb2diT0FWeGFUOV9ZakY2Z09aNjZtTUc2OUZHWEtUX2lBRklxdzZBaGZ0YmxkbEhqTzhpV0FWcU5Xbi12X0lCZ9IBjwJBVV95cUxOUEluYjhMUzNCMHpYVXNhN2xJTDJRMlRCMXlkS0s5a0pPYjh4SEQ3ZDhsSzVfTDdoODJEMWdEMWF3aUN1MFBQNHJYN3dIMVhyVUxSY25qU0s5b1M0MkVKUXY5RHVqVnZCNTNJWnhGVEdCRVViUU1pelZFMWVPN2pTaU5mN19EaGhSWWgtcFVhcE13SUlMWm9TRkxwLVNhaXo2VHJhRE9ONmRkcDBiV01YTGhNX1JyYXd4VE9veWI4MzBCdEJsSXg1bnNOVnk2eVp5TEdVMV9hMTAxaUtOSXp4eUVoc0twSFZWSDl6NzFxcHoxempNODVpdlpGLTdjUU1UVUZLaE1COVFiS01ab1p3?oc=5) - _The Economic Times, 01 Jan 2027, 04:42 PM IST_
 - [Royal Enfield reports 46% growth in December sales to record 151,000 units](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQlRxbUhEWUVRby1FbUotU19ROE1KN2RHZVBpc0JtTlBPQ1lnOV9IUHZ4X1BENmtURTV2bHNpUjV3SEN0SC1fTVRPSHNDR0JENUtrTzM2dlVncmpzQzFjbF9KVGhocm1GOU9TSHhpcWF4OU5mY29vOWdZV0hhWVRMaVFHTXg0N1ZMTlZxT3ZnaVVTQ1k2VEtVOWZMU0prZG1RRGE5dUR2YnRSeDJjcXVaYVZfVzgzNWxzTFNudHZxTXFCS21ITmFnQUdSUFlRWU9QMTRUcjRZck3SAd4BQVVfeXFMUDFTd0JKUUQ3WTR1M1l4dHJIeXdnOW5tX0YwZU4taWpmdEtOVWV3aS05TUgySWVURUlEQnFLNy1VeWo4dDJ6X2x3QXVFUm1ucEcydzZNbmVoVHJ0YUUyY3VqdDU0ZG9TQWttZ1gzT2pfejlkY0oxSmdqMnM3WXlPMjZBRU1nZGJod19WTW9VZHdxdHIwNU1Gb2N2NXdOWlhnYzUzdUZhR3A1NHFfeU5MY1JjR2RGWERMaW5jc0VRcnp5T20xYVhhVHRUVDVDVHY4cktTcjRkaHR0X25pU2pB?oc=5) - _Business Standard, 01 Jan 2027, 01:29 PM IST_
 - [Royal Enfield clocks record monthly sales of 1.51 lakh motorcycles, grows 46% in December](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNXFpa09VWVVJYXJoQkxUQUQ5TXkzYTBIcE1jSXU0WTViMVRNQlp1VGd2WHVHd2ZEX1Fvd1dueEtZR1piYTVTaEVBbFhLZlB1aWlJU2pBOEp0YVEzbzNUeUhyRVJPSmV3aFRiTkc0Z1pxaGhCb2xKY3pxbnFtWmNYZ3VpMEdXZk9JVHZUOTg0ZXRkT3ctR2VoREc4WFRLMWV3VUtSR2hUZUxFVmY0aXk3RVlIcGNMajB6Rkl4Vmo4TkV2X2t0Nm41UGhlRTN6ZmEzdEUxWERnRFk0QVV5SDVsWFJRd2F0LXR4VVYxTnhxcEZlcDRxTjZWbjgxX05IU21JUmpmWUNRS21SRm9DTDdfctIBlgJBVV95cUxOMW1LaDJBRXlSZlVLUTI3WlhCX253cDJ5TzBVajQtWGdmZ2pHd0x3RTlxNkt5cV8wVG1UOVd5TmtHbnNlTHNIQVUxOXI0MVp0akUtU3U4VVJNTmY2VVQyMUFlSXFfQUVhT0xyRGgwd04ycE5JelU2c2N1ZjB0SFFKdFhrWkZfbHFvQjVHS1hpellSMTU2MGhuSFNqbDhaYTJva0FXZGRaUXBTMUhFcTJGSENud0JCV0xMekVhUDR4MWFTY3BHOGRmQktVWGNWWGRxWUQ0cUV1NmlWdWpUVHZWeGZlSlhTVjA1WnNjTEV0VEFmc2t5em8wMXd3UXl4OEdMM2V2VF9sLVBCbEVfa3BjMmZmWi1oZw?oc=5) - _The Economic Times, 01 Jan 2027, 01:28 PM IST_
 - [Eicher Motors shares climb 4% as motorcycle sales jump 46%, international business grows 24% YoY](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd09JRFVNS3J2MkxDSE8xcm02cG1TZVo2NjAwR0dJT2oxeWt4TVM0MFBrd1UzM0tZR19RUkVDVUVsdVpiME1OZTRvUjRRa0FUdU1udEtEYm8tOGNHM0Z0R2h1NmFEZGZUU2RmbGJ0cjZ1OFE2X09JMDdtOTBoYWNoT2RNdXc2Y0Rpc0x0b2o5YW9XNUlqR3B6ZE9jdndIUzVzME9VM2Nuci1oWTc4QWNBNlVVUHBEWFVUNndEckNwd1BEYmc1ME1nZkdid1hwS01xeXFEN244VnlqRTRKRHkyZXRMbGRzZ3BmTGpabUlJZ29mUmFzRnNScU1B0gH_AUFVX3lxTE1iU1FjaUl0MjhyY0EtbzNRZFJoSnMtaGNoLThTVzdvVC1TVDcwQUhOMldtUU1lcnlQNGRKNWFYVDVmeEIzbVRpR0NMMl9NVjg5eWFrQk5zSVdBcTNvWC1Dc0ZfLTk1Y1MwTVVvNFFiY3BoZ2xvUTZfM09oaXMwWW5wZFp3TFNkN2FYZ1NfbE5nUktFVms5Vmp4MEh3UmtCeHM4MTEyTHYtUGo1VEE0QTM5bFdlOHplSTNVbUwzS3dEVG1GT0RIV3Q3bG5Ea21ZZXpFenVDZVJFbjlEQ21JZG4yclFSb2N1anZCZnFQZ1N4azhuZzh6NmlxOVVMdGNyZw?oc=5) - _The Economic Times, 01 Jan 2027, 01:28 PM IST_
